@@ -1434,6 +1434,130 @@
       "summary": "Hösträkningar av rovfåglar mellan 1934 och 1986 jämfördes med standardiserade perioder för varje art. Serien fångade nedgång och senare återhämtning hos flera arter som är känsliga för klorerade bekämpningsmedel. Den visar värdet av jämförbar mätinsats, men är inte en direkt räkning av hela häckningsbeståndet.",
       "citation": "Bednarz, J. C., Klem, D., Jr., Goodrich, L. J., & Senner, S. E. (1990). Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986. The Auk, 107(1), 96–109.",
       "evidence": "Original-PDF: metod och resultat; identitet bekräftad hos Oxford Academic"
+    },
+    {
+      "title": "Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse",
+      "url": "https://doi.org/10.1016/j.gecco.2024.e03150",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Finska vilttrianglar kopplades till skogens och myrarnas egenskaper runt tjäder-, orr-, järp- och ripkullar. Sambanden varierade mellan arterna. Längre diken var kopplade till mindre tjäderkullar; samma resultat kan inte utan vidare överföras till orre. Studien analyserade befintliga observationer, inte ett dikningsförsök.",
+      "citation": "Ruottinen, K. M., Melin, M., Miettinen, J., Kervinen, M., Pakanen, V.-M., Forsman, J. T., & Rytkönen, S. (2024). Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse. Global Ecology and Conservation, 54, e03150.",
+      "evidence": "Original-PDF: metod, artspecifika resultat och diskussion"
+    },
+    {
+      "title": "Spreading free-riding snow sports represent a novel serious threat for wildlife",
+      "url": "https://doi.org/10.1098/rspb.2006.0434",
+      "tags": [
+        "ornithology",
+        "disturbance-ecology"
+      ],
+      "summary": "I de schweiziska Alperna ökade nivåerna av stresshormonmetaboliter när radiosändarförsedda orrar upprepade gånger stöttes upp ur sina vintergropar. En separat jämförelse visade högre nivåer i störda områden. Mätningen gäller fysiologisk stress; studien mätte inte direkt vad den betydde för överlevnad eller reproduktion.",
+      "citation": "Arlettaz, R., Patthey, P., Baltic, M., Leu, T., Schaub, M., Palme, R., & Jenni-Eiermann, S. (2007). Spreading free-riding snow sports represent a novel serious threat for wildlife. Proceedings of the Royal Society B: Biological Sciences, 274, 1219–1224.",
+      "evidence": "Original-PDF: experiment, miljöjämförelse och uttalad begränsning"
+    },
+    {
+      "title": "Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation",
+      "url": "https://doi.org/10.1002/ece3.9327",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I ett norskt skogslandskap följdes hönor och kycklingar hos orre och tjäder i 41 år. Kycklingföda, predatorer, sorkar och vissa vädermått samvarierade med utfallet. I modellerna var mått på födotillgång viktigare än predation, men faktorerna var inte oberoende och analysen skiljer därför inte deras orsakseffekter helt åt.",
+      "citation": "Wegge, P., Moss, R., & Rolstad, J. (2022). Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation. Ecology and Evolution, 12, e9327.",
+      "evidence": "Original-PDF: hypoteser, resultat från modellval och begränsningar"
+    },
+    {
+      "title": "Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix)",
+      "url": "https://doi.org/10.51812/of.133920",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I Mellansverige följdes orrtuppar under året. Spelplatsen var en tydlig geografisk utgångspunkt för deras rörelser, även om enskilda hanar kunde använda ett annat spel. Underlaget gäller hanar; det beskriver inte hönornas eller kycklingarnas rörelser.",
+      "citation": "Borecha, D. E., Willebrand, T., & Nielsen, O. K. (2017). Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix). Ornis Fennica, 94, 150–160.",
+      "evidence": "Institutionsdeponerad originalartikel: radiotelemetri, resultat och begränsningar"
+    },
+    {
+      "title": "Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix",
+      "url": "https://doi.org/10.2981/10-013",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "En finsk studie följde märkta orrhönor runt kläckningen. Mer blåbärsris i den använda miljön hängde samman med att minst en kyckling levde efter de första tio dagarna. Utfallet gäller om hela kullen gick förlorad, inte sannolikheten att varje enskild kyckling överlevde.",
+      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., & Siitari, H. (2010). Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix. Wildlife Biology, 16(4), 367–378.",
+      "evidence": "Utgivarens originalartikel: metod och överlevnadsutfall"
+    },
+    {
+      "title": "Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range",
+      "url": "https://doi.org/10.1007/s10344-015-0923-7",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I den polska delen av Orawabäckenet minskade antalet spelande orrtuppar och området med kända spel krympte. Fler spel övergavs vid mindre närliggande myrar. Sambandet visar varför det är värt att följa både antal och plats, men bevisar inte att myrarnas storlek ensam orsakade nedgången.",
+      "citation": "Ciach, M. (2015). Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range. European Journal of Wildlife Research, 61(4), 623–627.",
+      "evidence": "Öppen originalartikel: stickprov vid spel, geografisk avgränsning och samband med myrarnas storlek"
+    },
+    {
+      "title": "Publish and perish: Hedging and fraud in scientific discourse",
+      "url": "https://doi.org/10.1038/sj.embor.7400964",
+      "tags": [
+        "information-literacy"
+      ],
+      "summary": "Roland diskuterar hur hård publiceringskonkurrens kan förändra hur forskare uttrycker säkerhet och redovisar misslyckanden. Texten är ett resonerande perspektiv på forskningskultur och språk, inte en mätning av hur vanligt forskningsfusk är.",
+      "citation": "Roland, M.-C. (2007). Publish and perish: Hedging and fraud in scientific discourse. EMBO Reports, 8(5), 424–428.",
+      "evidence": "Original-PDF: perspektivartikel; bibliografi verifierad i PubMed"
+    },
+    {
+      "title": "Effects of reduced grazing on population density and breeding success of black grouse in northern England",
+      "url": "https://doi.org/10.1046/j.1365-2664.2002.00753.x",
+      "summary": "I norra England jämfördes tio områden med minskat fårbete med tio mer intensivt betade referensområden. Antalet spelande hanar ökade i det första urvalet och en större andel hönor sågs med kull. Områdena matchades men lottades inte, så utfallet behöver inte gälla andra betesregimer.",
+      "citation": "Calladine, J., Baines, D., & Warren, P. (2002). Effects of reduced grazing on population density and breeding success of black grouse in northern England. Journal of Applied Ecology, 39, 772–780.",
+      "evidence": "Utgivarens originalstudie: studieupplägg och resultat i förlagets sammanfattning",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse",
+      "url": "https://doi.org/10.1098/rspb.2017.1528",
+      "summary": "I sydöstra Norge jämfördes häckningsutfall hos orre och tjäder med flera årtiondens temperatur- och vårdata. Häckningen försköts mindre än den första vårvärmen. Varmare vår förknippades med bättre utfall här, men forskarna kan inte utesluta att förändringar hos gnagare eller predatorer också bidrog.",
+      "citation": "Wegge, P., & Rolstad, J. (2017). Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse. Proceedings of the Royal Society B: Biological Sciences, 284, 20171528.",
+      "evidence": "Öppen originalartikel: figurer 2–3 och diskussion om alternativa förklaringar",
+      "tags": [
+        "ornithology",
+        "climate-change"
+      ]
+    },
+    {
+      "title": "Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems",
+      "url": "https://doi.org/10.1111/j.1365-2664.2008.01547.x",
+      "tags": [
+        "ornithology",
+        "disturbance-ecology"
+      ],
+      "summary": "I Alperna samvarierade antalet orrtuppar med typen av livsmiljö och tätheten av skidliftar. Forskarna använde antalet liftar som ett indirekt mått på vinteraktiviteter. Studien mätte lokalt antal, inte vad som hände med enskilda fåglar som blev störda.",
+      "citation": "Patthey, P., Wirthner, S., Signorell, N., & Arlettaz, R. (2008). Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems. Journal of Applied Ecology, 45(6), 1704–1711.",
+      "evidence": "Öppen originalartikel: resultat och diskussion om måttet på störning"
+    },
+    {
+      "title": "Evolution of black grouse leks: Female preferences benefit males in larger leks",
+      "url": "https://doi.org/10.1093/beheco/3.1.53",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Större orrspel hade fler besök av hönor och fler parningar. Studien rapporterar högre genomsnittlig parningsframgång för hanar i större spel. Det är ett mått på parning, inte ett mått på hur många kycklingar som senare överlever.",
+      "citation": "Alatalo, R. V., Höglund, J., Lundberg, A., & Sutherland, W. J. (1992). Evolution of black grouse leks: Female preferences benefit males in larger leks. Behavioral Ecology, 3(1), 53–59.",
+      "evidence": "Abstract hos utgivaren, inte verifierad öppen PDF"
+    },
+    {
+      "title": "Short- and long-term population dynamical consequences of asymmetric climate change in black grouse",
+      "url": "https://doi.org/10.1098/rspb.2006.3538",
+      "tags": [
+        "ornithology",
+        "climate-change"
+      ],
+      "summary": "I Finland hade orrens fortplantning tidigarelagts samtidigt som temperaturen under tidig sommar inte hade förskjutits lika mycket. Författarna kopplade detta till kallare förhållanden efter kläckning och till häckningsutfall. Det är ett regionalt resultat, inte stöd för att alla tidigare vårar missgynnar orre.",
+      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., Lindén, H., Lindström, J., & Siitari, H. (2006). Short- and long-term population dynamical consequences of asymmetric climate change in black grouse. Proceedings of the Royal Society B: Biological Sciences, 273(1597), 2009–2016.",
+      "evidence": "Öppen originalartikel; källtextens resultat samt institutionell bibliografipost"
     }
   ]
 }
