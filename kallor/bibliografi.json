@@ -10,6 +10,18 @@
       ]
     },
     {
+      "title": "Standard-anchored delegation in teachers’ use of generative AI",
+      "url": "https://arxiv.org/abs/2611.27533",
+      "tags": [
+        "artificial-intelligence",
+        "digital-competence",
+        "digital-education"
+      ],
+      "summary": "I en liten intervjustudie i Punjab beskrev lärare att de lättare tog hjälp av AI när de kunde kontrollera resultatet mot exempelvis en lärobok eller matris. Ämneskunskap, tid och organisatoriskt stöd påverkade möjligheten att granska. Studien mätte inte effekter på undervisning eller elever. Förtryck.",
+      "citation": "Farooq, M. S., Khan, M. A., & Raza, M. J. (2026). Standard-anchored delegation in teachers’ use of generative AI [Preprint]. arXiv.",
+      "evidence": "Förtryck v1, publicerat abstract: intervjuer och tolkning"
+    },
+    {
       "title": "Understanding by Design Framework",
       "url": "https://ascd.org/ASCD/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf",
       "tags": [
@@ -86,6 +98,27 @@
       ]
     },
     {
+      "title": "Mobile device use in the primary school classroom and impact on pupil literacy and numeracy attainment: A systematic review",
+      "url": "https://doi.org/10.1002/cl2.1417",
+      "tags": [
+        "digital-education",
+        "reading",
+        "mathematics",
+        "learning-outcomes"
+      ],
+      "summary": "Översikt av 18 randomiserade studier med barn i åldrarna 4–12 år. De studerade insatserna gav i genomsnitt bättre kortsiktiga resultat, men jämförelserna varierade och alla studier hade förhöjd eller oklar risk för bias."
+    },
+    {
+      "title": "Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation",
+      "url": "https://doi.org/10.1002/ece3.9327",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I ett norskt skogslandskap följdes hönor och kycklingar hos orre och tjäder i 41 år. Kycklingföda, predatorer, sorkar och vissa vädermått samvarierade med utfallet. I modellerna var mått på födotillgång viktigare än predation, men faktorerna var inte oberoende och analysen skiljer därför inte deras orsakseffekter helt åt.",
+      "citation": "Wegge, P., Moss, R., & Rolstad, J. (2022). Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation. Ecology and Evolution, 12, e9327.",
+      "evidence": "Original-PDF: hypoteser, resultat från modellval och begränsningar"
+    },
+    {
       "title": "VALIDITY OF PSYCHOLOGICAL ASSESSMENT: VALIDATION OF INFERENCES FROM PERSONS' RESPONSES AND PERFORMANCES AS SCIENTIFIC INQUIRY INTO SCORE MEANING",
       "url": "https://doi.org/10.1002/j.2333-8504.1994.tb01618.x",
       "tags": [
@@ -108,11 +141,33 @@
       ]
     },
     {
+      "title": "Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range",
+      "url": "https://doi.org/10.1007/s10344-015-0923-7",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I den polska delen av Orawabäckenet minskade antalet spelande orrtuppar och området med kända spel krympte. Fler spel övergavs vid mindre närliggande myrar. Sambandet visar varför det är värt att följa både antal och plats, men bevisar inte att myrarnas storlek ensam orsakade nedgången.",
+      "citation": "Ciach, M. (2015). Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range. European Journal of Wildlife Research, 61(4), 623–627.",
+      "evidence": "Öppen originalartikel: stickprov vid spel, geografisk avgränsning och samband med myrarnas storlek"
+    },
+    {
       "title": "In service of school digitalisation in Sweden – a study on ICT coordinators’ conditions for work in a local municipal context framed by national educational policy",
       "url": "https://doi.org/10.1007/s10639-024-12581-7",
       "tags": [
         "school-leadership"
       ]
+    },
+    {
+      "title": "Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment",
+      "url": "https://doi.org/10.1007/s10639-025-13592-8",
+      "tags": [
+        "digital-competence",
+        "assessment",
+        "educational-equity"
+      ],
+      "summary": "Forskarna prövade ett DigComp-baserat prov för digital kompetens i Hongkong. Gemensamma uppgifter band ihop tre åldersgrupper och två mättillfällen; uppgifter som fungerade olika mellan grupper användes inte för att länka skalorna. Det är en valideringsstudie, inte ett försök som visar effekten av ett undervisningsprogram.",
+      "citation": "Pan, Q., Reichert, F., Liang, Q., de la Torre, J., & Law, N. (2025). Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment. Education and Information Technologies, 30(15), 22065–22100.",
+      "evidence": "Fulltext: metod och resultat, avsnitt 3 och 4"
     },
     {
       "title": "What Works for Teaching Word Reading to Adolescents? A Meta-Analytic Investigation",
@@ -136,11 +191,33 @@
       ]
     },
     {
+      "title": "Collective pedagogical content knowledge for teaching sustainable development",
+      "url": "https://doi.org/10.1007/s10763-023-10421-7",
+      "tags": [
+        "teaching-methods",
+        "professional-learning"
+      ],
+      "summary": "Tolv lärare i två gymnasielag arbetade med planeringsverktyget CoRe för hållbar utveckling. Studien beskriver hur lärarna planerade och resonerade; den jämför inte elevresultat eller olika sätt att sätta samman arbetslag."
+    },
+    {
       "title": "Relationships Between Opportunity to Learn and Class Prior Attainment in Mathematics",
       "url": "https://doi.org/10.1007/s10763-026-10687-7",
       "tags": [
         "mathematics"
       ]
+    },
+    {
+      "title": "Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings",
+      "url": "https://doi.org/10.1007/s10763-026-10747-y",
+      "tags": [
+        "artificial-intelligence",
+        "digital-education",
+        "digital-competence",
+        "mathematics"
+      ],
+      "summary": "Elva svenska grundskollärare prövade AI-stöd under sex månader med workshoppar och klassrumsarbete. De beskrev stöd för idéer och anpassning, men också matematiska fel och material som behövde göras om. Studien visar erfarenheter, inte att AI sparade tid eller förbättrade elevernas lärande.",
+      "citation": "Walan, S., & Vinerean-Bernhoff, M. (2026). Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings. International Journal of Science and Mathematics Education, 24, Article 123.",
+      "evidence": "Öppen originalartikel: abstract, metod och diskussion"
     },
     {
       "title": "Early tracking and different types of inequalities in achievement: difference-in-differences evidence from 20 years of large-scale assessments",
@@ -163,6 +240,40 @@
         "reading",
         "professional-learning"
       ]
+    },
+    {
+      "title": "Does subjective task value mediate the effect of digital simulation-based explorations on fraction learning? A randomized-controlled trial",
+      "url": "https://doi.org/10.1007/s11858-026-01793-5",
+      "tags": [
+        "digital-education",
+        "mathematics",
+        "learning-outcomes"
+      ],
+      "summary": "En randomiserad studie prövar digitala simuleringsövningar om bråk och undersöker om elevernas upplevda uppgiftsvärde kan förklara en del av sambandet med lärandet."
+    },
+    {
+      "title": "Preservice teachers’ professional judgement in GenAI-supported lesson planning",
+      "url": "https://doi.org/10.1007/s12564-026-10172-4",
+      "tags": [
+        "artificial-intelligence",
+        "digital-education",
+        "digital-competence"
+      ],
+      "summary": "Intervjuer och planeringsmaterial från sex lärarstudenter i Kina visade att de bedömde AI-förslag mot bland annat läroplan, genomförbarhet och förväntade elevreaktioner. Ibland granskades detaljer noga medan AI-förslagets grundstruktur blev kvar. Studien mätte inte undervisningseffekter eller elevresultat.",
+      "citation": "Peng, Y., Yip, S. Y., & Xie, W. (2026). Preservice teachers’ professional judgement in GenAI-supported lesson planning. Asia Pacific Education Review. Advance online publication.",
+      "evidence": "Öppen originalartikel: abstract och resultat om planeringsval"
+    },
+    {
+      "title": "Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning",
+      "url": "https://doi.org/10.1007/s13384-026-01039-z",
+      "tags": [
+        "artificial-intelligence",
+        "digital-education",
+        "digital-competence"
+      ],
+      "summary": "Arton lärarstudenter i Australien gjorde en egen lektionsplan, jämförde den med en AI-genererad plan och reviderade. Intervjuerna visade tre sätt att förhålla sig till AI-förslagen. Studien saknar jämförelsegrupp och visar inte om upplägget förbättrade pedagogiskt omdöme eller elevlärande.",
+      "citation": "Yip, S. Y., Ji, J., Pretorius, L., & Won, M. (2027). Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning. The Australian Educational Researcher, 54, Article 16.",
+      "evidence": "Utgivarens abstract och studiedesign; publicerad online 2026, placerad i 2027 års volym"
     },
     {
       "title": "The Impact of item flaws, testing at low cognitive level, and low distractor functioning on multiple-choice question quality",
@@ -254,6 +365,16 @@
       ]
     },
     {
+      "title": "Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse",
+      "url": "https://doi.org/10.1016/j.gecco.2024.e03150",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Finska vilttrianglar kopplades till skogens och myrarnas egenskaper runt tjäder-, orr-, järp- och ripkullar. Sambanden varierade mellan arterna. Längre diken var kopplade till mindre tjäderkullar; samma resultat kan inte utan vidare överföras till orre. Studien analyserade befintliga observationer, inte ett dikningsförsök.",
+      "citation": "Ruottinen, K. M., Melin, M., Miettinen, J., Kervinen, M., Pakanen, V.-M., Forsman, J. T., & Rytkönen, S. (2024). Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse. Global Ecology and Conservation, 54, e03150.",
+      "evidence": "Original-PDF: metod, artspecifika resultat och diskussion"
+    },
+    {
       "title": "No learning loss in Sweden during the pandemic: Evidence from primary school reading assessments",
       "url": "https://doi.org/10.1016/j.ijer.2022.102011",
       "tags": [
@@ -322,6 +443,32 @@
       ]
     },
     {
+      "title": "Bomb-radiocarbon validated otoliths reveal 130-year lifespans and declining recruitment for blue sucker Cycleptus elongatus of the Upper Missouri River, Montana, USA",
+      "url": "https://doi.org/10.1038/s42003-026-11219-3",
+      "tags": [],
+      "summary": "Forskarna kombinerade årsband i fiskarnas hörselstenar med en regional kol-14-kurva. Metoderna stödjer mycket höga åldersskattningar, men individen som skattades till 130 år saknar eget kol-14-värde i tabell 1."
+    },
+    {
+      "title": "Publish and perish: Hedging and fraud in scientific discourse",
+      "url": "https://doi.org/10.1038/sj.embor.7400964",
+      "tags": [
+        "information-literacy"
+      ],
+      "summary": "Roland diskuterar hur hård publiceringskonkurrens kan förändra hur forskare uttrycker säkerhet och redovisar misslyckanden. Texten är ett resonerande perspektiv på forskningskultur och språk, inte en mätning av hur vanligt forskningsfusk är.",
+      "citation": "Roland, M.-C. (2007). Publish and perish: Hedging and fraud in scientific discourse. EMBO Reports, 8(5), 424–428.",
+      "evidence": "Original-PDF: perspektivartikel; bibliografi verifierad i PubMed"
+    },
+    {
+      "title": "Effects of reduced grazing on population density and breeding success of black grouse in northern England",
+      "url": "https://doi.org/10.1046/j.1365-2664.2002.00753.x",
+      "summary": "I norra England jämfördes tio områden med minskat fårbete med tio mer intensivt betade referensområden. Antalet spelande hanar ökade i det första urvalet och en större andel hönor sågs med kull. Områdena matchades men lottades inte, så utfallet behöver inte gälla andra betesregimer.",
+      "citation": "Calladine, J., Baines, D., & Warren, P. (2002). Effects of reduced grazing on population density and breeding success of black grouse in northern England. Journal of Applied Ecology, 39, 772–780.",
+      "evidence": "Utgivarens originalstudie: studieupplägg och resultat i förlagets sammanfattning",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
       "title": "Learning loss due to school closures during the COVID-19 pandemic",
       "url": "https://doi.org/10.1073/pnas.2022376118",
       "tags": [
@@ -352,6 +499,16 @@
         "digital-education",
         "learning-outcomes"
       ]
+    },
+    {
+      "title": "Twentieth century climate change: Evidence from small glaciers",
+      "url": "https://doi.org/10.1073/pnas.97.4.1406",
+      "tags": [
+        "climate-change"
+      ],
+      "summary": "Massbalansserier för mindre glaciärer visar att volymförlusten ökade efter mitten av 1970-talet. Författarna rapporterade samtidigt både ökad avsmältning och ökad tillförsel, med betydande regional variation. Analysen fokuserar på 1961–1997 och inkluderar inte de stora inlandsisarna.",
+      "citation": "Dyurgerov, M. B., & Meier, M. F. (2000). Twentieth century climate change: Evidence from small glaciers. Proceedings of the National Academy of Sciences, 97(4), 1406–1411.",
+      "evidence": "Original-PDF: dataserier och resultat"
     },
     {
       "title": "What's in a name? Experiments with blind marking in A‐level examinations",
@@ -386,6 +543,18 @@
       "tags": [
         "assessment"
       ]
+    },
+    {
+      "title": "Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools",
+      "url": "https://doi.org/10.1080/02671522.2021.1907778",
+      "tags": [
+        "digital-education",
+        "assessment",
+        "learning-outcomes"
+      ],
+      "summary": "En systematisk översikt av 55 studier fann visst stöd för digital formativ bedömning i yngre barns matematik och läsning. Underlaget räckte inte för att visa att den fungerar bättre än formativ bedömning utan teknik, eller för generella slutsatser om äldre elever.",
+      "citation": "See, B. H., Gorard, S., Lu, B., Dong, L., & Siddiqui, N. (2022). Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools. Research Papers in Education, 37(6), 1064–1096.",
+      "evidence": "Publicerat abstract och fulltextens metod"
     },
     {
       "title": "Effects of between-class ability grouping on secondary students’ academic achievement: quasi-experimental evidence from Chile",
@@ -467,6 +636,65 @@
       ]
     },
     {
+      "title": "Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986",
+      "url": "https://doi.org/10.1093/auk/107.1.96",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Hösträkningar av rovfåglar mellan 1934 och 1986 jämfördes med standardiserade perioder för varje art. Serien fångade nedgång och senare återhämtning hos flera arter som är känsliga för klorerade bekämpningsmedel. Den visar värdet av jämförbar mätinsats, men är inte en direkt räkning av hela häckningsbeståndet.",
+      "citation": "Bednarz, J. C., Klem, D., Jr., Goodrich, L. J., & Senner, S. E. (1990). Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986. The Auk, 107(1), 96–109.",
+      "evidence": "Original-PDF: metod och resultat; identitet bekräftad hos Oxford Academic"
+    },
+    {
+      "title": "Evolution of black grouse leks: Female preferences benefit males in larger leks",
+      "url": "https://doi.org/10.1093/beheco/3.1.53",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Större orrspel hade fler besök av hönor och fler parningar. Studien rapporterar högre genomsnittlig parningsframgång för hanar i större spel. Det är ett mått på parning, inte ett mått på hur många kycklingar som senare överlever.",
+      "citation": "Alatalo, R. V., Höglund, J., Lundberg, A., & Sutherland, W. J. (1992). Evolution of black grouse leks: Female preferences benefit males in larger leks. Behavioral Ecology, 3(1), 53–59.",
+      "evidence": "Abstract hos utgivaren, inte verifierad öppen PDF"
+    },
+    {
+      "title": "A complete otolith-based bomb radiocarbon chronology for the Baltic Sea and its use in the age validation of regional fishes",
+      "url": "https://doi.org/10.1093/icesjms/fsaf220",
+      "tags": [],
+      "summary": "En kol-14-kurva för Östersjön 1938–2018 användes för att pröva åldersskattningar från hörselstenar. Kurvan gav stöd för skattningar upp till 22 år för sill och 18 år för skarpsill."
+    },
+    {
+      "title": "Spreading free-riding snow sports represent a novel serious threat for wildlife",
+      "url": "https://doi.org/10.1098/rspb.2006.0434",
+      "tags": [
+        "ornithology",
+        "disturbance-ecology"
+      ],
+      "summary": "I de schweiziska Alperna ökade nivåerna av stresshormonmetaboliter när radiosändarförsedda orrar upprepade gånger stöttes upp ur sina vintergropar. En separat jämförelse visade högre nivåer i störda områden. Mätningen gäller fysiologisk stress; studien mätte inte direkt vad den betydde för överlevnad eller reproduktion.",
+      "citation": "Arlettaz, R., Patthey, P., Baltic, M., Leu, T., Schaub, M., Palme, R., & Jenni-Eiermann, S. (2007). Spreading free-riding snow sports represent a novel serious threat for wildlife. Proceedings of the Royal Society B: Biological Sciences, 274, 1219–1224.",
+      "evidence": "Original-PDF: experiment, miljöjämförelse och uttalad begränsning"
+    },
+    {
+      "title": "Short- and long-term population dynamical consequences of asymmetric climate change in black grouse",
+      "url": "https://doi.org/10.1098/rspb.2006.3538",
+      "tags": [
+        "ornithology",
+        "climate-change"
+      ],
+      "summary": "I Finland hade orrens fortplantning tidigarelagts samtidigt som temperaturen under tidig sommar inte hade förskjutits lika mycket. Författarna kopplade detta till kallare förhållanden efter kläckning och till häckningsutfall. Det är ett regionalt resultat, inte stöd för att alla tidigare vårar missgynnar orre.",
+      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., Lindén, H., Lindström, J., & Siitari, H. (2006). Short- and long-term population dynamical consequences of asymmetric climate change in black grouse. Proceedings of the Royal Society B: Biological Sciences, 273(1597), 2009–2016.",
+      "evidence": "Öppen originalartikel; källtextens resultat samt institutionell bibliografipost"
+    },
+    {
+      "title": "Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse",
+      "url": "https://doi.org/10.1098/rspb.2017.1528",
+      "summary": "I sydöstra Norge jämfördes häckningsutfall hos orre och tjäder med flera årtiondens temperatur- och vårdata. Häckningen försköts mindre än den första vårvärmen. Varmare vår förknippades med bättre utfall här, men forskarna kan inte utesluta att förändringar hos gnagare eller predatorer också bidrog.",
+      "citation": "Wegge, P., & Rolstad, J. (2017). Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse. Proceedings of the Royal Society B: Biological Sciences, 284, 20171528.",
+      "evidence": "Öppen originalartikel: figurer 2–3 och diskussion om alternativa förklaringar",
+      "tags": [
+        "ornithology",
+        "climate-change"
+      ]
+    },
+    {
       "title": "Long‐term effects of an online math tool on U.S. adolescents' achievement",
       "url": "https://doi.org/10.1111/bjet.13579",
       "tags": [
@@ -476,12 +704,57 @@
       ]
     },
     {
+      "title": "Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge",
+      "url": "https://doi.org/10.1111/bjet.70100",
+      "tags": [
+        "artificial-intelligence",
+        "digital-education",
+        "mathematics"
+      ],
+      "summary": "I ett randomiserat försök med engelska 16–18-åringar gav mänsklig matematikhandledning lägst upplevd svårighet och flest påbörjade uppgifter. AI-gruppen rapporterade mer ansträngning än gruppen med mänsklig handledare i den andra delen. Studien mätte reaktioner på en kort uppgift, inte varaktigt lärande.",
+      "citation": "Ennion, M., & McLellan, R. (2026). Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge. British Journal of Educational Technology. Advance online publication.",
+      "evidence": "Utgivarens abstract: försöksvillkor och resultat"
+    },
+    {
       "title": "Embedding, Copilot, or Agent? L2 Teachers Modes of Collaboration With Generative AI in Providing Feedback on Writing Assignments: Rubric Influences, Workload Dynamics, and Barriers to Integration",
       "url": "https://doi.org/10.1111/ejed.70795",
       "tags": [
         "artificial-intelligence"
       ],
       "summary": "Under nio veckor följde forskarna hur tretton universitetslärare använde generativ AI för att ge respons på texter i ett andraspråk. Lärarna styrde oftare själva när de bedömde innehåll och helhet. När responsen gällde språkbruk arbetade de oftare tillsammans med AI eller lät verktyget ta ledningen."
+    },
+    {
+      "title": "Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis",
+      "url": "https://doi.org/10.1111/j.1365-2656.2006.01183.x",
+      "tags": [
+        "ornithology",
+        "climate-change"
+      ],
+      "summary": "Långtidsdata för fem simandarter i Saskatchewan gav svagt stöd för att varmare vår kan öka en tidsmässig obalans för stjärtand. I det observerade temperaturspannet samvarierade varmare vår samtidigt med högre bosuccé hos alla fem arter. Det är en regional observationsstudie.",
+      "citation": "Drever, M. C., & Clark, R. G. (2007). Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis. Journal of Animal Ecology, 76(1), 139–148.",
+      "evidence": "Original-PDF: metod och resultat"
+    },
+    {
+      "title": "Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems",
+      "url": "https://doi.org/10.1111/j.1365-2664.2008.01547.x",
+      "tags": [
+        "ornithology",
+        "disturbance-ecology"
+      ],
+      "summary": "I Alperna samvarierade antalet orrtuppar med typen av livsmiljö och tätheten av skidliftar. Forskarna använde antalet liftar som ett indirekt mått på vinteraktiviteter. Studien mätte lokalt antal, inte vad som hände med enskilda fåglar som blev störda.",
+      "citation": "Patthey, P., Wirthner, S., Signorell, N., & Arlettaz, R. (2008). Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems. Journal of Applied Ecology, 45(6), 1704–1711.",
+      "evidence": "Öppen originalartikel: resultat och diskussion om måttet på störning"
+    },
+    {
+      "title": "Birds and recreational disturbance",
+      "url": "https://doi.org/10.1111/j.1474-919x.2007.00663.x",
+      "tags": [
+        "ornithology",
+        "disturbance-ecology"
+      ],
+      "summary": "Inledning till ett temanummer om hur friluftsliv kan störa fåglar. Drewitt beskriver brittiska förändringar i tillträdesrätt som skäl att undersöka när störning påverkar fågelpopulationer och vilka förvaltningsåtgärder som fungerar. Texten redovisar inga egna effektskattningar.",
+      "citation": "Drewitt, A. L. (2007). Birds and recreational disturbance. Ibis, 149(Suppl. 1), 1–2.",
+      "evidence": "Original-PDF: inledning till temanummer"
     },
     {
       "title": "Sampling Variability of Performance Assessments",
@@ -552,6 +825,16 @@
       ]
     },
     {
+      "title": "Observational study of behavior: Sampling methods",
+      "url": "https://doi.org/10.1163/156853974X00534",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Altmann jämför metoder för att observera spontant beteende. Vilken metod som passar beror på om frågan gäller till exempel händelsefrekvens, varaktighet eller samtidighet. Fokalobservation följer en individ och registrerar synlighet; regelbundna ögonblicksurval lämpar sig för andra frågor. Ett bekvämlighetsurval kan överrepresentera iögonfallande beteenden.",
+      "citation": "Altmann, J. (1974). Observational study of behavior: Sampling methods. Behaviour, 49(3–4), 227–267.",
+      "evidence": "Originalartikeln, Princeton: tryckta sidor 227 och 267 samt metodavsnitten I, III, V och IX"
+    },
+    {
       "title": "Bias in grading: A meta-analysis of experimental research findings",
       "url": "https://doi.org/10.1177/0004944116664618",
       "tags": [
@@ -593,6 +876,31 @@
       ]
     },
     {
+      "title": "An Efficacy Study of a Digital Core Curriculum for Grade 5 Mathematics",
+      "url": "https://doi.org/10.1177/2332858419850482",
+      "tags": [
+        "digital-education",
+        "mathematics",
+        "learning-outcomes"
+      ],
+      "summary": "En randomiserad skolstudie prövade ett digitalt huvudläromedel i matematik i årskurs 5 i amerikanska West Virginia. På delstatens årsslutsprov påvisades ingen statistiskt säker fördel. Resultatet gäller ett specifikt läromedel och införande; det visar inte att alla digitala arbetssätt är likvärdiga.",
+      "citation": "Shechtman, N., Roschelle, J., Feng, M., & Singleton, C. (2019). An efficacy study of a digital core curriculum for grade 5 mathematics. AERA Open, 5(2).",
+      "evidence": "Fulltext: metod och huvudsakliga resultat i tabell 2"
+    },
+    {
+      "title": "Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills",
+      "url": "https://doi.org/10.1177/23328584211004183",
+      "tags": [
+        "digital-education",
+        "mathematics",
+        "reading",
+        "learning-outcomes"
+      ],
+      "summary": "En metaanalys av 36 interventionsstudier om utbildningsappar från förskola till årskurs 3 gav i snitt g = 0,31 (95 procents konfidensintervall 0,20–0,42). Resultaten varierade mycket och var större med forskarutvecklade än standardiserade mått. Studien ger inte stöd för att överföra den siffran till högstadiet.",
+      "citation": "Kim, J., Gilbert, J., Yu, Q., & Gale, C. (2021). Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills. AERA Open, 7, Article 23328584211004183.",
+      "evidence": "Fulltext: resultat och tabell 4"
+    },
+    {
       "title": "Instruction Increases Canadian Students’ Preference for and Use of Lateral Reading Strategies to Fact-Check Online Information",
       "url": "https://doi.org/10.1177/23328584231192106",
       "tags": [
@@ -603,6 +911,18 @@
       "summary": "Kanadensiska elever som undervisades i lateral läsning slog oftare upp vem som stod bakom en uppgift och jämförde källor. Elevbeteendet förbättrades även jämfört med lärarmatchade kontrollklasser. Jämförelsen var inte randomiserad; uppföljningen omfattade bara en del av eleverna.",
       "citation": "Brodsky, J. E., Brooks, P. J., Pavlounis, D., & Johnston, J. L. (2023). Instruction increases Canadian students’ preference for and use of lateral reading strategies to fact-check online information. AERA Open, 9, Article 23328584231192106.",
       "evidence": "Fulltext: metod och resultat"
+    },
+    {
+      "title": "The effects of using exploratory computerized environments in grades 1 to 8 mathematics: a meta-analysis of research",
+      "url": "https://doi.org/10.1186/s40594-015-0022-z",
+      "tags": [
+        "digital-education",
+        "mathematics",
+        "learning-outcomes"
+      ],
+      "summary": "En metaanalys av 24 studier om utforskande datormiljöer i matematik i årskurs 1–8 fann en genomsnittlig effektstorlek på 0,60 (95 procents konfidensintervall 0,53–0,66). Värdet 0,65 i originalet gäller årskurs 6–8. Resultatet avser undervisningsmiljöerna i studierna, inte all skärmanvändning.",
+      "citation": "Sokolowski, A., Li, Y., & Willson, V. (2015). The effects of using exploratory computerized environments in grades 1 to 8 mathematics: A meta-analysis of research. International Journal of STEM Education, 2, Article 8.",
+      "evidence": "Fulltext: resultat och tabell 3"
     },
     {
       "title": "The Language Factor in Mathematics Tests",
@@ -656,6 +976,16 @@
         "accessibility",
         "assessment"
       ]
+    },
+    {
+      "title": "Swedish Bird Survey: Swedish waterbird census (January)",
+      "url": "https://doi.org/10.15468/dytntx",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Den svenska midvinterinventeringen följer hur antalet övervintrande sjöfåglar och deras utbredning förändras. Version 1.1 omfattar 49 586 inventeringstillfällen. Ett besök i en sektor kan ge flera artobservationer. Originalarkivet har separata tabeller för artobservationer och kompletterande mätuppgifter.",
+      "citation": "Haas, F. & Jönsson, A. (2025). Swedish Bird Survey: Swedish waterbird census (January). Version 1.1. Lunds universitet.",
+      "evidence": "GBIF Sveriges originalmetadata, avsnitten Data Records, How to cite och Sampling Methods (version 1.1)."
     },
     {
       "title": "Examining the impact of specific types of item-writing flaws on student performance and psychometric properties of the multiple choice question",
@@ -719,6 +1049,16 @@
       ]
     },
     {
+      "title": "Following the Impact Chain of the LA Cockpit: An Intervention Study Investigating a Teacher Dashboard’s Effect on Student Learning",
+      "url": "https://doi.org/10.18608/jla.2024.8399",
+      "tags": [
+        "digital-education",
+        "assessment",
+        "learning-outcomes"
+      ],
+      "summary": "En kvasiexperimentell klassrumsstudie jämförde 22 klasser med eller utan stöd från en lärarpanel. Den undersöker stegen från lärarens användning av panelen och återkoppling till elevresultat."
+    },
+    {
       "title": "Sambedömning för ökad likvärdighet?",
       "url": "https://doi.org/10.24834/educare.2015.2.1137",
       "tags": [
@@ -735,6 +1075,16 @@
       "summary": "Stanfords forskningsöversikt från november 2026 omfattar 52 arbeten om AI i skolan. Resultaten för elevers lärande var mer lovande när de använde AI för att förstå nytt stoff än när verktyget gjorde uppgiften åt dem. Effekterna varierade mellan studierna, och elevernas positiva upplevelser motsvarades inte alltid av bättre kunskapsresultat.",
       "citation": "Walker, S., Fesler, L., Martinez Claeys, J. P., Agnew, C., & Loeb, S. (2026). The evidence base on AI in K–12: A November 2026 review. SCALE Initiative, Stanford University.",
       "evidence": "Originalöversikt: metod och avgränsningar hos Stanford SCALE"
+    },
+    {
+      "title": "Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix",
+      "url": "https://doi.org/10.2981/10-013",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "En finsk studie följde märkta orrhönor runt kläckningen. Mer blåbärsris i den använda miljön hängde samman med att minst en kyckling levde efter de första tio dagarna. Utfallet gäller om hela kullen gick förlorad, inte sannolikheten att varje enskild kyckling överlevde.",
+      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., & Siitari, H. (2010). Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix. Wildlife Biology, 16(4), 367–378.",
+      "evidence": "Utgivarens originalartikel: metod och överlevnadsutfall"
     },
     {
       "title": "Effects of Ability Grouping on Secondary School Students: A Meta-analysis of Evaluation Findings",
@@ -836,6 +1186,15 @@
       ]
     },
     {
+      "title": "Tendencies in technology use in initial reading and writing education",
+      "url": "https://doi.org/10.3389/feduc.2026.1738414",
+      "tags": [
+        "digital-education",
+        "reading"
+      ],
+      "summary": "Kartlägger tio tidigare forskningsöversikter om digitala verktyg i tidig läs- och skrivundervisning. Beskriver olika arbetssätt och blandade utfall; skattar inte en ny samlad effekt."
+    },
+    {
       "title": "Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment",
       "url": "https://doi.org/10.3389/feduc.2026.1904452",
       "tags": [
@@ -858,6 +1217,15 @@
       ]
     },
     {
+      "title": "Determining an Evidence Base for Particular Fields of Educational Practice: A Systematic Review of Meta-Analyses on Effective Mathematics and Science Teaching",
+      "url": "https://doi.org/10.3389/fpsyg.2022.873995",
+      "tags": [
+        "teaching-methods",
+        "mathematics"
+      ],
+      "summary": "Jämför 41 metaanalyser om matematik- och naturvetenskapsundervisning och undersöker hur väl resultaten kan vägleda beslut i ett bestämt ämne och sammanhang."
+    },
+    {
       "title": "Comparing human-AI collaboration and teacher-student collaboration in developing pre-service teachers' instructional design competence: an experimental study",
       "url": "https://doi.org/10.3389/fpsyg.2026.1869502",
       "tags": [
@@ -877,6 +1245,18 @@
       "citation": "Yan, D. (2026). Independent judgment before viewing generative AI recommendations reduces susceptibility to misleading advice: A randomized scenario-based experiment with preservice teachers. Frontiers in Psychology, 17, Article 1936522.",
       "evidence": "Öppen originalartikel: randomisering och resultat i abstract",
       "summary": "Lärarstudenter som gjorde en egen bedömning innan de såg missvisande AI-råd svarade oftare i linje med expertbedömningen än de som fick rådet först. Försöket gällde simulerade situationer vid ett universitet, inte verklig undervisning eller elevutfall."
+    },
+    {
+      "title": "General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: A repeated-vignette study",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1992619",
+      "tags": [
+        "artificial-intelligence",
+        "digital-education",
+        "digital-competence"
+      ],
+      "summary": "I en enkät tog 487 kinesiska lärare ställning till fyra AI-scenarier i fast ordning. Bedömningarna varierade både mellan lärare och mellan scenarier för samma lärare. Studien mätte ställningstaganden och avsikter, inte faktisk undervisning eller effekten av att använda AI.",
+      "citation": "Sun, X. (2026). General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: A repeated-vignette study. Frontiers in Psychology, 17, Article 1992619.",
+      "evidence": "Utgivarens abstract: accepterad artikel; slutligt formaterad fulltext inte tillgänglig"
     },
     {
       "title": "Teacher-regulated generative AI in structured group tasks: independent performance and metacognitive judgements in higher education",
@@ -903,6 +1283,28 @@
         "assessment",
         "accessibility"
       ]
+    },
+    {
+      "title": "AI assistance for discretionary work: Increasing feedback provision in higher education",
+      "url": "https://doi.org/10.48550/arXiv.2606.03095",
+      "tags": [
+        "artificial-intelligence",
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "I ett randomiserat försök i en amerikansk universitetskurs ökade AI-utkast sannolikheten att 11 lärarassistenter gav frivillig återkoppling med 10,8 procentenheter. Den totala tiden i återkopplingssteget ökade med 10,55 sekunder per frågesvar. Ingen elevkunskap mättes. Förtryck.",
+      "citation": "Mahinpei, R., Dean, V., Fong, R., Liu, L. T., & Horta Ribeiro, M. (2026). AI assistance for discretionary work: Increasing feedback provision in higher education [Preprint]. arXiv.",
+      "evidence": "Förtryck v2, publicerat abstract: design och resultat"
+    },
+    {
+      "title": "Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix)",
+      "url": "https://doi.org/10.51812/of.133920",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "I Mellansverige följdes orrtuppar under året. Spelplatsen var en tydlig geografisk utgångspunkt för deras rörelser, även om enskilda hanar kunde använda ett annat spel. Underlaget gäller hanar; det beskriver inte hönornas eller kycklingarnas rörelser.",
+      "citation": "Borecha, D. E., Willebrand, T., & Nielsen, O. K. (2017). Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix). Ornis Fennica, 94, 150–160.",
+      "evidence": "Institutionsdeponerad originalartikel: radiotelemetri, resultat och begränsningar"
     },
     {
       "title": "Understanding Quality Characteristics of EdTech Interventions and Implementation for Disadvantaged Pupils - Systematic Review with Meta-Analysis",
@@ -1176,388 +1578,6 @@
       "tags": [
         "school-leadership"
       ]
-    },
-    {
-      "title": "Tendencies in technology use in initial reading and writing education",
-      "url": "https://doi.org/10.3389/feduc.2026.1738414",
-      "tags": [
-        "digital-education",
-        "reading"
-      ],
-      "summary": "Kartlägger tio tidigare forskningsöversikter om digitala verktyg i tidig läs- och skrivundervisning. Beskriver olika arbetssätt och blandade utfall; skattar inte en ny samlad effekt."
-    },
-    {
-      "title": "Mobile device use in the primary school classroom and impact on pupil literacy and numeracy attainment: A systematic review",
-      "url": "https://doi.org/10.1002/cl2.1417",
-      "tags": [
-        "digital-education",
-        "reading",
-        "mathematics",
-        "learning-outcomes"
-      ],
-      "summary": "Översikt av 18 randomiserade studier med barn i åldrarna 4–12 år. De studerade insatserna gav i genomsnitt bättre kortsiktiga resultat, men jämförelserna varierade och alla studier hade förhöjd eller oklar risk för bias."
-    },
-    {
-      "title": "Does subjective task value mediate the effect of digital simulation-based explorations on fraction learning? A randomized-controlled trial",
-      "url": "https://doi.org/10.1007/s11858-026-01793-5",
-      "tags": [
-        "digital-education",
-        "mathematics",
-        "learning-outcomes"
-      ],
-      "summary": "En randomiserad studie prövar digitala simuleringsövningar om bråk och undersöker om elevernas upplevda uppgiftsvärde kan förklara en del av sambandet med lärandet."
-    },
-    {
-      "title": "Determining an Evidence Base for Particular Fields of Educational Practice: A Systematic Review of Meta-Analyses on Effective Mathematics and Science Teaching",
-      "url": "https://doi.org/10.3389/fpsyg.2022.873995",
-      "tags": [
-        "teaching-methods",
-        "mathematics"
-      ],
-      "summary": "Jämför 41 metaanalyser om matematik- och naturvetenskapsundervisning och undersöker hur väl resultaten kan vägleda beslut i ett bestämt ämne och sammanhang."
-    },
-    {
-      "title": "Following the Impact Chain of the LA Cockpit: An Intervention Study Investigating a Teacher Dashboard’s Effect on Student Learning",
-      "url": "https://doi.org/10.18608/jla.2024.8399",
-      "tags": [
-        "digital-education",
-        "assessment",
-        "learning-outcomes"
-      ],
-      "summary": "En kvasiexperimentell klassrumsstudie jämförde 22 klasser med eller utan stöd från en lärarpanel. Den undersöker stegen från lärarens användning av panelen och återkoppling till elevresultat."
-    },
-    {
-      "title": "Bomb-radiocarbon validated otoliths reveal 130-year lifespans and declining recruitment for blue sucker Cycleptus elongatus of the Upper Missouri River, Montana, USA",
-      "url": "https://doi.org/10.1038/s42003-026-11219-3",
-      "tags": [],
-      "summary": "Forskarna kombinerade årsband i fiskarnas hörselstenar med en regional kol-14-kurva. Metoderna stödjer mycket höga åldersskattningar, men individen som skattades till 130 år saknar eget kol-14-värde i tabell 1."
-    },
-    {
-      "title": "A complete otolith-based bomb radiocarbon chronology for the Baltic Sea and its use in the age validation of regional fishes",
-      "url": "https://doi.org/10.1093/icesjms/fsaf220",
-      "tags": [],
-      "summary": "En kol-14-kurva för Östersjön 1938–2018 användes för att pröva åldersskattningar från hörselstenar. Kurvan gav stöd för skattningar upp till 22 år för sill och 18 år för skarpsill."
-    },
-    {
-      "title": "Collective pedagogical content knowledge for teaching sustainable development",
-      "url": "https://doi.org/10.1007/s10763-023-10421-7",
-      "tags": [
-        "teaching-methods",
-        "professional-learning"
-      ],
-      "summary": "Tolv lärare i två gymnasielag arbetade med planeringsverktyget CoRe för hållbar utveckling. Studien beskriver hur lärarna planerade och resonerade; den jämför inte elevresultat eller olika sätt att sätta samman arbetslag."
-    },
-    {
-      "title": "The effects of using exploratory computerized environments in grades 1 to 8 mathematics: a meta-analysis of research",
-      "url": "https://doi.org/10.1186/s40594-015-0022-z",
-      "tags": [
-        "digital-education",
-        "mathematics",
-        "learning-outcomes"
-      ],
-      "summary": "En metaanalys av 24 studier om utforskande datormiljöer i matematik i årskurs 1–8 fann en genomsnittlig effektstorlek på 0,60 (95 procents konfidensintervall 0,53–0,66). Värdet 0,65 i originalet gäller årskurs 6–8. Resultatet avser undervisningsmiljöerna i studierna, inte all skärmanvändning.",
-      "citation": "Sokolowski, A., Li, Y., & Willson, V. (2015). The effects of using exploratory computerized environments in grades 1 to 8 mathematics: A meta-analysis of research. International Journal of STEM Education, 2, Article 8.",
-      "evidence": "Fulltext: resultat och tabell 3"
-    },
-    {
-      "title": "An Efficacy Study of a Digital Core Curriculum for Grade 5 Mathematics",
-      "url": "https://doi.org/10.1177/2332858419850482",
-      "tags": [
-        "digital-education",
-        "mathematics",
-        "learning-outcomes"
-      ],
-      "summary": "En randomiserad skolstudie prövade ett digitalt huvudläromedel i matematik i årskurs 5 i amerikanska West Virginia. På delstatens årsslutsprov påvisades ingen statistiskt säker fördel. Resultatet gäller ett specifikt läromedel och införande; det visar inte att alla digitala arbetssätt är likvärdiga.",
-      "citation": "Shechtman, N., Roschelle, J., Feng, M., & Singleton, C. (2019). An efficacy study of a digital core curriculum for grade 5 mathematics. AERA Open, 5(2).",
-      "evidence": "Fulltext: metod och huvudsakliga resultat i tabell 2"
-    },
-    {
-      "title": "Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills",
-      "url": "https://doi.org/10.1177/23328584211004183",
-      "tags": [
-        "digital-education",
-        "mathematics",
-        "reading",
-        "learning-outcomes"
-      ],
-      "summary": "En metaanalys av 36 interventionsstudier om utbildningsappar från förskola till årskurs 3 gav i snitt g = 0,31 (95 procents konfidensintervall 0,20–0,42). Resultaten varierade mycket och var större med forskarutvecklade än standardiserade mått. Studien ger inte stöd för att överföra den siffran till högstadiet.",
-      "citation": "Kim, J., Gilbert, J., Yu, Q., & Gale, C. (2021). Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills. AERA Open, 7, Article 23328584211004183.",
-      "evidence": "Fulltext: resultat och tabell 4"
-    },
-    {
-      "title": "Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment",
-      "url": "https://doi.org/10.1007/s10639-025-13592-8",
-      "tags": [
-        "digital-competence",
-        "assessment",
-        "educational-equity"
-      ],
-      "summary": "Forskarna prövade ett DigComp-baserat prov för digital kompetens i Hongkong. Gemensamma uppgifter band ihop tre åldersgrupper och två mättillfällen; uppgifter som fungerade olika mellan grupper användes inte för att länka skalorna. Det är en valideringsstudie, inte ett försök som visar effekten av ett undervisningsprogram.",
-      "citation": "Pan, Q., Reichert, F., Liang, Q., de la Torre, J., & Law, N. (2025). Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment. Education and Information Technologies, 30(15), 22065–22100.",
-      "evidence": "Fulltext: metod och resultat, avsnitt 3 och 4"
-    },
-    {
-      "title": "Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools",
-      "url": "https://doi.org/10.1080/02671522.2021.1907778",
-      "tags": [
-        "digital-education",
-        "assessment",
-        "learning-outcomes"
-      ],
-      "summary": "En systematisk översikt av 55 studier fann visst stöd för digital formativ bedömning i yngre barns matematik och läsning. Underlaget räckte inte för att visa att den fungerar bättre än formativ bedömning utan teknik, eller för generella slutsatser om äldre elever.",
-      "citation": "See, B. H., Gorard, S., Lu, B., Dong, L., & Siddiqui, N. (2022). Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools. Research Papers in Education, 37(6), 1064–1096.",
-      "evidence": "Publicerat abstract och fulltextens metod"
-    },
-    {
-      "title": "Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis",
-      "url": "https://doi.org/10.1111/j.1365-2656.2006.01183.x",
-      "tags": [
-        "ornithology",
-        "climate-change"
-      ],
-      "summary": "Långtidsdata för fem simandarter i Saskatchewan gav svagt stöd för att varmare vår kan öka en tidsmässig obalans för stjärtand. I det observerade temperaturspannet samvarierade varmare vår samtidigt med högre bosuccé hos alla fem arter. Det är en regional observationsstudie.",
-      "citation": "Drever, M. C., & Clark, R. G. (2007). Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis. Journal of Animal Ecology, 76(1), 139–148.",
-      "evidence": "Original-PDF: metod och resultat"
-    },
-    {
-      "title": "Twentieth century climate change: Evidence from small glaciers",
-      "url": "https://doi.org/10.1073/pnas.97.4.1406",
-      "tags": [
-        "climate-change"
-      ],
-      "summary": "Massbalansserier för mindre glaciärer visar att volymförlusten ökade efter mitten av 1970-talet. Författarna rapporterade samtidigt både ökad avsmältning och ökad tillförsel, med betydande regional variation. Analysen fokuserar på 1961–1997 och inkluderar inte de stora inlandsisarna.",
-      "citation": "Dyurgerov, M. B., & Meier, M. F. (2000). Twentieth century climate change: Evidence from small glaciers. Proceedings of the National Academy of Sciences, 97(4), 1406–1411.",
-      "evidence": "Original-PDF: dataserier och resultat"
-    },
-    {
-      "title": "Birds and recreational disturbance",
-      "url": "https://doi.org/10.1111/j.1474-919x.2007.00663.x",
-      "tags": [
-        "ornithology",
-        "disturbance-ecology"
-      ],
-      "summary": "Inledning till ett temanummer om hur friluftsliv kan störa fåglar. Drewitt beskriver brittiska förändringar i tillträdesrätt som skäl att undersöka när störning påverkar fågelpopulationer och vilka förvaltningsåtgärder som fungerar. Texten redovisar inga egna effektskattningar.",
-      "citation": "Drewitt, A. L. (2007). Birds and recreational disturbance. Ibis, 149(Suppl. 1), 1–2.",
-      "evidence": "Original-PDF: inledning till temanummer"
-    },
-    {
-      "title": "AI assistance for discretionary work: Increasing feedback provision in higher education",
-      "url": "https://doi.org/10.48550/arXiv.2606.03095",
-      "tags": [
-        "artificial-intelligence",
-        "assessment",
-        "digital-education"
-      ],
-      "summary": "I ett randomiserat försök i en amerikansk universitetskurs ökade AI-utkast sannolikheten att 11 lärarassistenter gav frivillig återkoppling med 10,8 procentenheter. Den totala tiden i återkopplingssteget ökade med 10,55 sekunder per frågesvar. Ingen elevkunskap mättes. Förtryck.",
-      "citation": "Mahinpei, R., Dean, V., Fong, R., Liu, L. T., & Horta Ribeiro, M. (2026). AI assistance for discretionary work: Increasing feedback provision in higher education [Preprint]. arXiv.",
-      "evidence": "Förtryck v2, publicerat abstract: design och resultat"
-    },
-    {
-      "title": "Standard-anchored delegation in teachers’ use of generative AI",
-      "url": "https://arxiv.org/abs/2611.27533",
-      "tags": [
-        "artificial-intelligence",
-        "digital-competence",
-        "digital-education"
-      ],
-      "summary": "I en liten intervjustudie i Punjab beskrev lärare att de lättare tog hjälp av AI när de kunde kontrollera resultatet mot exempelvis en lärobok eller matris. Ämneskunskap, tid och organisatoriskt stöd påverkade möjligheten att granska. Studien mätte inte effekter på undervisning eller elever. Förtryck.",
-      "citation": "Farooq, M. S., Khan, M. A., & Raza, M. J. (2026). Standard-anchored delegation in teachers’ use of generative AI [Preprint]. arXiv.",
-      "evidence": "Förtryck v1, publicerat abstract: intervjuer och tolkning"
-    },
-    {
-      "title": "Preservice teachers’ professional judgement in GenAI-supported lesson planning",
-      "url": "https://doi.org/10.1007/s12564-026-10172-4",
-      "tags": [
-        "artificial-intelligence",
-        "digital-education",
-        "digital-competence"
-      ],
-      "summary": "Intervjuer och planeringsmaterial från sex lärarstudenter i Kina visade att de bedömde AI-förslag mot bland annat läroplan, genomförbarhet och förväntade elevreaktioner. Ibland granskades detaljer noga medan AI-förslagets grundstruktur blev kvar. Studien mätte inte undervisningseffekter eller elevresultat.",
-      "citation": "Peng, Y., Yip, S. Y., & Xie, W. (2026). Preservice teachers’ professional judgement in GenAI-supported lesson planning. Asia Pacific Education Review. Advance online publication.",
-      "evidence": "Öppen originalartikel: abstract och resultat om planeringsval"
-    },
-    {
-      "title": "Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning",
-      "url": "https://doi.org/10.1007/s13384-026-01039-z",
-      "tags": [
-        "artificial-intelligence",
-        "digital-education",
-        "digital-competence"
-      ],
-      "summary": "Arton lärarstudenter i Australien gjorde en egen lektionsplan, jämförde den med en AI-genererad plan och reviderade. Intervjuerna visade tre sätt att förhålla sig till AI-förslagen. Studien saknar jämförelsegrupp och visar inte om upplägget förbättrade pedagogiskt omdöme eller elevlärande.",
-      "citation": "Yip, S. Y., Ji, J., Pretorius, L., & Won, M. (2027). Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning. The Australian Educational Researcher, 54, Article 16.",
-      "evidence": "Utgivarens abstract och studiedesign; publicerad online 2026, placerad i 2027 års volym"
-    },
-    {
-      "title": "Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings",
-      "url": "https://doi.org/10.1007/s10763-026-10747-y",
-      "tags": [
-        "artificial-intelligence",
-        "digital-education",
-        "digital-competence",
-        "mathematics"
-      ],
-      "summary": "Elva svenska grundskollärare prövade AI-stöd under sex månader med workshoppar och klassrumsarbete. De beskrev stöd för idéer och anpassning, men också matematiska fel och material som behövde göras om. Studien visar erfarenheter, inte att AI sparade tid eller förbättrade elevernas lärande.",
-      "citation": "Walan, S., & Vinerean-Bernhoff, M. (2026). Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings. International Journal of Science and Mathematics Education, 24, Article 123.",
-      "evidence": "Öppen originalartikel: abstract, metod och diskussion"
-    },
-    {
-      "title": "General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: A repeated-vignette study",
-      "url": "https://doi.org/10.3389/fpsyg.2026.1992619",
-      "tags": [
-        "artificial-intelligence",
-        "digital-education",
-        "digital-competence"
-      ],
-      "summary": "I en enkät tog 487 kinesiska lärare ställning till fyra AI-scenarier i fast ordning. Bedömningarna varierade både mellan lärare och mellan scenarier för samma lärare. Studien mätte ställningstaganden och avsikter, inte faktisk undervisning eller effekten av att använda AI.",
-      "citation": "Sun, X. (2026). General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: A repeated-vignette study. Frontiers in Psychology, 17, Article 1992619.",
-      "evidence": "Utgivarens abstract: accepterad artikel; slutligt formaterad fulltext inte tillgänglig"
-    },
-    {
-      "title": "Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge",
-      "url": "https://doi.org/10.1111/bjet.70100",
-      "tags": [
-        "artificial-intelligence",
-        "digital-education",
-        "mathematics"
-      ],
-      "summary": "I ett randomiserat försök med engelska 16–18-åringar gav mänsklig matematikhandledning lägst upplevd svårighet och flest påbörjade uppgifter. AI-gruppen rapporterade mer ansträngning än gruppen med mänsklig handledare i den andra delen. Studien mätte reaktioner på en kort uppgift, inte varaktigt lärande.",
-      "citation": "Ennion, M., & McLellan, R. (2026). Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge. British Journal of Educational Technology. Advance online publication.",
-      "evidence": "Utgivarens abstract: försöksvillkor och resultat"
-    },
-    {
-      "title": "Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986",
-      "url": "https://doi.org/10.1093/auk/107.1.96",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "Hösträkningar av rovfåglar mellan 1934 och 1986 jämfördes med standardiserade perioder för varje art. Serien fångade nedgång och senare återhämtning hos flera arter som är känsliga för klorerade bekämpningsmedel. Den visar värdet av jämförbar mätinsats, men är inte en direkt räkning av hela häckningsbeståndet.",
-      "citation": "Bednarz, J. C., Klem, D., Jr., Goodrich, L. J., & Senner, S. E. (1990). Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986. The Auk, 107(1), 96–109.",
-      "evidence": "Original-PDF: metod och resultat; identitet bekräftad hos Oxford Academic"
-    },
-    {
-      "title": "Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse",
-      "url": "https://doi.org/10.1016/j.gecco.2024.e03150",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "Finska vilttrianglar kopplades till skogens och myrarnas egenskaper runt tjäder-, orr-, järp- och ripkullar. Sambanden varierade mellan arterna. Längre diken var kopplade till mindre tjäderkullar; samma resultat kan inte utan vidare överföras till orre. Studien analyserade befintliga observationer, inte ett dikningsförsök.",
-      "citation": "Ruottinen, K. M., Melin, M., Miettinen, J., Kervinen, M., Pakanen, V.-M., Forsman, J. T., & Rytkönen, S. (2024). Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse. Global Ecology and Conservation, 54, e03150.",
-      "evidence": "Original-PDF: metod, artspecifika resultat och diskussion"
-    },
-    {
-      "title": "Spreading free-riding snow sports represent a novel serious threat for wildlife",
-      "url": "https://doi.org/10.1098/rspb.2006.0434",
-      "tags": [
-        "ornithology",
-        "disturbance-ecology"
-      ],
-      "summary": "I de schweiziska Alperna ökade nivåerna av stresshormonmetaboliter när radiosändarförsedda orrar upprepade gånger stöttes upp ur sina vintergropar. En separat jämförelse visade högre nivåer i störda områden. Mätningen gäller fysiologisk stress; studien mätte inte direkt vad den betydde för överlevnad eller reproduktion.",
-      "citation": "Arlettaz, R., Patthey, P., Baltic, M., Leu, T., Schaub, M., Palme, R., & Jenni-Eiermann, S. (2007). Spreading free-riding snow sports represent a novel serious threat for wildlife. Proceedings of the Royal Society B: Biological Sciences, 274, 1219–1224.",
-      "evidence": "Original-PDF: experiment, miljöjämförelse och uttalad begränsning"
-    },
-    {
-      "title": "Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation",
-      "url": "https://doi.org/10.1002/ece3.9327",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "I ett norskt skogslandskap följdes hönor och kycklingar hos orre och tjäder i 41 år. Kycklingföda, predatorer, sorkar och vissa vädermått samvarierade med utfallet. I modellerna var mått på födotillgång viktigare än predation, men faktorerna var inte oberoende och analysen skiljer därför inte deras orsakseffekter helt åt.",
-      "citation": "Wegge, P., Moss, R., & Rolstad, J. (2022). Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation. Ecology and Evolution, 12, e9327.",
-      "evidence": "Original-PDF: hypoteser, resultat från modellval och begränsningar"
-    },
-    {
-      "title": "Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix)",
-      "url": "https://doi.org/10.51812/of.133920",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "I Mellansverige följdes orrtuppar under året. Spelplatsen var en tydlig geografisk utgångspunkt för deras rörelser, även om enskilda hanar kunde använda ett annat spel. Underlaget gäller hanar; det beskriver inte hönornas eller kycklingarnas rörelser.",
-      "citation": "Borecha, D. E., Willebrand, T., & Nielsen, O. K. (2017). Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix). Ornis Fennica, 94, 150–160.",
-      "evidence": "Institutionsdeponerad originalartikel: radiotelemetri, resultat och begränsningar"
-    },
-    {
-      "title": "Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix",
-      "url": "https://doi.org/10.2981/10-013",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "En finsk studie följde märkta orrhönor runt kläckningen. Mer blåbärsris i den använda miljön hängde samman med att minst en kyckling levde efter de första tio dagarna. Utfallet gäller om hela kullen gick förlorad, inte sannolikheten att varje enskild kyckling överlevde.",
-      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., & Siitari, H. (2010). Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix. Wildlife Biology, 16(4), 367–378.",
-      "evidence": "Utgivarens originalartikel: metod och överlevnadsutfall"
-    },
-    {
-      "title": "Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range",
-      "url": "https://doi.org/10.1007/s10344-015-0923-7",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "I den polska delen av Orawabäckenet minskade antalet spelande orrtuppar och området med kända spel krympte. Fler spel övergavs vid mindre närliggande myrar. Sambandet visar varför det är värt att följa både antal och plats, men bevisar inte att myrarnas storlek ensam orsakade nedgången.",
-      "citation": "Ciach, M. (2015). Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range. European Journal of Wildlife Research, 61(4), 623–627.",
-      "evidence": "Öppen originalartikel: stickprov vid spel, geografisk avgränsning och samband med myrarnas storlek"
-    },
-    {
-      "title": "Publish and perish: Hedging and fraud in scientific discourse",
-      "url": "https://doi.org/10.1038/sj.embor.7400964",
-      "tags": [
-        "information-literacy"
-      ],
-      "summary": "Roland diskuterar hur hård publiceringskonkurrens kan förändra hur forskare uttrycker säkerhet och redovisar misslyckanden. Texten är ett resonerande perspektiv på forskningskultur och språk, inte en mätning av hur vanligt forskningsfusk är.",
-      "citation": "Roland, M.-C. (2007). Publish and perish: Hedging and fraud in scientific discourse. EMBO Reports, 8(5), 424–428.",
-      "evidence": "Original-PDF: perspektivartikel; bibliografi verifierad i PubMed"
-    },
-    {
-      "title": "Effects of reduced grazing on population density and breeding success of black grouse in northern England",
-      "url": "https://doi.org/10.1046/j.1365-2664.2002.00753.x",
-      "summary": "I norra England jämfördes tio områden med minskat fårbete med tio mer intensivt betade referensområden. Antalet spelande hanar ökade i det första urvalet och en större andel hönor sågs med kull. Områdena matchades men lottades inte, så utfallet behöver inte gälla andra betesregimer.",
-      "citation": "Calladine, J., Baines, D., & Warren, P. (2002). Effects of reduced grazing on population density and breeding success of black grouse in northern England. Journal of Applied Ecology, 39, 772–780.",
-      "evidence": "Utgivarens originalstudie: studieupplägg och resultat i förlagets sammanfattning",
-      "tags": [
-        "ornithology"
-      ]
-    },
-    {
-      "title": "Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse",
-      "url": "https://doi.org/10.1098/rspb.2017.1528",
-      "summary": "I sydöstra Norge jämfördes häckningsutfall hos orre och tjäder med flera årtiondens temperatur- och vårdata. Häckningen försköts mindre än den första vårvärmen. Varmare vår förknippades med bättre utfall här, men forskarna kan inte utesluta att förändringar hos gnagare eller predatorer också bidrog.",
-      "citation": "Wegge, P., & Rolstad, J. (2017). Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse. Proceedings of the Royal Society B: Biological Sciences, 284, 20171528.",
-      "evidence": "Öppen originalartikel: figurer 2–3 och diskussion om alternativa förklaringar",
-      "tags": [
-        "ornithology",
-        "climate-change"
-      ]
-    },
-    {
-      "title": "Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems",
-      "url": "https://doi.org/10.1111/j.1365-2664.2008.01547.x",
-      "tags": [
-        "ornithology",
-        "disturbance-ecology"
-      ],
-      "summary": "I Alperna samvarierade antalet orrtuppar med typen av livsmiljö och tätheten av skidliftar. Forskarna använde antalet liftar som ett indirekt mått på vinteraktiviteter. Studien mätte lokalt antal, inte vad som hände med enskilda fåglar som blev störda.",
-      "citation": "Patthey, P., Wirthner, S., Signorell, N., & Arlettaz, R. (2008). Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems. Journal of Applied Ecology, 45(6), 1704–1711.",
-      "evidence": "Öppen originalartikel: resultat och diskussion om måttet på störning"
-    },
-    {
-      "title": "Evolution of black grouse leks: Female preferences benefit males in larger leks",
-      "url": "https://doi.org/10.1093/beheco/3.1.53",
-      "tags": [
-        "ornithology"
-      ],
-      "summary": "Större orrspel hade fler besök av hönor och fler parningar. Studien rapporterar högre genomsnittlig parningsframgång för hanar i större spel. Det är ett mått på parning, inte ett mått på hur många kycklingar som senare överlever.",
-      "citation": "Alatalo, R. V., Höglund, J., Lundberg, A., & Sutherland, W. J. (1992). Evolution of black grouse leks: Female preferences benefit males in larger leks. Behavioral Ecology, 3(1), 53–59.",
-      "evidence": "Abstract hos utgivaren, inte verifierad öppen PDF"
-    },
-    {
-      "title": "Short- and long-term population dynamical consequences of asymmetric climate change in black grouse",
-      "url": "https://doi.org/10.1098/rspb.2006.3538",
-      "tags": [
-        "ornithology",
-        "climate-change"
-      ],
-      "summary": "I Finland hade orrens fortplantning tidigarelagts samtidigt som temperaturen under tidig sommar inte hade förskjutits lika mycket. Författarna kopplade detta till kallare förhållanden efter kläckning och till häckningsutfall. Det är ett regionalt resultat, inte stöd för att alla tidigare vårar missgynnar orre.",
-      "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., Lindén, H., Lindström, J., & Siitari, H. (2006). Short- and long-term population dynamical consequences of asymmetric climate change in black grouse. Proceedings of the Royal Society B: Biological Sciences, 273(1597), 2009–2016.",
-      "evidence": "Öppen originalartikel; källtextens resultat samt institutionell bibliografipost"
     }
   ]
 }
