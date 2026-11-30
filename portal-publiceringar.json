@@ -84,7 +84,8 @@
       "vetenskaplig-briefing/lampor/index.html",
       "vetenskaplig-briefing/lararguide/index.html",
       "vetenskaplig-briefing/lararsamarbete/index.html",
-      "vetenskaplig-briefing/orbitaler/index.html"
+      "vetenskaplig-briefing/orbitaler/index.html",
+      "vetenskaplig-briefing/serie-och-parallell/index.html"
     ]
   },
   "events": {
@@ -225,6 +226,10 @@
         "kind": "published",
         "at": "2026-11-27T15:10:25+00:00",
         "commit": "d625126d890b5bd9c7b5cd01d9217f18b3c5e400"
+      },
+      {
+        "href": "vetenskaplig-briefing/serie-och-parallell/index.html",
+        "kind": "published"
       }
     ]
   }

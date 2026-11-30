@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varför beter sig ström och spänning olika i serie och parallell? | Vetenskaplig briefing | Explorations</title>
+  <meta name="description" content="Två lampor, ett batteri: följ laddningen, jämför spänningen och se vad som händer när du kopplar in en lampa till.">
+  <link rel="canonical" href="https://hktcr.github.io/explorations/vetenskaplig-briefing/serie-och-parallell/">
+  <script src="../../explorations-theme.js?v=20261122-theme-1"></script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../timkronikan/reportage/reportage.css?v=522ba811bf15b8">
+  <link rel="stylesheet" href="../../explorations-theme.css?v=20261122-theme-1">
+  <link rel="stylesheet" href="../briefing.css?v=20261124-2">
+  <link rel="stylesheet" href="../../reader-settings.css?v=20261122-theme-1" data-reader-settings-asset="style">
+  <script src="../../reader-settings.js?v=20261122-theme-1" data-reader-settings-asset="runtime" defer></script>
+</head>
+<body>
+<a class="skip" href="#innehall">Till innehållet</a>
+<header class="toolbar"><nav aria-label="Brödsmulor"><a href="../../index.html">Explorations</a> <span aria-hidden="true">/</span> <a href="../">Vetenskaplig briefing</a></nav></header>
+<main class="shell" id="innehall" tabindex="-1">
+<article class="brief-article"><header><p class="kicker">Vetenskaplig briefing · Fysik</p>
+<h1>Varför beter sig ström och spänning olika i serie och parallell?</h1>
+<p class="deck">I en seriekoppling måste lika mycket laddning passera varje lampa per sekund. I en parallellkoppling sitter lamporna mellan samma två elektriska punkter och får därför samma spänning. Skillnaden märks när du lägger till en lampa: i serie minskar strömmen genom hela slingan. I parallell kan den första lampan fortsätta som förut medan batteriet levererar mer ström.</p></header>
+<div class="story-body">
+<section aria-labelledby="laddningen">
+<h2 id="laddningen">Ström och spänning svarar på olika frågor</h2>
+<p>Strömmen säger hur mycket elektrisk laddning som passerar ett tvärsnitt per sekund. En ampere betyder en coulomb per sekund. Spänningen säger hur stor skillnaden i elektrisk potential är mellan två punkter. En volt motsvarar en joule per coulomb. Vi mäter därför ström <em>genom</em> en komponent och spänning <em>mellan</em> två punkter. Det är samma skillnad som mellan att fråga hur mycket laddning som går förbi per sekund och hur mycket energi som överförs per laddningsmängd.</p>
+<p>Batteriets kemi håller polerna på olika elektrisk potential. När kretsen sluts ändras det elektriska fältet i kretsen, och laddningar som redan finns i ledningarna börjar röra sig med en liten genomsnittlig drift. Lampan behöver inte vänta på att en elektron från batteriet ska nå fram. Med öppen brytare kan spänningen mellan batteripolerna finnas kvar trots att det inte går någon varaktig ström genom lampan. Se <a href="https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force">spänningskällan och polspänningen</a> och <a href="https://openstax.org/books/college-physics-2e/pages/20-1-current">skillnaden mellan elektrondrift och signal</a>.</p>
+</section>
+<section aria-labelledby="serie">
+<h2 id="serie">Serie: en enda väg för laddningen</h2>
+<p>Följ kretsen från batteriets pluspol. Den enda vägen går genom lampa A, sedan genom lampa B och tillbaka till minuspolen. Tänk dig att mer laddning passerade in i ledningsbiten mellan lamporna varje sekund än vad som passerade ut. Då skulle laddning hela tiden samlas där. En sådan obalans förändrar det elektriska fältet och därmed strömmen. När läget blivit stadigt finns ingen fortgående ansamling. Lika mycket laddning passerar per sekund före A, mellan A och B och efter B. Det är laddningens bevarande, inte att lamporna råkar vara likadana, som gör strömmen lika stor genom båda.</p>
+<figure><img src="serie.svg" width="520" height="250" alt="Batteri och två lampor i en enda slinga. Från plus går vägen genom A och B tillbaka till minus, utan förgrening."><figcaption>Serie: samma ström genom A och B. Ingen av lamporna förbrukar elektrisk laddning.</figcaption></figure>
+<p>I lamporna överförs elektrisk energi till värme och ljus. Den elektriska potentialen sjunker i den konventionella strömriktningen genom varje lampa, och batteriet upprätthåller skillnaden mellan kretsens båda ändar. Om ledningarnas resistans försummas motsvarar lampornas sammanlagda spänningsfall batteriets polspänning. Två likadana resistiva lampor i samma tillstånd får lika stora spänningsfall. Två olika resistorer delar däremot inte spänningen lika: den med större resistans får det större spänningsfallet när samma ström går genom båda. Se <a href="https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel">OpenStax om serie och parallell</a> och <a href="https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules">Kirchhoffs regler</a>.</p>
+<p>Jämför nu <em>en lampa</em> med <em>två lampor i samma slinga</em>, utan att ändra batteriets spänning. När den andra resistiva lampan läggs till ökar den totala resistansen. Därför minskar strömmen i hela slingan jämfört med enlampsfallet. Strömmen avtar alltså inte längs vägen mellan lamporna. Mät före och efter den första lampan i den nya kretsen: båda mätarna ska visa samma ström, även om båda visar mindre än i den första kretsen.</p>
+</section>
+<section aria-labelledby="parallell">
+<h2 id="parallell">Parallell: samma ändpunkter, två vägar</h2>
+<p>Följ i stället två grenar som börjar i samma förgrening och möts igen i en annan. Den ena grenen innehåller A och den andra B. Ledningsbitar som är elektriskt sammanbundna utan någon komponent emellan har i den ideala modellen samma potential och utgör en <em>nod</em>. Vänster ände på båda lamporna hör alltså till en och samma nod. Detsamma gäller de båda högra ändarna. Varje lampa ligger mellan samma två potentialer, och därför är spänningen densamma över båda. När de två noderna är anslutna direkt till batteriets poler är den gemensamma spänningen batteriets polspänning.</p>
+<figure><img src="parallell.svg" width="520" height="280" alt="Två gemensamma noder. Lampa A sitter i övre grenen och B i den undre; båda är anslutna till samma två punkter."><figcaption>Parallell: samma spänning över A och B. Strömmen in i förgreningen är summan av grenströmmarna.</figcaption></figure>
+<p>Vid förgreningen får den inkommande strömmen två vägar. I stadig drift lagras ingen nettoladdning där. Därför är strömmen i den gemensamma ledningen lika stor som grenströmmarna tillsammans. När lamporna är likadana går lika stor ström i båda grenarna. Med olika resistans får grenen med lägre resistans den större strömmen vid samma spänning. Strömmen tar alltså inte <em>bara</em> den väg som har minst resistans. Båda slutna grenarna kan leda samtidigt.</p>
+<p>Om du ansluter en andra likadan lampa i parallell till en ideal spänningskälla ändras inte spänningen över den första. Dess ström förblir därför densamma, samtidigt som batteriet levererar mer ström till de två grenarna tillsammans. Den totala resistansen som källan möter har minskat. Energi måste fortfarande komma från källan: när båda lamporna får samma energi per sekund som den ensamma lampan fick, behöver källan leverera mer energi per sekund.</p>
+</section>
+<section aria-labelledby="prova">
+<h2 id="prova">Prova med två mätare och en brytare</h2>
+<p>Bygg först en enkel krets i <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_sv.html">PhET:s likströmssimulator</a>. Behåll sedan samma batteri och lägg till en likadan lampa, först i serie och sedan i en parallellgren. Förutsäg vad som händer med den första lampans ström och med strömmen i den gemensamma ledningen vid batteriet. Sätt amperemetern så att den mäter den strömväg du vill undersöka. Sätt voltmeterns båda spetsar på varsin sida om lampan. I simulatorn finns en voltmeter och en beröringsfri strömmätare; i en verklig enkel krets kopplas en vanlig amperemeter in i serie där strömmen ska mätas. Sätt inte en amperemeter direkt över batteripolerna.</p>
+<p>Öppna därefter en brytare i en av parallellgrenarna. Lampan i den andra grenen kan fortsätta lysa: den har fortfarande en sluten väg till båda batteripolerna. Flytta brytaren till en gemensam ledning och öppna igen. Nu bryts båda vägarna. Samma krets kan ritas liggande, stående eller med korsande streck utan elektrisk kontakt. Det är vilka punkter som har elektrisk kontakt, inte hur bilden ser ut, som avgör.</p>
+<p>Be först om en förutsägelse och sedan om ett skäl: ”Var kan du följa en obruten väg?” eller ”Vilka två punkter jämför voltmetern?” I <a href="https://doi.org/10.1103/PhysRevPhysEducRes.17.020123">Ivanjek och kollegors diagnostiska studie</a> fick 1&nbsp;568 elever i Österrike och Tyskland svara på frågor om enkla kretsar i två led, med svar och motivering. Spänningsfrågorna var gruppens svåraste område i testet. Det är ett skäl att fråga separat om strömmen och spänningen, inte ett belägg för att en viss demonstration löser svårigheten.</p>
+<details class="brief-answer"><summary>Fördjupning: räkna på samma tre kopplingar</summary>
+<p>Välj ett idealt batteri på 6 V och modellera varje lampa som ett konstant motstånd på 12 Ω. En ensam lampa får 6 V och 0,50 A. Två i serie ger 24 Ω totalt, 0,25 A genom båda och 3 V över vardera. Två i parallell ger 6 V över vardera och 0,50 A i varje gren, alltså 1,00 A genom batteriet. Siffrorna följer av Ohms lag och laddningsbalansen i förgreningen. De är modellvärden. En verklig glödtråds resistans ändras när temperaturen ändras, så strömmen i serie behöver inte bli exakt hälften.</p>
+</details>
+</section>
+<section aria-labelledby="gransen">
+<h2 id="gransen">När en verklig lampa inte följer det enkla exemplet</h2>
+<p>En verklig spänningskälla kan få lägre polspänning när den belastas mer. Gemensamma ledningar och kontakter har också viss resistans. Om en ny parallellgren ökar strömmen i den gemensamma matningen kan spänningsfallet där öka. Då kan spänningen över den första lampan, och dess ström, minska något även när lamporna är parallellkopplade. Att båda lamporna har <em>samma spänning över sig</em> om de ligger mellan samma två noder är alltså en annan utsaga än att den spänningen <em>aldrig ändras</em> när källan belastas. <a href="https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force">OpenStax om inre resistans</a> beskriver den skillnaden.</p>
+<p>Fråga till sist vad som hålls konstant och vad som faktiskt jämförs. I serie är strömmen lika stor <em>på olika ställen i samma krets</em>. Den kan ändå ändras när du bygger om kretsen. I parallell är spänningen lika stor <em>mellan samma två noder</em>. Den kan ändå ändras om en verklig spänningskälla inte längre håller samma polspänning. Det är den skillnaden som gör att båda påståendena kan vara sanna samtidigt.</p>
+</section>
+
+<section class="sources" aria-labelledby="kallor"><h2 id="kallor">Källor och vad de tillför</h2><ul>
+<li>Ling, S. J., Sanny, J. &amp; Moebs, W. (2016). <em>University Physics Volume 2</em>. OpenStax. <a href="https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force">10.1</a> skiljer källspänning från polspänning under belastning; <a href="https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel">10.2</a> härleder sambanden för seriekopplade och parallellkopplade resistorer; <a href="https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules">10.3</a> förklarar laddningsbalansen och spänningarna runt en slinga.</li>
+<li>OpenStax. <em>College Physics 2e</em>, <a href="https://openstax.org/books/college-physics-2e/pages/20-1-current">20.1 Current</a>, särskilt avsnittet om elektronernas drift. Skiljer laddningarnas drifthastighet från hastigheten hos den elektriska signalen.</li>
+<li>Ivanjek, L., Morris, L., Schubatzky, T., Hopf, M., Burde, J.-P., Haagen-Schützenhöfer, C., Dopatka, L., Spatz, V. &amp; Wilhelm, T. (2021). Development of a two-tier instrument on simple electric circuits. <em>Physical Review Physics Education Research, 17</em>, 020123. <a href="https://doi.org/10.1103/PhysRevPhysEducRes.17.020123">DOI 10.1103/PhysRevPhysEducRes.17.020123</a>. En originalstudie om vad testfrågorna fångar, inte ett effektprov av demonstrationen ovan.</li>
+<li>PhET Interactive Simulations, University of Colorado Boulder. <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_sv.html">Circuit Construction Kit: DC</a>. Här kan kretsarna prövas med mätare; simulatorn är ett sätt att undersöka modellen, inte oberoende mätdata från ett verkligt batteri.</li>
+</ul></section></div></article>
+<nav class="anchor-bar brief-links" aria-label="Läs vidare"><a href="../../natverk/?format=vetenskaplig-briefing">Visa Vetenskaplig briefing i nätverket</a> <a href="../batteri/#brytaren">Vad händer i batteriet när kretsen sluts?</a> <a href="../lampor/">Hur blir ström till ljus?</a></nav>
+</main></body></html>
