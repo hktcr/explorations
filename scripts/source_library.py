@@ -31,6 +31,7 @@ PUBLISHER_PATHS = {
     "www.imy.se": ("/globalassets/dokument/rapporter/", "/verksamhet/dataskydd/"),
     "www.oecd.org": ("/en/publications/",),
     "www.riksdagen.se": ("/sv/dokument-och-lagar/",),
+    "www.skolinspektionen.se": ("/globalassets/02-beslut-rapporter-stat/granskningsrapporter/",),
     "www.skolverket.se": ("/download/", "/sok-publikationer/", "/prov-och-bedomning/",
                           "/larande-och-trygghet/", "/kompetensutveckling/"),
     "www.spsm.se": ("/laromedel/",),
