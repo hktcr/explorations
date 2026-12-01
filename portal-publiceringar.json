@@ -235,6 +235,11 @@
         "kind": "published",
         "at": "2026-11-30T21:46:41+00:00",
         "commit": "e8f6f9ca8114dc8f7a774cfed77bd8b499663832"
+      },
+      {
+        "href": "vetenskaplig-briefing/serie-och-parallell/index.html",
+        "kind": "updated",
+        "revision": "e14ca4f4af43e66d32e6b7785f82b94470b84d801f76aff5b1b5377f163aee79"
       }
     ],
     "gransessa": [
