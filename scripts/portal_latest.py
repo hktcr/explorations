@@ -63,7 +63,17 @@ def source_catalog(root):
                 raise ValueError('Ogiltig briefinglänk: ' + slug)
             path = 'vetenskaplig-briefing/' + slug + 'index.html'
             briefings[path] = dict(title=link.text(), href=path, slot='', format='Vetenskaplig briefing', number=len(briefings))
-    return {'redaktionen': editorial, 'essa': essays, 'briefing': briefings}
+    boundaries = {}
+    if (root / 'gransessa/index.json').is_file():
+        for number, item in enumerate(read('gransessa/index.json')):
+            slug = item['slug']
+            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                raise ValueError('Ogiltig adress för gränsessä')
+            path = f'gransessa/{slug}.html'
+            if not (root / path).is_file() or path in boundaries or not item['title'].strip():
+                raise ValueError('Ogiltig registrering av gränsessä')
+            boundaries[path] = dict(title=item['title'], href=path, slot='', format='Gränsessä', number=number)
+    return {'redaktionen': editorial, 'essa': essays, 'briefing': briefings, 'gransessa': boundaries}
 
 
 def timestamp(value):

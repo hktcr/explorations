@@ -68,6 +68,11 @@ def project(root):
         for row in novels:
             topics['noveller/' + row['slug'] + '.html'] = row['tags']
         groups.append(('Noveller', [(r['title'], 'noveller/' + r['slug'] + '.html') for r in novels]))
+    if (root / 'gransessa/index.json').is_file():
+        boundaries = data('gransessa/index.json')
+        for row in boundaries:
+            topics['gransessa/' + row['slug'] + '.html'] = row['tags']
+        groups.append(('Gränsessäer', [(r['title'], 'gransessa/' + r['slug'] + '.html') for r in boundaries]))
     dates = receipted_dates(data('portal-publiceringar.json'))
     formats, items, all_topics = [], [], {}
     for i, (label, entries) in enumerate(groups):

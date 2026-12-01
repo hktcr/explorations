@@ -62,6 +62,9 @@ def verify_and_project(section, path, commit):
         raise ValueError('Pages har ännu inte kvitterat detta innehållssläpp')
     first_success = min(successful)
     project(ROOT, receipt=(section, path, first_success, commit))
+    if (ROOT / 'innehall/mall.html').is_file():
+        from build_contents import project as project_contents
+        project_contents(ROOT)
     print(json.dumps({'path': path, 'commit': commit, 'pages_success_utc': first_success,
                       'public_sha256': sha256(public_bytes).hexdigest()}, ensure_ascii=False))
 
@@ -89,7 +92,7 @@ if __name__ == '__main__':
     args = parser.parse_args().args
     if len(args) == 1:
         verify_release(args[0])
-    elif len(args) == 3 and args[0] in ('redaktionen', 'essa', 'briefing'):
+    elif len(args) == 3 and args[0] in ('redaktionen', 'essa', 'briefing', 'gransessa'):
         verify_and_project(*args)
     else:
         parser.error('Ange COMMIT eller SECTION PUBLIC_PATH COMMIT')

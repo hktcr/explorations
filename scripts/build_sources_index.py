@@ -136,6 +136,15 @@ def catalog_sources(root, texts, add):
             href = f"noveller/{slug}.html"
             register("n:"+slug, href, row["title"], "Novell", root/href, "sources")
 
+    boundaries = root/"gransessa/index.json"
+    if boundaries.is_file():
+        for row in json.loads(boundaries.read_text(encoding="utf-8")):
+            slug = row["slug"]
+            if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+                raise ValueError("Ogiltig adress till gränsessä")
+            href = f"gransessa/{slug}.html"
+            register("g:"+slug, href, row["title"], "Gränsessä", root/href, "research")
+
 
 def essay_source_notes(source, references):
     """Bind a note only through a unique reference and a unique authored item ID."""
