@@ -66,3 +66,31 @@ test('a verified refresh updates the third row on the same permanent article lin
     assert.equal(doc.querySelectorAll('dl.portal-latest > div').length,3);
   } finally { w.close(); }
 });
+
+test('the homepage lists only today’s new publications, as titles in Swedish calendar time',()=>{
+  const dom=new JSDOM(fs.readFileSync('index.html','utf8'),{url:'https://example.org/explorations/',runScripts:'outside-only',pretendToBeVisual:true});
+  try {
+    const {window:w}=dom;
+    const doc=w.document;
+    let now=Date.parse('2026-12-01T04:30:00Z');
+    w.Date.now=()=>now;
+    w.fetch=async()=>({ok:false});
+    doc.querySelector('#recentEditions ul').innerHTML=[
+      ['2026-11-30T22:59:59Z','','Föregående svensk dag'],
+      ['2026-11-30T23:00:00Z','','Första i dag'],
+      ['2026-12-01T04:10:00Z','','Andra i dag'],
+      ['2026-11-29T04:10:00Z','2026-12-01T03:10:00Z','Bara uppdaterad'],
+      ['2026-12-01T05:10:00Z','','Framtida tid'],
+      ['','','Obekräftad publikation']
+    ].map(([p,u,title],i)=>'<li data-format="Essä" data-published="'+p+'" data-updated="'+u+'" data-order="'+i+'"><a href="artikel-'+i+'/index.html">'+title+'</a><small>Inte synlig i dagens lista</small></li>').join('');
+    w.eval(fs.readFileSync('portal-recent.js','utf8'));
+    const shelf=doc.getElementById('todayPublications'), titles=()=>[...shelf.querySelectorAll('li')].map(e=>e.textContent);
+    assert.deepEqual(titles(),['Andra i dag','Första i dag']);
+    assert.equal(shelf.hidden,false);
+    assert.equal(shelf.querySelectorAll('li a').length,2);
+    now=Date.parse('2026-12-01T23:01:00Z');
+    w.dispatchEvent(new w.Event('pageshow'));
+    assert.equal(shelf.hidden,true);
+    assert.deepEqual(titles(),[]);
+  } finally {dom.window.close();}
+});

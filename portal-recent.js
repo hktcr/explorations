@@ -10,6 +10,37 @@
   const clock = new Intl.DateTimeFormat('sv-SE', { timeZone:'Europe/Stockholm', dateStyle:'long', timeStyle:'medium' });
   const byPath = new Map(Array.from(list.children, row => [row.querySelector('a').getAttribute('href'), row]));
   const count = document.getElementById('recentCount');
+  const todayShelf = document.getElementById('todayPublications');
+  const stockholmDate = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Stockholm', year:'numeric', month:'2-digit', day:'2-digit'});
+  const todayLinks = new Map();
+  function refreshToday(items, now) {
+    if (!todayShelf) return;
+    const date = stockholmDate.format(now);
+    const list = todayShelf.querySelector('ul');
+    const active = document.activeElement;
+    const itemsToday = items.filter(item => Number.isFinite(item.published) && item.published <= now && stockholmDate.format(item.published) === date)
+      .sort((a,b) => b.published - a.published || b.order - a.order);
+    const live = new Set();
+    let cursor = list.firstElementChild;
+    for (const item of itemsToday) {
+      const source = item.row.querySelector('a');
+      const href = source.getAttribute('href');
+      live.add(href);
+      let row = todayLinks.get(href);
+      if (!row) {
+        row = document.createElement('li');
+        row.append(document.createElement('a'));
+        row.firstChild.href = href;
+        todayLinks.set(href,row);
+      }
+      if (row.firstChild.textContent !== source.textContent) row.firstChild.textContent = source.textContent;
+      if (cursor !== row) list.insertBefore(row,cursor);
+      cursor = row.nextElementSibling;
+    }
+    for (const [href,row] of todayLinks) if (!live.has(href)) {row.remove();todayLinks.delete(href);}
+    todayShelf.hidden = itemsToday.length === 0;
+    if (active && active !== document.activeElement && list.contains(active)) active.focus({preventScroll:true});
+  }
   let lastGood = 0;
   let lastAttempt = 0;
   let polling;
@@ -120,6 +151,7 @@
   function refresh() {
     const now = Date.now();
     const items = readItems();
+    refreshToday(items,now);
     const focused = document.activeElement;
     clearTimeout(timer);
     // A pending receipt can identify the latest edition, but cannot qualify it for colour.
