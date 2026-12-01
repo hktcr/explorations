@@ -6,7 +6,7 @@
   const day = 24 * 60 * 60 * 1000;
   const list = shelf.querySelector('ul');
   const status = document.getElementById('recentCheck');
-  const interval = 5 * 60 * 1000;
+  const interval = 15 * 60 * 1000;
   const clock = new Intl.DateTimeFormat('sv-SE', { timeZone:'Europe/Stockholm', dateStyle:'long', timeStyle:'medium' });
   const byPath = new Map(Array.from(list.children, row => [row.querySelector('a').getAttribute('href'), row]));
   const count = document.getElementById('recentCount');
@@ -128,7 +128,10 @@
   }
   function schedule() {
     clearTimeout(polling);
-    if (!document.hidden && !running) polling = setTimeout(check, Math.max(0, lastAttempt + interval - Date.now()));
+    if (document.hidden || running) return;
+    const now = Date.now();
+    const quarter = Math.floor(now / interval) * interval;
+    polling = setTimeout(check, lastAttempt < quarter ? 0 : quarter + interval - now);
   }
   async function check() {
     if (document.hidden || running) return;

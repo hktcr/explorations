@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "path": "portal-landscapes/2026-12-01-morgon-soderasen.webp",
+      "start": "2026-12-01T00:12:00+01:00",
+      "end": "2026-12-01T12:05:00+01:00"
+    },
+    {
+      "path": "portal-landscapes/2026-12-01-middag-bohuslan.webp",
+      "start": "2026-12-01T12:05:00+01:00",
+      "end": "2026-12-01T18:15:00+01:00"
+    },
+    {
+      "path": "portal-landscapes/2026-12-01-kvall-south-downs.webp",
+      "start": "2026-12-01T18:15:00+01:00",
+      "end": "2026-12-02T00:12:00+01:00"
+    }
+  ]
+}

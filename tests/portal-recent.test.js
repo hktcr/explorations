@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {JSDOM}=require('jsdom');
 
-test('rolling publications, verified five-minute refresh, focus and last good data',async()=>{
+test('rolling publications, verified refresh at each quarter-hour, focus and last good data',async()=>{
   const dom=new JSDOM(fs.readFileSync('index.html','utf8'),{url:'https://example.org/explorations/',runScripts:'outside-only',pretendToBeVisual:true});
   const w=dom.window;
   try {
@@ -27,13 +27,14 @@ test('rolling publications, verified five-minute refresh, focus and last good da
     const doc=w.document, rows=()=>[...doc.querySelectorAll('#recentEditions li:not([hidden])')];
     assert.deepEqual(rows().map(r=>r.querySelector('a').textContent),['revised','just-in','old-essay']);
     assert.deepEqual(rows().filter(r=>r.classList.contains('recent-publication')).map(r=>r.firstChild.textContent),['just-in']);
+    assert.equal([...tasks.values()].find(t=>t.fn.name==='check').delay, 900000);
     const text=doc.getElementById('recentCheck').textContent;
     assert.match(text,/25 oktober 2026.*03:30:00/);
     const focus=rows()[1].querySelector('a');focus.focus();now++;
     w.dispatchEvent(new w.Event('pageshow'));assert.ok(!focus.parentNode.classList.contains('recent-publication'));
     hidden=true;doc.dispatchEvent(new w.Event('visibilitychange'));
     assert.ok(![...tasks.values()].some(t=>t.fn.name==='check'));
-    now+=310000;hidden=false;doc.dispatchEvent(new w.Event('visibilitychange'));
+    now+=910000;hidden=false;doc.dispatchEvent(new w.Event('visibilitychange'));
     assert.equal([...tasks.values()].find(t=>t.fn.name==='check').delay,0);
     const err=poll();fulfill({ok:false});await err;
     assert.match(doc.getElementById('recentCheck').textContent,/fördröjd/);

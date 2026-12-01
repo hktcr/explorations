@@ -1,0 +1,67 @@
+#portalLandscapeToggle {
+  position:absolute;
+  inset-block-start:max(.5rem,env(safe-area-inset-top));
+  inset-inline-start:max(.5rem,env(safe-area-inset-left));
+  z-index:2;
+  display:grid;
+  place-items:center;
+  min-width:44px;
+  min-height:44px;
+  padding:0;
+  border:1px solid transparent;
+  border-radius:50%;
+  color:var(--meta);
+  background:var(--bg);
+  cursor:pointer;
+}
+#portalLandscapeToggle:hover,
+#portalLandscapeToggle[aria-pressed="true"] {
+  border-color:var(--line);
+  color:var(--text);
+}
+#portalLandscape {
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+html[data-portal-landscape] body { isolation:isolate; }
+html[data-portal-landscape] #portalLandscape { z-index:-1; }
+html[data-portal-landscape] {
+  --landscape-veil:252 252 252;
+}
+html[data-portal-landscape] body[data-view] {
+  color-scheme:light;
+  --bg:#fcfcfc;
+  --text:#222222;
+  --head:#982c22;
+  --accent:#a03327;
+  --meta:#505050;
+  --card:#ffffff;
+  --line:rgba(0,0,0,.18);
+}
+html[data-portal-landscape] .portal-search-line #portalSources {
+  color:#965000;
+}
+html[data-portal-landscape] #portalLandscape::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(ellipse 48% 65% at 50% 30%,rgb(var(--landscape-veil) / .98) 28%,rgb(var(--landscape-veil) / .75) 66%,transparent 100%),
+    linear-gradient(rgb(var(--landscape-veil) / .15),rgb(var(--landscape-veil) / .32) 40%,rgb(var(--landscape-veil) / .92));
+}
+html[data-portal-landscape] body[data-view] .portal-search-line #searchInput {
+  background:rgb(var(--landscape-veil) / .94);
+}
+@media (max-width:600px) {
+  html[data-portal-landscape] #portalLandscape::after {
+    background:linear-gradient(rgb(var(--landscape-veil) / .46),rgb(var(--landscape-veil) / .96) 23%,rgb(var(--landscape-veil) / .96) 68%,rgb(var(--landscape-veil) / .85));
+  }
+}
+@media (forced-colors:active) {
+  #portalLandscape { display:none!important; }
+}
