@@ -50,9 +50,15 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 #mainContent .daily-picture,#mainContent .portal-latest{display:none!important}
 #todayPublicationsHeading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 </style>
+<link rel="stylesheet" href="portal-landscape.css?v=1">
+<script src="portal-landscape.js?v=1" defer></script>
 </head>
 <body data-network-release="20261109-teaching-1">
 <a class="skip-link" href="#mainContent" lang="sv">Till innehållet</a>
+<button type="button" id="portalLandscapeToggle" lang="sv" aria-pressed="false" aria-label="Visa landskapsbakgrund" title="Landskapsbakgrund" hidden>
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 17l6-8 4 5 3-4 5 7H3z"/><circle cx="16" cy="6" r="1.5"/></svg>
+</button>
+<div id="portalLandscape" aria-hidden="true" hidden></div>
 <header class="library-header" id="searchFirst"><h1><a href="./" aria-label="Explorations – till portalen">Explorations</a></h1><p>A growing library of deep dives into fascinating topics</p><span data-xr-theme-slot></span></header>
 <main id="mainContent" tabindex="-1">
 <div class="search-container" lang="sv"><div class="portal-search-line"><form id="searchForm" role="search"><label for="searchInput" class="visually-hidden">Sök i essäer, Vetenskaplig briefing, Redaktionens inlägg och källtitlar</label><input type="search" class="search-input" id="searchInput" aria-label="Sök i hela biblioteket" aria-describedby="searchHelp" placeholder="Vad vill du utforska?" autocomplete="off" maxlength="240"><button type="button" id="clearSearch" class="search-clear" aria-label="Rensa sökningen" hidden>×</button></form>
