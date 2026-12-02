@@ -1,0 +1,39 @@
+name: Portal search release verification
+on:
+  push:
+    branches: [codex/portal-source-search-qa]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node scripts/inject-reader-settings.cjs
+      - run: |
+          python3 scripts/build_search_index.py
+          sha256sum natverk-index.json sok-index.json > /tmp/explorations-generated
+          python3 scripts/build_search_index.py
+          sha256sum -c /tmp/explorations-generated
+          git diff --exit-code
+      - run: node scripts/validate-network.cjs
+      - run: node --test
+      - run: npm install --prefix "$RUNNER_TEMP/xr-qa" --no-audit --no-fund playwright
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/explorations-http 2>&1 &
+          node .github/portal-search-qa.cjs
+  live:
+    needs: preflight
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --prefix "$RUNNER_TEMP/xr-qa" --no-audit --no-fund playwright
+      - run: node .github/portal-search-qa.cjs
+        env: {QA_LIVE: 'true'}
