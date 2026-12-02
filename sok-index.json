@@ -2,8 +2,40 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "79e2944cf1bf75f8",
+  "contentHash": "247bdedf44881fbf",
   "artiklar": [
+    {
+      "slug": "el-och-magnetism",
+      "titel": "Varför vrider sig kompassnålen?",
+      "amne": "Fysik Ellära Elektricitet Magnetism Elektromagnetism Induktion",
+      "avsnitt": [
+        {
+          "ankare": "section-1",
+          "rubrik": "En ledning över en kompass",
+          "text": "På bordet ligger en kompass. Nålen har kommit till ro. Alldeles ovanför den löper en kopparledning i nålens längdriktning. Ledningen hör till en krets med batteri, lampa och strömbrytare. Vad kommer att hända när någon trycker på knappen? Den som har ritat kopplingsschemat kan förutsäga att lampan tänds. Men schemat ger få ledtrådar om det som händer på bordet bredvid lampan. När kretsen sluts vrider sig nålen åt sidan. Den stannar i sitt nya läge medan lampan lyser. När kretsen bryts svänger nålen tillbaka. Byter man plats på ledningarna vid batteriets poler och sluter kretsen igen, lyser glödlampan som förut. Den här gången vrider sig nålen åt andra hållet. Lampans ljus berättar att det går ström. Kompassen avslöjar dessutom att strömmen har en riktning. Det var ett sådant samband som den danske fysikern Hans Christian Ørsted beskrev 1820. En kompass är själv en liten magnet. Den kan vrida sig därför att det finns ett magnetfält där den ligger. Innan strömmen slås på följer nålen jordfältets horisontella riktning. När strömmen går tillkommer ledningens magnetfält. Nålen ställer in sig efter det sammanlagda fältet. Därför behöver den heller inte vrida sig ett helt kvarts varv. 1 2"
+        },
+        {
+          "ankare": "section-2",
+          "rubrik": "Ett fält som går runt ledningen",
+          "text": "Föreställ dig nu att ledningen går rakt upp genom bordsskivan och att det står små kompasser runt den. Hur skulle nålarna ligga om ledningens fält dominerade? Man kunde vänta sig att de pekade in mot tråden, som om den lockade till sig deras nordändar. I stället skulle varje nål ligga längs en tangent till en cirkel runt tråden. Går man ett varv runt den, har man också gått ett varv runt magnetfältets riktning. Böj ledningen till en ring. Inne i ringen bidrar strömmen på båda sidor med magnetfält åt samma håll. Linda fler varv direkt intill varandra så får du en spole. Vid samma ström kan många tätt lindade varv tillsammans ge ett betydligt starkare fält inne i spolen. Stick in en kärna av mjukt järn så förstärks det ytterligare. På det sättet kan en knapp som sluter en krets också slå på en elektromagnet. Men hur kan kompassnålen själv vara en magnet utan vare sig batteri eller sladd? Här tar vardagsbilden av ström i en tråd slut. Elektroner har en inneboende kvantegenskap som kallas spinn och som ger dem ett magnetiskt moment. I järn kan många atomers magnetiska moment ordna sig åt samma håll inom små områden, domäner. Om tillräckligt många domäner är riktade åt ungefär samma håll kan en bit material ha ett eget bestående magnetfält. Det är därför nålen kan svara på fältet från ledningen redan vid första knapptryckningen. 1 2"
+        },
+        {
+          "ankare": "section-3",
+          "rubrik": "Magneten som måste hejda sig",
+          "text": "Byt ut batteriet mot en känslig mätare med nollan i mitten. Kretsen består nu av mätaren och en spole. För en stavmagnets nordände in i spolen. Visaren gör ett utslag. Stanna med magneten mitt i spolen, där dess fält är starkt. Nu kommer försökets märkligaste ögonblick. Visaren återvänder till noll. Dra tillbaka magneten längs samma väg, så slår visaren åt motsatt håll. Det som förenar rörelserna är en förändring i hur magnetfältet passerar genom trådvarvens yta. Fysiker kallar måttet på detta för magnetiskt flöde. Tänk på en ram som hålls i ett jämnt fält. Flödet är störst i belopp när fältet går vinkelrätt genom ramens yta. Vrid ramen ett kvarts varv så att fältet löper längs ytan, och flödet genom den blir noll. Magneten kan alltså ligga stilla medan en vridning av själva spolen åstadkommer en flödesändring. Michael Faradays induktionslag knyter den inducerade spänningen till hur snabbt flödet genom varven förändras. Gör man samma rörelse på kortare tid blir spänningen i genomsnitt större under rörelsen. Är kretsen sluten kan spänningen driva en ström. Bryter man kretsen kan en spänning fortfarande uppstå mellan spolens ändar. På den punkten liknar spolen ett batteri med öppen strömbrytare. Den viktiga skillnaden visar sig när handen håller magneten alldeles stilla och flödet upphör att förändras. 3"
+        },
+        {
+          "ankare": "section-4",
+          "rubrik": "Varifrån kommer ljuset på cykeln?",
+          "text": "På en cykel med navdynamo upprepas spolens försök för varje hjulvarv. Magneter roterar i förhållande till spolar, flödet genom varven växlar och en spänning uppstår. När lyktan är ansluten kan en ström gå genom kretsen. Ändå saknas något i beskrivningen. Om det räckte att äga en magnet, varför behöver cyklisten över huvud taget trampa? Svaret går att känna med handen i spolförsöket om strömmen är tillräckligt stor. När magneten närmar sig ger den inducerade strömmen ett eget magnetfält som motverkar ökningen av flödet. När magneten dras bort byter strömmen riktning, och dess fält motverkar i stället minskningen. Detta kallas Lenz lag. I generatorn märks samma samband som ett bromsande vridmoment när ström tas ut. För att hålla farten måste cyklisten då utföra mer arbete. Den elektriska energi som når lampan går att spåra tillbaka till det arbetet. Sätt i stället en strömförande spole i ett yttre magnetfält och låt den vrida sig på en axel. På spolens motsatta sidor går strömmen åt motsatta håll. De magnetiska krafterna kan då bilda ett kraftpar som vrider spolen. Där finns elmotorns grundidé. Samma slags delar kan alltså hjälpa oss att följa energin åt båda håll. I generatorn driver hjulet den elektriska kretsen. I motorn kan den elektriska kretsen driva hjulet. 3 4"
+        },
+        {
+          "ankare": "section-5",
+          "rubrik": "Från cykellyktan till ögat",
+          "text": "När lyktan tänds återstår en sista sträcka. Mellan lyktan och ögat löper ingen kopparledning. Ändå fortsätter berättelsen om elektricitet och magnetism också där. Under 1800-talet samlade James Clerk Maxwell sambanden i en teori där också ett elektriskt fält som förändras över tid bidrar till magnetfältets cirkulation. Ekvationerna hade en oväntad lösning. En störning i det elektromagnetiska fältet kunde breda ut sig som en våg, också genom tomrum. Den hastighet som följde ur teorin överensstämde med ljusets uppmätta hastighet. Synligt ljus hör till dessa vågor, liksom radiovågor. Det som skiljer dem åt är bland annat hur snabbt fälten svänger. På bordet kunde vi fråga vilket håll en kompassnål skulle vrida sig åt. Vid spolen kunde vi förutsäga exakt när mätaren skulle återgå till noll. Ingen av observationerna ensam avslöjar att ljus är en elektromagnetisk våg. Men samma teori rymmer alla tre. Det är i den meningen el och magnetism hör ihop på djupet. När cyklisten trampar i mörkret möter vi sambandet två gånger under ett enda ögonblick. Först i navet där rörelsen ger en spänning, sedan i ljuset som låter oss se vägen. 5"
+        }
+      ]
+    },
     {
       "slug": "the-lesson-that-leaves-room-to-think",
       "titel": "The Lesson That Leaves Room to Think",

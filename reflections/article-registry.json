@@ -381,6 +381,17 @@
       "toolbarSelector": ".toolbar",
       "metaSelector": ".meta",
       "loadMode": "static"
+    },
+    {
+      "id": "EXP#38",
+      "slug": "el-och-magnetism",
+      "title": "Varför vrider sig kompassnålen?",
+      "path": "el-och-magnetism/index.html",
+      "rootSelector": "main article",
+      "toolbarSelector": ".toolbar",
+      "metaSelector": ".meta",
+      "loadMode": "static",
+      "language": "sv"
     }
   ]
 }

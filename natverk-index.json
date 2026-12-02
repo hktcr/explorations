@@ -2,8 +2,27 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "79e2944cf1bf75f8",
+  "contentHash": "247bdedf44881fbf",
   "artiklar": [
+    {
+      "slug": "el-och-magnetism",
+      "id": "EXP#38",
+      "titel": "Varför vrider sig kompassnålen?",
+      "amne": "Fysik Ellära Elektricitet Magnetism Elektromagnetism Induktion",
+      "excerpt": "En undersökning av hur el och magnetism hänger ihop, från en ledning över en kompass till ljuset från en cykellykta.",
+      "datum": "2 december 2026",
+      "lastid": "≈ 6 min läsning",
+      "ord": 665,
+      "avsnitt": 5,
+      "nyckelord": [
+        "sig",
+        "kretsen",
+        "samma",
+        "går",
+        "strömmen",
+        "håll"
+      ]
+    },
     {
       "slug": "the-lesson-that-leaves-room-to-think",
       "id": "EXP#37",
@@ -709,6 +728,21 @@
     }
   ],
   "kanter": [
+    {
+      "a": "el-och-magnetism",
+      "b": "before-particles-quantum-fields",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-02",
+      "type": "prerequisite",
+      "reason": "Kompassessän följer det klassiska elektromagnetiska fältet från ledningen till ljuset. Fältessän fördjupar samma exempel genom att beskriva fotonen som ett kvantum av fältet.",
+      "terms": [
+        "elektromagnetiskt fält",
+        "ljus",
+        "foton"
+      ],
+      "reviewer": "gAIa VEP",
+      "vikt": 1
+    },
     {
       "a": "cellular-respiration-demystified",
       "b": "krebs-cycle",

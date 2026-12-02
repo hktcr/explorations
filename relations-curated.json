@@ -4,6 +4,7 @@
   "reviewedAt": "2026-11-07",
   "reviewer": "gAIa VEP",
   "relations": [
+    {"a":"el-och-magnetism","b":"before-particles-quantum-fields","status":"reviewed","reviewedAt":"2026-12-02","type":"prerequisite","reason":"Kompassessän följer det klassiska elektromagnetiska fältet från ledningen till ljuset. Fältessän fördjupar samma exempel genom att beskriva fotonen som ett kvantum av fältet.","terms":["elektromagnetiskt fält","ljus","foton"]},
     {"a":"cellular-respiration-demystified","b":"krebs-cycle","status":"reviewed","type":"same-phenomenon","reason":"Båda essäerna förklarar cellandningens energiflöde. Den ena ger helheten, medan den andra fördjupar citronsyracykeln och dess koppling till elektrontransportkedjan.","terms":["cellandning","citronsyracykeln","NADH","ATP"]},
     {"a":"cellular-respiration-demystified","b":"origin-of-life","status":"reviewed","type":"mechanism","reason":"Den moderna cellens membranbundna protongradient visar en utvecklad mekanism av samma slag som hypoteserna om tidiga geokemiska energigradienter försöker förklara uppkomsten av.","terms":["protongradient","membran","kemiosmos","energiomsättning"]},
     {"a":"krebs-cycle","b":"origin-of-life","status":"reviewed","type":"mechanism","reason":"Essäerna möts i frågan om hur geokemiska reaktionsnätverk kan ha utvecklats till den organiserade kolmetabolism som senare liv använder.","terms":["metabolism","reaktionsnätverk","kolkemi","hydrotermala källor"]},

@@ -57,6 +57,7 @@
       "disengaged-teen/index.html",
       "djur-kloning/index.html",
       "egg-coagulation-lab/index.html",
+      "el-och-magnetism/index.html",
       "fitness-and-possibility/index.html",
       "hugging-face-incident/index.html",
       "instructional-material-architecture/index.html",
@@ -179,6 +180,10 @@
         "kind": "published",
         "at": "2026-11-24T06:13:00Z",
         "commit": "6a7f10a1f309a9d2c411288a6facbc222b218eed"
+      },
+      {
+        "href": "el-och-magnetism/index.html",
+        "kind": "published"
       }
     ],
     "briefing": [

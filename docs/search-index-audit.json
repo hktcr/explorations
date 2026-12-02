@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "slug": "el-och-magnetism",
+      "bodyBlocks": 16,
+      "headings": 5,
+      "referenceTitleLines": 5,
+      "authoredReferenceTitleLines": 5,
+      "enrichedReferenceTitles": [],
+      "unresolvedTitles": []
+    },
+    {
       "slug": "the-lesson-that-leaves-room-to-think",
       "bodyBlocks": 113,
       "headings": 16,
@@ -562,9 +571,9 @@
       "unresolvedTitles": []
     }
   ],
-  "totalArticles": 37,
-  "totalReferenceTitleLines": 700,
-  "totalAuthoredReferenceTitleLines": 694,
+  "totalArticles": 38,
+  "totalReferenceTitleLines": 705,
+  "totalAuthoredReferenceTitleLines": 699,
   "totalEnrichedReferenceTitleRows": 6,
   "externalRequests": 0,
   "externalRequestsScope": "Offline index generation only; prior metadata lookups are attributed in reference-title-enrichment.json."
