@@ -7,10 +7,15 @@ const delay=()=>new Promise(r=>setTimeout(r,155));
 const response=data=>({ok:true,json:async()=>data});
 async function harness(options={}){
  const dom=new JSDOM(fs.readFileSync(path.join(ROOT,'index.html'),'utf8'),{url:'https://example.org/explorations/',runScripts:'outside-only',pretendToBeVisual:true});
- await tick();const w=dom.window;w.fetch=url=>url.startsWith('natverk-index')?Promise.resolve(response(json('natverk-index.json'))):(options.fetch?options.fetch():Promise.resolve(response(json('landing-search-index.json'))));
+ await tick();const w=dom.window;w.fetch=url=>{
+  const pathname=new URL(url,w.location.href).pathname;
+  if(pathname.endsWith('/natverk-index.json'))return Promise.resolve(response(json('natverk-index.json')));
+  if(pathname.endsWith('/kallor-index-v2.json'))return options.sourceFetch?options.sourceFetch():Promise.resolve(response(json('kallor-index-v2.json')));
+  return options.fetch?options.fetch():Promise.resolve(response(json('landing-search-index.json')));
+ };
  w.localStorage.setItem('private-comment-sentinel','do-not-touch');
  for(const script of w.document.querySelectorAll('script:not([src])'))w.eval(script.textContent);
- for(const file of ['search-engine.js','landing.js','bibliotek.js'])w.eval(fs.readFileSync(path.join(ROOT,file),'utf8'));
+ for(const file of ['search-engine.js','kallor/taggfilter.js','source-search.js','landing.js','bibliotek.js'])w.eval(fs.readFileSync(path.join(ROOT,file),'utf8'));
  w.document.dispatchEvent(new w.Event('DOMContentLoaded'));await tick();
  const el=id=>w.document.getElementById(id);
  return{dom,w,el,async type(q){el('searchInput').value=q;el('searchInput').dispatchEvent(new w.Event('input'));await delay();await tick();},click(id){el(id).click();},close(){assert.equal(w.localStorage.getItem('private-comment-sentinel'),'do-not-touch');dom.window.close();}};
@@ -23,8 +28,8 @@ test('main search opens a briefing in its own group and links to the matching pa
  try{
   await h.type('"testord för sökfönstret"');
   const results=h.el('traffar');
-  assert.deepEqual([...results.querySelectorAll('.xr-search-group')].map(n=>n.textContent),['Vetenskaplig briefing']);
-  assert.equal(results.querySelector('h2 a').getAttribute('href'),'vetenskaplig-briefing/prov/');
+  assert.deepEqual([...results.querySelectorAll('.xr-search-group')].map(n=>n.textContent),['Vetenskapliga briefingar']);
+  assert.equal(results.querySelector('.search-result h3 a').getAttribute('href'),'vetenskaplig-briefing/prov/');
   assert.equal(results.querySelector('.snippet-jump').getAttribute('href'),'vetenskaplig-briefing/prov/#del');
   assert.match(results.querySelector('mark').textContent,/testord/);
   assert.doesNotMatch(results.textContent,/Ingen träff|undefined/);
@@ -37,7 +42,7 @@ test('an older essay-only search index retains its full text while retry can rec
  const h=await harness({fetch:()=>Promise.resolve(response(current))});
  try{
   await h.type('"recalibrating global data center"');
-  assert.match(h.el('traffar').querySelector('h2 a').href,/ai-environmental-impact/);
+  assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/ai-environmental-impact/);
   assert.match(h.el('natverkStatus').textContent,/Sökuppgifter för Vetenskaplig briefing saknas/);
   assert.equal(h.el('retrySearch').hidden,false);
   current={...data,briefings:[]};
@@ -52,8 +57,8 @@ test('landing starts with search; all original card nodes survive repeated overv
  assert.deepEqual([...h.el('articlesGrid').querySelectorAll('.article-card')],cards);assert.equal(h.w.document.activeElement.id,'searchInput');}finally{h.close();}
 });
 test('live search produces relevance results and body/reference snippets without private storage mutation',async()=>{
- const h=await harness();try{await h.type('protein');assert.equal(h.w.document.body.dataset.view,'results');assert.match(h.el('traffar').querySelector('h2 a').href,/egg-coagulation/);assert.ok(h.el('traffar').querySelector('mark'));assert.match(h.el('natverkStatus').textContent,/Sorterade efter relevans/);
- await h.type('"recalibrating global data center"');assert.match(h.el('traffar').textContent,/Källtitelrad/);assert.match(h.el('traffar').querySelector('h2 a').href,/ai-environmental-impact/);}finally{h.close();}
+ const h=await harness();try{await h.type('protein');assert.equal(h.w.document.body.dataset.view,'results');assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/egg-coagulation/);assert.ok(h.el('traffar').querySelector('mark'));assert.match(h.el('natverkStatus').textContent,/Sorterade efter relevans/);
+ await h.type('"recalibrating global data center"');assert.match(h.el('traffar').textContent,/Källtitelrad/);assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/ai-environmental-impact/);}finally{h.close();}
 });
 test('late index response cannot reopen results after Alla essäer or Escape',async()=>{
  let resolve;const p=new Promise(r=>resolve=r);const h=await harness({fetch:()=>p});try{await h.type('protein');h.click('showAll');resolve(response(json('landing-search-index.json')));await tick();await tick();assert.equal(h.w.document.body.dataset.view,'all');assert.ok(h.el('traffar').hidden);assert.match(h.el('natverkStatus').textContent,/37 essäer/);
@@ -88,12 +93,12 @@ test('Swedish retry and no-JS fallback notices declare their language',async()=>
 });
 test('result text uses declared essay language, Swedish UI and unknown bibliography language',async()=>{
  const h=await harness();try{
-  await h.type('protein');assert.equal(h.el('traffar').lang,'sv');assert.equal(h.el('traffar').querySelector('h2 a').lang,'en');assert.equal(h.el('traffar').querySelector('.result-kicker').lang,'en');assert.equal(h.el('traffar').querySelector('.snippet-evidence').lang,'en');assert.equal(h.el('traffar').querySelector('.snippet-heading').lang,'en');
+  await h.type('protein');assert.equal(h.el('traffar').lang,'sv');assert.equal(h.el('traffar').querySelector('.search-result h3 a').lang,'en');assert.equal(h.el('traffar').querySelector('.result-kicker').lang,'en');assert.equal(h.el('traffar').querySelector('.snippet-evidence').lang,'en');assert.equal(h.el('traffar').querySelector('.snippet-heading').lang,'en');
   await h.type('"recalibrating global data center"');const evidence=h.el('traffar').querySelector('.snippet-evidence');assert.equal(evidence.getAttribute('lang'),'');assert.match(h.el('traffar').querySelector('.snippet-jump').getAttribute('aria-label'),/^Till källreferensen i sökträff EXP#17, utdrag \d$/);
  }finally{h.close();}
 });
 test('metadata-enriched title search is labelled as metadata, not verified scientific support',async()=>{
- const h=await harness();try{await h.type('"Radiocarbon dates of two musk ox vertebrae"');assert.match(h.el('traffar').textContent,/Källtitel från bibliografiska metadata/);assert.match(h.el('traffar').querySelector('h2 a').href,/muskoxen-norway/);assert.ok(!h.el('traffar').textContent.includes('Verified'));assert.equal(h.el('traffar').querySelector('.snippet-evidence').getAttribute('lang'),'');}finally{h.close();}
+ const h=await harness();try{await h.type('"Radiocarbon dates of two musk ox vertebrae"');assert.match(h.el('traffar').textContent,/Källtitel från bibliografiska metadata/);assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/muskoxen-norway/);assert.ok(!h.el('traffar').textContent.includes('Verified'));assert.equal(h.el('traffar').querySelector('.snippet-evidence').getAttribute('lang'),'');}finally{h.close();}
 });
 test('only the search guidance and legend fold, with all three latest links and the search field kept outside',async()=>{
  const h=await harness();
@@ -131,4 +136,39 @@ test('network search carries the current Swedish query and clears it on return t
   } finally {
     h.close();
   }
+});
+
+test('main search finds a publication by DOI and exact phrase, with a type filter and record link',async()=>{
+ const h=await harness();
+ try {
+  await h.type('10.1103/physrevphyseducres.17.020123');
+  const results=h.el('traffar');
+  const card=[...results.querySelectorAll('.search-result')].find(node=>node.querySelector('.result-type')?.textContent==='Vetenskaplig publikation');
+  assert.ok(card);
+  assert.match(card.querySelector('h3 a').href,/doi\.org\/10\.1103/i);
+  const record=new URL(card.querySelector('.snippet-jump').href);
+  assert.equal(record.pathname,'/explorations/kallor/portal/');
+  const src=record.searchParams.get('id');
+  assert.ok(json('kallor-index-v2.json').sources.some(row=>row.id===src));
+  assert.doesNotMatch(results.textContent,/Ingen träff/);
+  const box=h.el('formatFilters').querySelector('[data-format="Vetenskapliga publikationer"]');
+  box.focus();box.click();
+  assert.equal(h.w.document.activeElement.dataset.format,'Vetenskapliga publikationer');
+  assert.ok(!results.textContent.includes('Development of a two-tier instrument'));
+  await h.type('"development of a two-tier instrument"');
+  assert.match(results.textContent,/Development of a two-tier instrument/i);
+ } finally { h.close(); }
+});
+
+test('a missing source index leaves essay search available and can be reloaded',async()=>{
+ let failed=true;
+ const h=await harness({sourceFetch:()=>failed?Promise.reject(new Error('offline')):Promise.resolve(response(json('kallor-index-v2.json')))});
+ try {
+  await h.type('protein');
+  assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/egg-coagulation/);
+  assert.match(h.el('traffar').textContent,/Källregistret kunde inte hämtas/);
+  failed=false;h.click('retrySearch');await tick();await tick();
+  assert.equal(h.el('retrySearch').hidden,true);
+  assert.doesNotMatch(h.el('traffar').textContent,/Källregistret kunde inte hämtas/);
+ } finally { h.close(); }
 });

@@ -6,7 +6,7 @@
     const results=document.getElementById('traffar'), status=document.getElementById('natverkStatus'), form=document.getElementById('searchForm');
     const all=document.getElementById('showAll'), home=document.getElementById('showSearch'), clear=document.getElementById('clearSearch'), retry=document.getElementById('retrySearch');
     const cards=Array.from(grid.querySelectorAll('.article-card')), slugs=cards.map(c=>c.getAttribute('href').split('/')[0]);
-    input.placeholder=chronicles?'Sök i essäer, Redaktionen och vetenskapliga briefingar…':'Sök i essäer och vetenskapliga briefingar…';
+    const sourceSearch = window.ExplorationsSourceSearch;
     const fallback=engine.prepare({schemaVersion:1,articles:cards.map(c=>({slug:c.getAttribute('href').split('/')[0],id:c.dataset.explorationId,title:c.querySelector('.card-title').textContent,subject:c.dataset.subject,excerpt:c.dataset.excerpt,language:c.closest('[lang]')?.lang||'',blocks:[],references:[]}))});
     let index=null, loading=null, broken=false, timer=null, generation=0, mode='home', relations=null;
     const readState=()=>window.explorationsReadFilter?.getState?.() || {hideRead:false,slugs:[]};
@@ -52,11 +52,15 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       return loading;
     }
     function addText(parent,text,tag='span',className,language){const n=document.createElement(tag);if(className)n.className=className;if(language!==undefined)n.lang=language;n.textContent=text;parent.appendChild(n);return n;}
-    function render(found,briefings,limited,archive,chronicleFound,chronicleLimited){
+    function render(found,briefings,limited,archive,chronicleFound,chronicleLimited,sourceFound){
       results.replaceChildren();const visible=found.filter(r=>!isHidden(r.slug));
       const query=input.value.trim();
       if(query!==filterQuery){excluded.clear();filterQuery=query;}
-      const groups=[['Redaktionen',chronicleFound.length],['Vetenskaplig briefing',briefings?.length],['Essäer',visible.length]];
+      const publications = sourceFound?.filter(row => sourceSearch.type(row) !== 'Källa') || [];
+      const otherSources = sourceFound?.filter(row => sourceSearch.type(row) === 'Källa') || [];
+      const groups=[['Essäer',visible.length],['Vetenskapliga briefingar',briefings?.length],
+        ['Vetenskapliga publikationer',publications.length],['Övriga källor',otherSources.length],
+        ['Redaktionen',chronicleFound.length]];
       const active=document.activeElement?.dataset.format;
       filters.replaceChildren();
       const legend=document.createElement('legend');legend.className='visually-hidden';legend.textContent='Visa format';filters.append(legend);
@@ -66,14 +70,16 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
         const label=document.createElement('label'),box=document.createElement('input');
         box.type='checkbox';box.dataset.format=name;box.checked=!excluded.has(name);
         label.append(box,' '+name+' ('+count+')');filters.append(label);
-        box.onchange=()=>{if(box.checked)excluded.delete(name);else excluded.add(name);render(found,briefings,limited,archive,chronicleFound,chronicleLimited);};
+        box.onchange=()=>{if(box.checked)excluded.delete(name);else excluded.add(name);render(found,briefings,limited,archive,chronicleFound,chronicleLimited,sourceFound);};
         if(active===name)box.focus();
       }
       const total=found.length;
       status.textContent=(readState().hideRead?visible.length+' av '+total+' träffade essäer visas (lästa dolda).':total===1?'1 essä träffad.':total+' essäer träffade.')+(limited?' Fulltextsökningen kunde inte hämtas; endast essätitlar söks.':' Sorterade efter relevans.');
       if(briefings) status.textContent+=' '+(briefings.length===1?'1 träff':briefings.length+' träffar')+' i Vetenskaplig briefing.';
       else if(!limited) status.textContent+=' Sökuppgifter för Vetenskaplig briefing saknas.';
-      retry.hidden=!limited && !!briefings;
+      retry.hidden=!limited && !!briefings && !!sourceFound;
+      if(sourceFound) status.textContent+=' '+sourceFound.length+' träffar i källregistret.';
+      else addText(results,'Källregistret kunde inte hämtas. Försök igen.','p','search-empty');
       if(archive || chronicleLimited) {
         if(chronicleLimited) {
           addText(results,'Redaktionens index kunde inte hämtas. Essäerna kan fortfarande sökas.','p','search-empty');
@@ -82,28 +88,76 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       }
       if(archive && chronicleFound.length && !excluded.has('Redaktionen')) {
         addText(results,'Redaktionen','h2','xr-search-group');
-        for(const row of chronicleFound.slice(0,24)) results.appendChild(chronicles.card(row,archive));
+        for(const row of chronicleFound.slice(0,24)) {
+          const entry = document.createElement('div');
+          addText(entry,'Redaktionen','p','result-type');
+          entry.appendChild(chronicles.card(row,archive));
+          results.appendChild(entry);
+        }
         if(chronicleFound.length>24) addText(results,'De första 24 visas. Begränsa sökningen för fler relevanta träffar.','p','result-reason');
       }
-      if(briefings?.length && !excluded.has('Vetenskaplig briefing')){
-        addText(results,'Vetenskaplig briefing','h2','xr-search-group');
+      if(briefings?.length && !excluded.has('Vetenskapliga briefingar')){
+        addText(results,'Vetenskapliga briefingar','h2','xr-search-group');
         renderArticles(briefings,true);
       }
-      if(!visible.length){
-        if(total || (!chronicleFound?.length && !briefings?.length)) addText(results,total?'Essäträffarna är dolda av läsfiltret. Välj Visa lästa.':'Ingen träff. Prova färre ord eller en annan formulering.','p','search-empty');
-        return;
+      if(visible.length && !excluded.has('Essäer')){
+        addText(results,'Essäer','h2','xr-search-group');
+        renderArticles(visible,false);
       }
-      if(excluded.has('Essäer'))return;
-      if(archive || briefings?.length) addText(results,'Essäer','h2','xr-search-group');
-      renderArticles(visible,false);
+      renderSources('Vetenskapliga publikationer', publications);
+      renderSources('Övriga källor', otherSources);
+      if(total && !visible.length) {
+        addText(results,'Essäträffarna är dolda av läsfiltret. Välj Visa lästa.','p','search-empty');
+      } else if(!groups.some(([,count])=>count)) {
+        if(sourceFound) addText(results,'Ingen träff. Prova färre ord eller en annan formulering.','p','search-empty');
+      } else if(!groups.some(([name,count])=>count && !excluded.has(name))) {
+        addText(results,'Välj ett format för att visa träffar.','p','search-empty');
+      }
+    }
+    function renderSources(name, rows) {
+      if(!rows.length || excluded.has(name)) return;
+      addText(results,name,'h2','xr-search-group');
+      const list = document.createElement('ol');
+      list.className = 'search-results';
+      results.appendChild(list);
+      const batchSize = 24;
+      function appendBatch() {
+        for(const row of rows.slice(list.children.length,list.children.length+batchSize)) {
+          const item = document.createElement('li');
+          item.className = 'search-result';
+          list.appendChild(item);
+          addText(item,sourceSearch.type(row),'p','result-type');
+          const details = 'kallor/portal/?'+new URLSearchParams({id:row.id});
+          const external = sourceSearch.externalURL(row);
+          const heading = document.createElement('h3');
+          item.appendChild(heading);
+          const title = addText(heading,row.title,'a');
+          title.href = external || details;
+          if(row.citation) addText(item,row.citation,'p','result-reason');
+          if(row.summary) addText(item,row.summary,'p','result-snippet');
+          if(external) addText(item,'Visa källpost','a','snippet-jump').href = details;
+        }
+      }
+      appendBatch();
+      if(rows.length <= batchSize) return;
+      const more = addText(results,'Visa fler träffar','button','result-more');
+      more.type = 'button';
+      more.setAttribute('aria-label','Visa fler träffar i '+name.toLocaleLowerCase('sv'));
+      more.addEventListener('click',()=>{
+        const next = list.children.length;
+        appendBatch();
+        more.hidden = list.children.length >= rows.length;
+        list.children[next]?.querySelector('a')?.focus();
+      });
     }
     function renderArticles(found,isBriefing){
       const list=document.createElement('ol');list.className='search-results';results.appendChild(list);
       for(const result of found){
         const item=document.createElement('li');item.className='search-result';list.appendChild(item);
+        addText(item,isBriefing?'Vetenskaplig briefing':'Essä','p','result-type');
         if(!isBriefing)addText(item,result.id+' · '+result.subject,'p','result-kicker',result.language);
         const href=isBriefing?'vetenskaplig-briefing/'+result.slug+'/':result.slug+'/index.html';
-        const heading=document.createElement('h2');item.appendChild(heading);const link=document.createElement('a');link.href=href;link.lang=result.language;link.textContent=result.title;heading.appendChild(link);
+        const heading=document.createElement('h3');item.appendChild(heading);const link=document.createElement('a');link.href=href;link.lang=result.language;link.textContent=result.title;heading.appendChild(link);
         const kinds=[...new Set(result.hits.map(h=>({title:isBriefing?'titel':'essä­titel',heading:'rubrik',body:isBriefing?'text':'essätext',reference:'källtitelrad'})[h.kind]))];
         addText(item,'Träff i '+kinds.join(', ')+(result.occurrences?' · '+result.occurrences+' ord-/frasträffar':''),'p','result-reason');
         const hits=result.hits.filter(h=>h.kind!=='title').slice(0,2);
@@ -123,12 +177,15 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       if(token!==generation)return;
       if(!query){setMode(mode==='all'?'all':'home');overview();results.replaceChildren();retry.hidden=true;return;}
       setMode('results');retry.hidden=true;status.textContent='Söker…';
-      const [essay,chronicle]=await Promise.allSettled([load(),chronicles?chronicles.load():Promise.resolve(null)]);
+      const [essay,chronicle,source]=await Promise.allSettled([load(),
+        chronicles?chronicles.load():Promise.resolve(null),sourceSearch?.load()]);
       const limited=essay.status!=='fulfilled',corpus=limited?fallback:essay.value.essays;
       const archive=chronicle.status==='fulfilled'?chronicle.value:null;
       if(token!==generation || input.value.trim()!==query)return;
       const briefings=!limited && essay.value.briefings ? engine.search(essay.value.briefings,query) : null;
-      render(engine.search(corpus,query),briefings,limited,archive,archive?chronicles.search(archive,query):[],chronicle.status==='rejected');
+      const sourceFound = source.status === 'fulfilled' && source.value ? sourceSearch.search(source.value,query) : null;
+      render(engine.search(corpus,query),briefings,limited,archive,
+        archive?chronicles.search(archive,query):[],chronicle.status==='rejected',sourceFound);
     }
     function schedule(immediate=false){
       clearTimeout(timer);const token=++generation;clear.hidden=!input.value;
