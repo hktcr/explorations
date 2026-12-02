@@ -188,7 +188,9 @@
       "url": "https://doi.org/10.1007/s10648-026-10225-5",
       "tags": [
         "teaching-methods"
-      ]
+      ],
+      "summary": "En metaanalys av 53 klassrumsstudier fann positiva genomsnittliga effekter av aktiv återkallning, utspridd övning och växling mellan uppgiftstyper. Effekterna varierade med villkoren; genomsnitten är inte en direkt jämförelse av strategierna.",
+      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
     },
     {
       "title": "Collective pedagogical content knowledge for teaching sustainable development",
@@ -370,7 +372,9 @@
       "url": "https://doi.org/10.1016/j.edurev.2018.09.003",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "En metaanalys av jämförbara texter fann något bättre läsförståelse på papper än på skärm, särskilt under tidspress. Fördelen syntes för sakprosa men inte i studier som enbart använde berättande texter.",
+      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
     },
     {
       "title": "Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse",
@@ -610,7 +614,9 @@
       "url": "https://doi.org/10.1080/19345747.2021.2018746",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "I 140 engelska sekundärskolor prövades ett tvåårigt program där lärare arbetade kollegialt med formativ bedömning. Huvudanalysen uppskattade en liten förbättring på nationella prov, 0,09 standardavvikelser, som inte var statistiskt signifikant på femprocentsnivån.",
+      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
     },
     {
       "title": "Can Personalized Attendance Information Mitigate Student Absenteeism? Evidence from Six Randomized Field Trials",
@@ -1273,14 +1279,18 @@
       "url": "https://doi.org/10.3389/fpsyg.2019.02366",
       "tags": [
         "teaching-methods"
-      ]
+      ],
+      "summary": "En översikt av differentierad undervisning inom klasser i sekundärskolan fann 12 studier. Flera pekade mot små till måttliga förbättringar i skolprestation, men underlaget var för tunt för att avgöra vilka upplägg som fungerar bäst.",
+      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
     },
     {
       "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
       "url": "https://doi.org/10.3389/fpsyg.2019.03087",
       "tags": [
         "teaching-methods"
-      ]
+      ],
+      "summary": "En metaanalys av 435 studier fann att återkoppling i genomsnitt förbättrade lärandet. Effekterna varierade mycket; vad återkopplingen faktiskt förmedlade hade betydelse.",
+      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
     },
     {
       "title": "Determining an Evidence Base for Particular Fields of Educational Practice: A Systematic Review of Meta-Analyses on Effective Mathematics and Science Teaching",
