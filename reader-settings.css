@@ -19,6 +19,12 @@ html[data-reading-width] .standfirst {
   transition: max-width .2s ease;
 }
 
+/* A layout can constrain prose independently of main (notably a briefing).
+   The reader's width wins at both nested layers only when explicitly changed. */
+html[data-reading-width] main :is(.brief-article,.story-body) {
+  max-width:min(100%,var(--reader-line-length)) !important;
+}
+
 .xr-reader-ready [data-xr-legacy-reader-control="true"] {
   display: none !important;
 }
@@ -655,7 +661,8 @@ html[data-reader-focus="true"] main {
   }
 
   html[data-reading-width] main,
-  html[data-reading-width] .standfirst {
+  html[data-reading-width] .standfirst,
+  html[data-reading-width] main :is(.brief-article,.story-body) {
     max-width: none !important;
   }
 }

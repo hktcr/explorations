@@ -246,7 +246,14 @@
       },
       {
         "href": "vetenskaplig-briefing/uthallighet-i-skolan/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-02T10:41:55+00:00",
+        "commit": "29f92969f332f08dc479fa7fb10df33f2a225586"
+      },
+      {
+        "href": "vetenskaplig-briefing/uthallighet-i-skolan/index.html",
+        "kind": "updated",
+        "revision": "ab2868ca1f9e7de5eb4d6397c1562abf7389f3aa5b14191dce8d9d373f3ab0f2"
       }
     ],
     "gransessa": [

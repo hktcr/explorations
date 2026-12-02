@@ -46,20 +46,46 @@ html[data-portal-landscape] body[data-view] {
 html[data-portal-landscape] .portal-search-line #portalSources {
   color:#965000;
 }
-html[data-portal-landscape] #portalLandscape::after {
+/* Keep the photograph unobscured. Only the portal text gets a local backing. */
+html[data-portal-landscape] #searchFirst :is(h1,p),
+html[data-portal-landscape] .landing-actions,
+html[data-portal-landscape] #todayPublications ul {
+  position:relative;
+  z-index:0;
+  isolation:isolate;
+  width:fit-content;
+  max-width:100%;
+  margin-inline:auto;
+}
+html[data-portal-landscape] #searchFirst :is(h1,p)::before,
+html[data-portal-landscape] .landing-actions::before,
+html[data-portal-landscape] #todayPublications ul::before {
   content:"";
   position:absolute;
-  inset:0;
-  background:
-    radial-gradient(ellipse 48% 65% at 50% 30%,rgb(var(--landscape-veil) / .98) 28%,rgb(var(--landscape-veil) / .75) 66%,transparent 100%),
-    linear-gradient(rgb(var(--landscape-veil) / .15),rgb(var(--landscape-veil) / .32) 40%,rgb(var(--landscape-veil) / .92));
+  z-index:-1;
+  pointer-events:none;
+  inset:-.15rem -.55rem;
+  border-radius:.7rem;
+  background:rgb(var(--landscape-veil) / .92);
+  box-shadow:0 0 1.25rem .35rem rgb(var(--landscape-veil) / .72);
 }
 html[data-portal-landscape] body[data-view] .portal-search-line #searchInput {
-  background:rgb(var(--landscape-veil) / .94);
+  background:rgb(var(--landscape-veil) / .96);
+}
+html[data-portal-landscape] #todayPublications a {
+  color:var(--text);
+}
+html[data-portal-landscape] .library-footer {
+  background:rgb(var(--landscape-veil) / .90);
 }
 @media (max-width:600px) {
-  html[data-portal-landscape] #portalLandscape::after {
-    background:linear-gradient(rgb(var(--landscape-veil) / .46),rgb(var(--landscape-veil) / .96) 23%,rgb(var(--landscape-veil) / .96) 68%,rgb(var(--landscape-veil) / .85));
+  html[data-portal-landscape] #searchFirst {
+    padding-block:4.5rem 2.25rem;
+  }
+  html[data-portal-landscape] #searchFirst :is(h1,p)::before,
+  html[data-portal-landscape] .landing-actions::before,
+  html[data-portal-landscape] #todayPublications ul::before {
+    box-shadow:0 0 .75rem .2rem rgb(var(--landscape-veil) / .70);
   }
 }
 @media (forced-colors:active) {
