@@ -21,10 +21,12 @@
   <h1>Innehållsförteckning</h1>
   <div class="natverk-huvud-actions"><span data-xr-theme-slot></span></div>
 </header>
+<script src="../search-engine.js?v=20261109-teaching-1"></script><script src="../chronicle-discovery.js?v=20261124-ex10-1"></script>
 <main>
+<a id="show-all-formats" href="./" hidden>Visa alla delar</a>
 <form id="filters" role="search" aria-label="Sök i innehållsförteckningen" hidden>
   <label class="search-label">Sök titel eller ämne<input id="query" type="search"></label>
-  <label>Format<select id="format"><option value="">Alla delar</option><option value="g0">Essäer (38)</option><option value="g1">Vetenskapliga briefingar (9)</option><option value="g2">Timmen (17)</option><option value="g3">Halvtimmen (16)</option><option value="g4">Reportage (3)</option><option value="g5">Tidigare kapitel (2)</option><option value="g6">Noveller (3)</option><option value="g7">Gränsessäer (1)</option></select></label>
+  <label>Format<select id="format"><option value="">Alla delar</option><option value="g0" data-section="essaer" data-label="Essäer">Essäer (38)</option><option value="g1" data-section="briefingar" data-label="Vetenskapliga briefingar">Vetenskapliga briefingar (9)</option><option value="g2" data-section="timmen" data-label="Timmen">Timmen (17)</option><option value="g3" data-section="halvtimmen" data-label="Halvtimmen">Halvtimmen (16)</option><option value="g4" data-section="reportage" data-label="Reportage">Reportage (3)</option><option value="g5" data-section="tidigare-kapitel" data-label="Tidigare kapitel">Tidigare kapitel (2)</option><option value="g6" data-section="noveller" data-label="Noveller">Noveller (3)</option><option value="g7" data-section="gransessaer" data-label="Gränsessäer">Gränsessäer (1)</option></select></label>
   <label>Ämne<select id="subject"><option value="">Alla ämnen</option><option>Adolescence</option><option>AI</option><option>AI agents</option><option>AI och digitalisering</option><option>Archaeology</option><option>Artificial Intelligence</option><option>Australien</option><option>Automatisering</option><option>Belgien</option><option>Belief</option><option>Berättelser från Västergötland</option><option>Biochemistry</option><option>Biochemistry &amp; Science Education</option><option>Biology</option><option>Borders</option><option>Bostadspolitik</option><option>Bud</option><option>Börs</option><option>Cellular Biology</option><option>Centerpartiet</option><option>Child development</option><option>Civilbefolkning</option><option>Climate</option><option>Cognitive science</option><option>Computer Science</option><option>Consciousness</option><option>COP31</option><option>Cosmology &amp; Astrophysics</option><option>Culinary History</option><option>Culture</option><option>Development</option><option>Diagnosis</option><option>Dricksvatten</option><option>Ecology</option><option>Ecology &amp; Wildlife Management</option><option>Education</option><option>Education &amp; Cognition</option><option>Education &amp; Psychometrics</option><option>Elbilar</option><option>Elektromagnetism</option><option>Energy</option><option>Environment</option><option>Ethics</option><option>Evidence</option><option>Evolution</option><option>Evolutionary Biology</option><option>Evolutionary Ecology</option><option>Flygtrafik</option><option>Food</option><option>Food History</option><option>Fossila bränslen</option><option>Foto och visuellt berättande</option><option>Fundamental interactions</option><option>Fysik</option><option>Fältmätning</option><option>Fåglar och naturvård</option><option>Förhandlingar</option><option>Genetics</option><option>Geology</option><option>Halvledare</option><option>Hav</option><option>Hyresgästföreningen</option><option>Hyresrätt</option><option>Identity</option><option>Indien</option><option>Information</option><option>Inköpschefsindex</option><option>Insekters hörsel</option><option>Instruction</option><option>Instructional design</option><option>Inventering</option><option>Jordskalv</option><option>Kemi och fysik</option><option>Klimat och miljö</option><option>Klimatförhandlingar</option><option>Landscape</option><option>Learning</option><option>Ledarskap</option><option>Ljud</option><option>Magnitud</option><option>Marine Biology</option><option>Matematikdidaktik</option><option>Media</option><option>Migration</option><option>Ministerposter</option><option>Motivation</option><option>Musik</option><option>Mätosäkerhet</option><option>Mätteknik</option><option>Neuroscience &amp; Psychology</option><option>Nordiskt samarbete</option><option>Norge</option><option>Nutrition</option><option>Nutrition &amp; Evolution</option><option>Nytt om medvetande</option><option>Nättrygghet</option><option>Origins of Life &amp; Astrobiology</option><option>Orre</option><option>Perception</option><option>PFAS</option><option>Photography</option><option>Physics</option><option>Physiology</option><option>Plattformsansvar</option><option>Policy</option><option>Politiskt inflytande</option><option>Possibility</option><option>Quantum field theory</option><option>Regering</option><option>Regeringsbildning</option><option>Rättvis omställning</option><option>Samspel</option><option>Sanddyner</option><option>Security</option><option>Seismologi</option><option>Sinnen</option><option>Sjöräddning</option><option>Skagerrak</option><option>Skola och lärande</option><option>Skolstart</option><option>Socialtjänst</option><option>Sociology</option><option>Stortinget</option><option>Strejk</option><option>Student agency</option><option>Systems</option><option>Technology</option><option>Terminer</option><option>Tillverkning</option><option>Tjänstesektor</option><option>Travel</option><option>Ukraina</option><option>Utbildningsvetenskap</option><option>Utsläpp</option><option>Vanuatu</option><option>Vattenverk</option><option>Vetenskap</option><option>Vetenskapliga belägg</option><option>Världsreportaget</option><option>Växters ultraljud</option><option>Växthus</option><option>Vågor</option><option>Zaporizjzja</option></select></label>
   <label>Sortera<select id="sort"><option value="recent">Senast publicerad</option><option value="title">Titel A–Ö</option></select></label>
 </form>
@@ -129,17 +131,53 @@ const entries = Array.from(list.children, element => {
   const topics = JSON.parse(element.dataset.topics);
   return {element, title, topics, search: normalize([title, ...topics, element.dataset.keywords].join(' '))};
 });
+const urlScope = new URLSearchParams(location.search).get('del');
+const scope = Array.from(form.elements.format.options).find(option => option.value && option.dataset.section === urlScope);
+if (scope) {
+  form.elements.format.value = scope.value;
+  form.elements.format.closest('label').hidden = true;
+  form.setAttribute('aria-label', 'Sök i ' + scope.dataset.label.toLocaleLowerCase('sv'));
+  const label = form.querySelector('.search-label');
+  label.firstChild.textContent = 'Sök i ' + scope.dataset.label.toLocaleLowerCase('sv');
+  document.querySelector('h1').textContent = scope.dataset.label;
+  document.title = scope.dataset.label + ' · Explorations';
+  document.querySelector('#show-all-formats').hidden = false;
+}
 const alphabetical = [...entries].sort((a, b) => byTitle.compare(a.title, b.title));
+let corpusRequest, scopedMatches, scopedTerm = '', scopedEpoch = 0;
+const canonical = href => new URL(href, location.href).pathname.replace(/\/index\.html$/, '/');
+function lookupScope(query) {
+  const section=scope?.dataset.section;
+  if (['essaer','briefingar'].includes(section) && window.ExplorationsSearch) {
+    const engine = window.ExplorationsSearch;
+    corpusRequest ??= fetch('../landing-search-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Index saknas');return r.json();}).then(data=>engine.prepare(section==='essaer'?data:{schemaVersion:1,articles:data.briefings})).catch(e=>{corpusRequest=null;throw e;});
+    return corpusRequest.then(corpus=>engine.search(corpus,query).map(x=>canonical(section==='essaer'?'../'+x.slug+'/':'../vetenskaplig-briefing/'+x.slug+'/')));
+  }
+  if (['timmen','halvtimmen','reportage'].includes(section) && window.ExplorationsChronicles) {
+    const engine=window.ExplorationsChronicles;
+    return engine.load('../').then(corpus=>engine.search(corpus,query).map(x=>canonical('../'+x.href)));
+  }
+  return null;
+}
+function updateSearch() {
+  const query=form.elements.query.value.trim();
+  if(query!==scopedTerm) {
+    scopedTerm=query; scopedMatches=null;
+    const run=++scopedEpoch, pending=query&&lookupScope(query);
+    if(pending) pending.then(rows=>{if(run===scopedEpoch){scopedMatches=new Set(rows);filter();}}).catch(()=>{});
+  }
+  filter();
+}
 function filter() {
   const words = normalize(form.elements.query.value.trim()).split(/\s+/).filter(Boolean);
   let visible = 0;
   for (const {element, topics, search} of entries) {
-    element.hidden = (form.elements.format.value && element.dataset.format !== form.elements.format.value)
+    element.hidden = ((scope?.value || form.elements.format.value) && element.dataset.format !== (scope?.value || form.elements.format.value))
       || (form.elements.subject.value && !topics.includes(form.elements.subject.value))
-      || !words.every(word => search.includes(word));
+      || (!words.every(word => search.includes(word)) && !scopedMatches?.has(canonical(element.querySelector('a').href)));
     if (!element.hidden) visible++;
   }
-  count.textContent = visible ? visible + (visible === 1 ? ' träff' : ' träffar') : 'Inga träffar. Byt ämne eller format, eller ändra sökningen.';
+  count.textContent = visible ? visible + (visible === 1 ? ' träff' : ' träffar') : (scope ? 'Inga träffar i den här delen. Ändra ämne eller sökning.' : 'Inga träffar. Byt ämne eller format, eller ändra sökningen.');
 }
 function sortAndFilter() {
   const rows = form.elements.sort.value === 'title' ? alphabetical : entries;
@@ -147,9 +185,10 @@ function sortAndFilter() {
   filter();
 }
 form.addEventListener('submit', event => event.preventDefault());
-form.addEventListener('input', filter);
+form.addEventListener('input', updateSearch);
 form.addEventListener('change', event => event.target.id === 'sort' ? sortAndFilter() : filter());
 window.addEventListener('pageshow', sortAndFilter);
 sortAndFilter();
 form.hidden = false;
+updateSearch();
 </script></body></html>

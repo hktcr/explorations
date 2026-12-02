@@ -7,6 +7,9 @@ from build_landing_search import Tree, published_briefings
 from portal_latest import display_date, timestamp
 
 
+SECTIONS = {"Essäer": "essaer", "Vetenskapliga briefingar": "briefingar", "Gränsessäer": "gransessaer", "Timmen": "timmen", "Halvtimmen": "halvtimmen", "Reportage": "reportage", "Tidigare kapitel": "tidigare-kapitel", "Noveller": "noveller"}
+
+
 def catalogue_cards(path):
     page = Tree()
     page.feed(path.read_text(encoding='utf-8'))
@@ -78,7 +81,8 @@ def project(root):
     for i, (label, entries) in enumerate(groups):
         if not entries:
             continue
-        formats.append(f'<option value="g{i}">{escape(label)} ({len(entries)})</option>')
+        section = SECTIONS.get(label, re.sub(r'[^a-z0-9]+', '-', label.casefold()).strip('-'))
+        formats.append(f'<option value="g{i}" data-section="{escape(section, quote=True)}" data-label="{escape(label, quote=True)}">{escape(label)} ({len(entries)})</option>')
         for title, href in entries:
             target = href + 'index.html' if href.endswith('/') else href
             if not (root / target).is_file():
