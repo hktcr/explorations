@@ -1,0 +1,7 @@
+.radar-list { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; max-width:66ch; margin:0 auto 3rem; }
+.radar-list article { padding:clamp(1rem,4vw,1.6rem); border:1px solid currentColor; border-radius:.65rem; overflow-wrap:anywhere; }
+.radar-list article h2 { margin:.35rem 0 .7rem; line-height:1.2; }
+.radar-list article p { margin:.35rem 0 .8rem; }
+.radar-list a { text-underline-offset:.2em; }
+.radar-list a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+.radar-source { font-size:.875em; }
