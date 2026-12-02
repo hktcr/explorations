@@ -46,47 +46,48 @@ html[data-portal-landscape] body[data-view] {
 html[data-portal-landscape] .portal-search-line #portalSources {
   color:#965000;
 }
-/* Keep the photograph unobscured. Only the portal text gets a local backing. */
-html[data-portal-landscape] #searchFirst :is(h1,p),
-html[data-portal-landscape] .landing-actions,
-html[data-portal-landscape] #todayPublications ul {
-  position:relative;
-  z-index:0;
-  isolation:isolate;
-  width:fit-content;
-  max-width:100%;
-  margin-inline:auto;
+/* One opaque, content-sized reading surface; leave the landscape visible outside it. */
+html[data-portal-landscape] .portal-surface {
+  box-sizing:border-box;
+  max-width:49.375rem;
+  margin:clamp(4.5rem,22vh,14rem) auto 2rem;
+  width:calc(100% - clamp(1.5rem,8vw,6rem));
+  padding:.25rem 0 1rem;
+  border:1px solid rgb(0 0 0 / .12);
+  border-radius:1rem;
+  background:#fff;
+  box-shadow:0 .4rem 1.5rem rgb(0 0 0 / .14);
 }
-html[data-portal-landscape] #searchFirst :is(h1,p)::before,
-html[data-portal-landscape] .landing-actions::before,
-html[data-portal-landscape] #todayPublications ul::before {
-  content:"";
-  position:absolute;
-  z-index:-1;
-  pointer-events:none;
-  inset:-.15rem -.55rem;
-  border-radius:.7rem;
-  background:rgb(var(--landscape-veil) / .92);
-  box-shadow:0 0 1.25rem .35rem rgb(var(--landscape-veil) / .72);
+html[data-portal-landscape] body:is([data-view="results"],[data-view="all"]) .portal-surface {
+  margin-top:3.5rem;
 }
-html[data-portal-landscape] body[data-view] .portal-search-line #searchInput {
-  background:rgb(var(--landscape-veil) / .96);
+html[data-portal-landscape] .portal-surface .library-header {
+  padding:1.45rem 1rem .9rem;
+}
+html[data-portal-landscape] .portal-surface .search-container {
+  margin-block-end:0;
+}
+html[data-portal-landscape] body[data-view] .portal-search-line #searchInput,
+html[data-portal-landscape] #traffar {
+  background:#fff;
+}
+/* The form already has an accessible clear button; suppress the duplicate native one. */
+html[data-portal-landscape] #searchInput::-webkit-search-cancel-button {
+  appearance:none;
+}
+html[data-portal-landscape] body[data-view] .portal-search-line #searchInput:placeholder-shown {
+  padding-inline-end:.65rem;
 }
 html[data-portal-landscape] #todayPublications a {
   color:var(--text);
 }
-html[data-portal-landscape] .library-footer {
-  background:rgb(var(--landscape-veil) / .90);
+@media (max-width:480px) {
+  html[data-portal-landscape] .portal-surface :is(.search-container,#formatFilters,#traffar) {
+    padding-inline:.85rem;
+  }
 }
-@media (max-width:600px) {
-  html[data-portal-landscape] #searchFirst {
-    padding-block:4.5rem 2.25rem;
-  }
-  html[data-portal-landscape] #searchFirst :is(h1,p)::before,
-  html[data-portal-landscape] .landing-actions::before,
-  html[data-portal-landscape] #todayPublications ul::before {
-    box-shadow:0 0 .75rem .2rem rgb(var(--landscape-veil) / .70);
-  }
+@media (max-height:560px) {
+  html[data-portal-landscape] .portal-surface { margin-top:3.5rem; }
 }
 @media (forced-colors:active) {
   #portalLandscape { display:none!important; }
