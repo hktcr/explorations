@@ -183,7 +183,9 @@
       },
       {
         "href": "el-och-magnetism/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-02T21:40:03+00:00",
+        "commit": "dcd283a82875f79859c10749cadc8f04095d85cb"
       }
     ],
     "briefing": [
