@@ -85,7 +85,8 @@
       "vetenskaplig-briefing/lararguide/index.html",
       "vetenskaplig-briefing/lararsamarbete/index.html",
       "vetenskaplig-briefing/orbitaler/index.html",
-      "vetenskaplig-briefing/serie-och-parallell/index.html"
+      "vetenskaplig-briefing/serie-och-parallell/index.html",
+      "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
     "gransessa": [
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html"
@@ -242,6 +243,10 @@
         "revision": "e14ca4f4af43e66d32e6b7785f82b94470b84d801f76aff5b1b5377f163aee79",
         "at": "2026-12-01T06:44:06+00:00",
         "commit": "f97a79ccafd1a3c3b7e7605a38b81f3dd52d20a1"
+      },
+      {
+        "href": "vetenskaplig-briefing/uthallighet-i-skolan/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
