@@ -230,7 +230,7 @@ def build_projection(root, version):
     chron_paths=defaultdict(list)
     for row in chrono["entries"]:
         rel,anchor=row["anchorUrl"].split("#",1)
-        report_ok = row.get("series") == "reportage" and re.fullmatch(r"timkronikan/reportage/20\d\d-\d\d-\d\d-(?:lunch|world|varlden)\.html", rel) and anchor == "reportage-" + Path(rel).stem
+        report_ok = row.get("series") == "reportage" and re.fullmatch(r"timkronikan/reportage/20\d\d-\d\d-\d\d-(?:lunch|world|varlden|rapport)\.html", rel) and anchor == "reportage-" + Path(rel).stem
         chron_ok = row.get("series") in {"timkronikan","halvtimmen"} and re.fullmatch(r"timkronikan/(?:halvtimmen/)?20\d\d-\d\d\.html", rel) and re.fullmatch(r"(?:inlagg|halvtimmen)-20\d\d-\d\d-\d\d-\d{4}", anchor)
         if not (report_ok or chron_ok):
             raise ValueError("Felaktig publik redaktionsidentitet")

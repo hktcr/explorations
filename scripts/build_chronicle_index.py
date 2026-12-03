@@ -107,7 +107,7 @@ def reports(root, collections, rows, seen):
         return
     picked = []
     for path in sorted(parent.glob("20??-??-??-*.html")):
-        m = re.fullmatch(r"(20\d\d-\d\d-\d\d)-(lunch|world|varlden)\.html", path.name)
+        m = re.fullmatch(r"(20\d\d-\d\d-\d\d)-(lunch|world|varlden|rapport)\.html", path.name)
         if not m:
             continue
         day, kind = m.groups()

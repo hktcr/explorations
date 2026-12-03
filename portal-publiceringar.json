@@ -36,7 +36,8 @@
       "timkronikan/inlagg/inlagg-2026-11-28-1230.html",
       "timkronikan/reportage/2026-11-23-lunch.html",
       "timkronikan/reportage/2026-11-24-lunch.html",
-      "timkronikan/reportage/2026-11-24-varlden.html"
+      "timkronikan/reportage/2026-11-24-varlden.html",
+      "timkronikan/reportage/2026-12-03-rapport.html"
     ],
     "essa": [
       "adhd-diagnoses/index.html",
@@ -172,6 +173,10 @@
         "kind": "published",
         "at": "2026-11-28T11:38:02+00:00",
         "commit": "e7a8279ad692cdc57b22a0f80c7c39695605b60d"
+      },
+      {
+        "href": "timkronikan/reportage/2026-12-03-rapport.html",
+        "kind": "published"
       }
     ],
     "essa": [

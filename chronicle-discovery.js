@@ -16,7 +16,7 @@
     for (const row of data.entries) {
       if(row?.series==="reportage"){
         const m=typeof row.date==="string"&&row.date.match(/^20\d\d-\d\d-\d\d$/);
-        const a=typeof row.anchor==="string"&&row.anchor.match(/^reportage-(20\d\d-\d\d-\d\d)-(lunch|world|varlden)$/);
+        const a=typeof row.anchor==="string"&&row.anchor.match(/^reportage-(20\d\d-\d\d-\d\d)-(lunch|world|varlden|rapport)$/);
         const expected=a&&folder.reportage+"/"+a[1]+"-"+a[2]+".html";
         if(!collections.has(row.series)||!m||!a||a[1]!==row.date||!Number.isFinite(Date.parse(row.date))||
           row.slug!==row.anchor||row.href!==expected||row.anchorUrl!==expected+"#"+row.anchor||entries.has(row.slug)||
