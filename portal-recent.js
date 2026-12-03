@@ -13,6 +13,22 @@
   const todayShelf = document.getElementById('todayPublications');
   const stockholmDate = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Stockholm', year:'numeric', month:'2-digit', day:'2-digit'});
   const todayLinks = new Map();
+  const todayMenu = document.getElementById('portalToday');
+  const todayButton = document.getElementById('portalTodayButton');
+  const todayCount = document.getElementById('todayCount');
+  const todayEmpty = document.getElementById('todayPublicationsEmpty');
+  const todayDelayed = document.getElementById('todayPublicationsDelayed');
+  if (todayMenu && todayButton) {
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !todayMenu.open || !todayMenu.contains(document.activeElement)) return;
+      todayMenu.open = false;
+      todayButton.focus({preventScroll:true});
+      event.preventDefault();
+    });
+    document.addEventListener('pointerdown', event => {
+      if (todayMenu.open && !todayMenu.contains(event.target)) todayMenu.open = false;
+    });
+  }
   function refreshToday(items, now) {
     if (!todayShelf) return;
     const date = stockholmDate.format(now);
@@ -38,7 +54,10 @@
       cursor = row.nextElementSibling;
     }
     for (const [href,row] of todayLinks) if (!live.has(href)) {row.remove();todayLinks.delete(href);}
-    todayShelf.hidden = itemsToday.length === 0;
+    const total = String(itemsToday.length);
+    if (todayCount && todayCount.textContent !== total) todayCount.textContent = total;
+    if (todayEmpty) todayEmpty.hidden = itemsToday.length !== 0;
+    if (active && active !== document.body && !document.contains(active) && todayMenu?.open) todayButton?.focus({preventScroll:true});
     if (active && active !== document.activeElement && list.contains(active)) active.focus({preventScroll:true});
   }
   let lastGood = 0;
@@ -142,8 +161,10 @@
       if (!response.ok) throw Error('Hämtningen misslyckades');
       apply(await response.json());
       lastGood = Date.now();
+      if (todayDelayed) todayDelayed.hidden = true;
       status.textContent = 'Senast kontrollerad ' + clock.format(lastGood) + '.';
     } catch {
+      if (todayDelayed) todayDelayed.hidden = false;
       status.textContent = (lastGood ? 'Senast kontrollerad ' + clock.format(lastGood) + '. ' : '') + 'Kontrollen är fördröjd.';
     } finally {
       running = false;

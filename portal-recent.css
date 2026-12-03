@@ -65,8 +65,14 @@ body[data-view="results"] .recent-editions, body[data-view="all"] .recent-editio
 .portal-network-search span { color: var(--head); }
 .portal-network-search:hover { text-decoration-color: currentColor; }
 
-#todayPublications{max-width:740px;margin:.9rem auto 1.15rem;padding-inline:1.5rem;text-align:center}
-#todayPublications h2{color:var(--meta);font:600 .85rem/1.45 var(--ui);margin:0 0 .4rem}
+/* The closed control adds no content below the tools row. */
+.portal-tool-row{position:relative}
+#portalTodayButton{gap:.45rem;list-style:none;cursor:pointer;font:600 .84rem/1 var(--ui);white-space:nowrap}
+#portalTodayButton::-webkit-details-marker{display:none}
+.portal-today-badge{display:inline-grid;place-items:center;min-inline-size:1.45rem;min-block-size:1.45rem;padding-inline:.26rem;border:1px solid currentColor;border-radius:999px;font-size:.76rem;font-variant-numeric:tabular-nums}
+#todayPublications{position:absolute;z-index:25;inset-inline-end:0;inset-block-start:calc(100% + .45rem);box-sizing:border-box;inline-size:min(24rem,100%);max-block-size:min(65vh,24rem);overflow:auto;padding:.65rem .85rem;border:1px solid var(--line);border-radius:.65rem;background:var(--card);color:var(--text);text-align:start;box-shadow:0 .35rem 1.1rem #0003}
+.portal-today:not([open]) #todayPublications{display:none}
 #todayPublications ul{list-style:none;padding:0;margin:0}
-#todayPublications li{margin:.28rem 0;overflow-wrap:anywhere}
-#todayPublications a{text-underline-offset:.2em}
+#todayPublications li{margin:.3rem 0;overflow-wrap:anywhere}
+#todayPublications p{margin:.25rem 0;font:400 .84rem/1.45 var(--ui)}
+#todayPublications a{display:block;padding:.22rem 0;text-underline-offset:.2em}

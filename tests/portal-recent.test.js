@@ -87,11 +87,20 @@ test('the homepage lists only today’s new publications, as titles in Swedish c
     w.eval(fs.readFileSync('portal-recent.js','utf8'));
     const shelf=doc.getElementById('todayPublications'), titles=()=>[...shelf.querySelectorAll('li')].map(e=>e.textContent);
     assert.deepEqual(titles(),['Andra i dag','Första i dag']);
-    assert.equal(shelf.hidden,false);
+    const toggle=doc.getElementById('portalToday');
+    assert.equal(toggle.open,false);
+    assert.equal(doc.querySelector('#portalWeather').nextElementSibling,toggle);
+    assert.equal(doc.getElementById('todayCount').textContent,'2');
+    const button=doc.getElementById('portalTodayButton');
+    button.click(); assert.equal(toggle.open,true);
+    shelf.querySelector('a').focus();
+    doc.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}));
+    assert.equal(toggle.open,false); assert.equal(doc.activeElement,button);
     assert.equal(shelf.querySelectorAll('li a').length,2);
     now=Date.parse('2026-12-01T23:01:00Z');
     w.dispatchEvent(new w.Event('pageshow'));
-    assert.equal(shelf.hidden,true);
+    assert.equal(doc.getElementById('todayCount').textContent,'0');
+    assert.equal(doc.getElementById('todayPublicationsEmpty').hidden,false);
     assert.deepEqual(titles(),[]);
   } finally {dom.window.close();}
 });

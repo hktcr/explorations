@@ -111,7 +111,7 @@ html[data-theme="light"] .portal-search-line #portalSources{color:#965000}
 /* Put global search on its own full-width row; allow future tools to wrap. */
 .portal-search-line{grid-template-columns:minmax(0,1fr)}
 .portal-tool-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;min-width:0}
-.portal-tool-row :is(#portalNetworkSearch,#portalContents,#portalSources,#portalWeather){
+.portal-tool-row :is(#portalNetworkSearch,#portalContents,#portalSources,#portalWeather,#portalTodayButton){
  display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
  width:auto;min-width:44px;height:44px;margin:0;padding:0 .6rem;border:1px solid currentColor;
  border-radius:7px;background:var(--card);color:var(--accent);text-decoration:none
