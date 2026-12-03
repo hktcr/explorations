@@ -61,9 +61,12 @@
   const backdrop=document.getElementById("portalLandscape");
   if(!toggle||!backdrop)return;
   const key="explorations.portalLandscape";
+  const prefix=backdrop.getAttribute?.("data-landscape-root")==="../"?"../":"";
+  const defaultOn=backdrop.hasAttribute?.("data-landscape-default");
+  const preference=(stored)=>stored==="on"||(stored===null&&defaultOn);
   let requested=false,plan={entries:[],days:new Map()},selected=null,loaded=null,pending=null;
   let timer,revision=0,request=0;
-  try { requested=localStorage.getItem(key)==="on"; } catch {}
+  try { requested=preference(localStorage.getItem(key)); } catch {}
   function render(){
     const enabled=requested&&loaded!==null;
     toggle.hidden=selected===null;
@@ -94,18 +97,18 @@
     picture.onload=()=>{
       if(expected!==revision||selected!==path)return;
       pending=null;
-      backdrop.style.backgroundImage='url("'+path+'")';
+      backdrop.style.backgroundImage='url("'+prefix+path+'")';
       loaded=path;
       visual(pick(plan,Date.now()));
       render();
     };
     picture.onerror=()=>{if(expected===revision){pending=null;render();}};
-    picture.src=path;
+    picture.src=prefix+path;
   }
   async function refresh(){
     const ticket=++request;
     try {
-      const r=await fetch("portal-landscapes/schedule.json",{cache:"no-store"});
+      const r=await fetch(prefix+"portal-landscapes/schedule.json",{cache:"no-store"});
       if(!r.ok||ticket!==request)return;
       const result=parse(await r.json());
       if(result&&ticket===request){plan=result;select();}
@@ -117,6 +120,7 @@
     select();
   });
   if(typeof window!=="undefined") window.addEventListener("resize",()=>{const f=pick(plan,Date.now());if(loaded&&loaded===f.path)visual(f);});
+  if(typeof window!=="undefined")window.addEventListener("storage",e=>{if(e.key===key||e.key===null){requested=preference(e.newValue);select();}});
   document.addEventListener("visibilitychange",()=>{if(!document.hidden){select();void refresh();}});
   void refresh();
   setInterval(()=>{if(!document.hidden)void refresh();},300_000);

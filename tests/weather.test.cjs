@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict');
+const {test}=require('node:test');
+const fs=require('node:fs');
+const {JSDOM}=require('jsdom');
+const {openMeteo,met,smhi,combine,providers}=require('../vader/weather.js');
+const t=Date.parse('2026-12-03T08:00:00Z');
+const ids=['08','11','14','17','20','23'].map(h=>'2026-12-03T'+h+':00:00Z');
+const sim=[{id:'a',rows:openMeteo({hourly:{time:ids,temperature_2m:[0,1,2],wind_speed_10m:[2,3,4],precipitation:[0,1,2]}})},{id:'b',rows:smhi({timeSeries:[{time:ids[0],intervalParametersStartTime:'2026-12-03T07:00:00Z',data:{air_temperature:4,wind_speed:6,precipitation_amount_mean_deterministic:2}},{time:ids[1],intervalParametersStartTime:ids[0],data:{air_temperature:1,precipitation_amount_mean_deterministic:3}}]})},{id:'c',rows:met({properties:{timeseries:[{time:'2026-12-03T07:00:00Z',data:{next_1_hours:{details:{precipitation_amount:4}}}},{time:ids[0],data:{instant:{details:{air_temperature:10,wind_speed:12}}}}]}})}];
+test('median and exact UTC timestamp, distinguish dry zero, unavailable and overlapping windows',()=>{const r=combine(sim,t);assert.equal(r.used.size,3); assert.deepEqual(r.rows[0].temp,{mid:4,min:0,max:10,n:3});assert.deepEqual(r.rows[0].rain,{mid:2,min:0,max:4,n:3});assert.equal(r.rows[1].rain.n,1);assert.equal(r.rows[1].temp.n,2);});
+test('nonusable results do not inflate provider count, no filling missing values or impossible data',()=>{const r=combine([{id:'b',rows:new Map()},{id:'x',rows:openMeteo({hourly:{time:[ids[0]],temperature_2m:[null],wind_speed_10m:[-1],precipitation:[0]}})}],t);assert.deepEqual([...r.used],['x']);assert.equal(r.rows[0].rain.mid,0);assert.equal(r.rows[0].wind,null);assert.equal(r.rows[0].temp,null);});
+test('uses three distinct HTTPS services and m/s',()=>{assert.equal(new Set(providers.map(p=>new URL(p.build('56.140','12.950')).origin)).size,3);assert.equal(new URL(providers[0].build(56,12)).searchParams.get('wind_speed_unit'),'ms');});
+test('portal puts search above tools and both routes use identical landscape script',()=>{
+ const root=new JSDOM(fs.readFileSync('index.html','utf8')),page=new JSDOM(fs.readFileSync('vader/index.html','utf8'));
+ assert.equal(root.window.document.querySelector('.portal-search-line').firstElementChild.id,'searchForm');
+ assert.equal(root.window.document.querySelector('.portal-tool-row #portalWeather').getAttribute('href'),'vader/');
+ const script=doc=>[...doc.querySelectorAll('script[src]')].find(x=>x.getAttribute('src').includes('portal-landscape.js')).getAttribute('src');
+ assert.equal(script(root.window.document),'portal-landscape.js?v=weather-4');assert.equal(script(page.window.document),'../portal-landscape.js?v=weather-4');
+ assert.equal(page.window.document.querySelector('#portalLandscape').getAttribute('data-landscape-root'),'../');
+ root.window.close();page.window.close();
+});
+test('ambiguous name requires choice; two providers are softly omitted on failure',async()=>{
+ const dom=new JSDOM(fs.readFileSync('vader/index.html','utf8'),{url:'https://example.org/vader/',runScripts:'outside-only'});
+ const w=dom.window,d=w.document;const curr=new Date(Math.ceil(Date.now()/3600000)*3600000).toISOString();
+ const calls=[];w.fetch=async u=>{calls.push(u);if(u.includes('geocoding'))return{ok:true,json:async()=>({results:[{name:'Åstorp',latitude:56.14,longitude:12.95,country:'Sverige',timezone:'Europe/Stockholm'},{name:'Åstorp',latitude:58.68,longitude:13.05,country:'Sverige',admin1:'Västra Götaland'}]})};if(u.includes('v1/forecast'))return{ok:true,json:async()=>({hourly:{time:[curr],temperature_2m:[3],wind_speed_10m:[4],precipitation:[0]}})};throw Error('offline');};
+ w.eval(fs.readFileSync('vader/weather.js','utf8'));d.getElementById('placeQuery').value='Åstorp';
+ d.getElementById('placeForm').dispatchEvent(new w.Event('submit',{cancelable:true}));
+ await new Promise(resolve=>setImmediate(resolve));assert.equal(calls.length,1);assert.equal(d.getElementById('choices').hidden,false);
+ d.querySelector('#choicesList button').click();
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(calls.length,4);assert.match(d.getElementById('countLabel').textContent,/^1 källa/);assert.equal(d.querySelectorAll('#providers li').length,1);assert.equal(d.getElementById('forecast').hidden,false);
+ assert.equal(d.querySelectorAll('tbody tr').length,1);assert.match(d.getElementById('status').textContent,/Ingen jämförelse/);w.close();
+});

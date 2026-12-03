@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Väder · Explorations</title>
+<meta name="description" content="Jämför flera öppna väderprognoser för samma plats och tid.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script src="../explorations-theme.js?v=20261122-theme-1"></script>
+<link rel="stylesheet" href="../explorations-theme.css?v=20261122-theme-1">
+<link rel="stylesheet" href="../portal-landscape.css?v=20261203-weather">
+<link rel="stylesheet" href="weather.css?v=1">
+<script src="../portal-landscape.js?v=weather-4" defer></script>
+<script src="weather.js?v=1" defer></script>
+</head>
+<body data-view="weather">
+<button type="button" id="portalLandscapeToggle" aria-pressed="false" aria-label="Visa landskapsbakgrund" title="Landskapsbakgrund" hidden><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 17l6-8 4 5 3-4 5 7H3z"/><circle cx="16" cy="6" r="1.5"/></svg></button>
+<div id="portalLandscape" aria-hidden="true" data-landscape-root="../" data-landscape-default hidden></div>
+<main class="weather-panel">
+<nav aria-label="Hitta tillbaka"><a class="back" href="../">← Explorations</a></nav>
+<h1>Väder</h1>
+<p class="intro">Flera prognoser för samma plats. Se var de är överens och var de skiljer sig åt.</p>
+<form id="placeForm" role="search">
+<label for="placeQuery">Vilken plats?</label>
+<div class="weather-form-row"><input id="placeQuery" name="plats" type="search" placeholder="Till exempel Åstorp eller Fort William" required minlength="2" maxlength="80" autocomplete="off"><button type="submit">Sök väder</button></div>
+</form>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="choices" hidden><h2 id="choiceHeading" tabindex="-1">Vilken plats menar du?</h2><ul id="choicesList" aria-labelledby="choiceHeading"></ul></div>
+<section id="forecast" aria-labelledby="placeHeading" hidden>
+<div class="forecast-heading"><h2 id="placeHeading" tabindex="-1"></h2><p id="countLabel"></p></div>
+<ul id="providers" aria-label="Källor som svarade"></ul>
+<p id="fetched" class="muted"></p>
+<table><caption id="forecastCaption">Nästa 24 timmar, med nedslag var tredje timme</caption>
+<thead><tr><th scope="col">Lokal tid</th><th scope="col">Temperatur</th><th scope="col">Nederbörd<small>senaste timmen</small></th><th scope="col">Vind</th></tr></thead><tbody id="forecastRows"></tbody></table>
+<p id="rangeNote" class="muted"></p>
+</section>
+<details class="method"><summary>Så räknas jämförelsen</summary><p>Vi söker ortnamnet hos Open-Meteo (baserat på <a href="https://www.geonames.org/">GeoNames</a>) och skickar den valda ortens koordinater, inte söktexten, till vädertjänsterna. Källor utan användbart svar räknas inte. Sökningen sparas inte på Explorations.</p><p>För samma tid visas medianen per mått och min–max där källorna skiljer sig. Streck betyder att måttet saknas. Ett spann är skillnaden mellan prognoser, inte ett konfidensintervall eller riskbedömning. Modellerna kan bygga på gemensamma data. Integrerade regnmängder jämförs bara om de gäller samma, föregående timme. Tider visas i ortens tidszon.</p><p>Jämförelsen är bearbetad av Explorations och ersätter inte officiella varningar. Källdata: <a href="https://open-meteo.com/">Open-Meteo</a>, <a href="https://api.met.no/">MET Norway</a> och <a href="https://opendata.smhi.se/metfcst/snow1gv1">SMHI</a>.</p></details>
+<noscript><p>Vädersökningen behöver JavaScript.</p></noscript>
+</main></body></html>

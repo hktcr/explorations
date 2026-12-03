@@ -107,3 +107,20 @@ html[data-theme="light"] .portal-search-line #portalSources{color:#965000}
 .result-more{margin:.75rem 0;padding:.6rem .85rem;min-height:44px;border:1px solid var(--line);
   border-radius:6px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
 .result-more:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Put global search on its own full-width row; allow future tools to wrap. */
+.portal-search-line{grid-template-columns:minmax(0,1fr)}
+.portal-tool-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;min-width:0}
+.portal-tool-row :is(#portalNetworkSearch,#portalContents,#portalSources,#portalWeather){
+ display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+ width:auto;min-width:44px;height:44px;margin:0;padding:0 .6rem;border:1px solid currentColor;
+ border-radius:7px;background:var(--card);color:var(--accent);text-decoration:none
+}
+.portal-tool-row #portalSources{color:#965000}
+html:not([data-theme=light]):not([data-portal-landscape]) .portal-tool-row #portalSources{color:#e8ae39}
+.portal-tool-row :is(#portalNetworkSearch,#portalContents,#portalSources,#portalWeather) svg{width:26px;height:26px;}
+.portal-tool-row #portalWeather{gap:.35rem;font:600 .88rem var(--ui)}
+.portal-tool-row #portalWeather svg{width:20px;height:20px}
+.portal-tool-row .portal-sections nav{inset-inline-start:50%;inset-inline-end:auto;transform:translateX(-50%)}
+.portal-tool-row :is(a,summary):hover{background:color-mix(in srgb,var(--card),var(--accent) 8%)}
+.portal-tool-row :is(a,summary):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
