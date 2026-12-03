@@ -21,7 +21,7 @@
   <h1>Innehållsförteckning</h1>
   <div class="natverk-huvud-actions"><span data-xr-theme-slot></span></div>
 </header>
-<script src="../search-engine.js?v=20261109-teaching-1"></script><script src="../chronicle-discovery.js?v=20261203-rapport-1"></script>
+<script src="../search-engine.js?v=20261109-teaching-1"></script><script src="../chronicle-discovery.js?v=20261203-contents-1"></script>
 <main>
 <a id="show-all-formats" href="./" hidden>Visa alla delar</a>
 <form id="filters" role="search" aria-label="Sök i innehållsförteckningen" hidden>
@@ -38,11 +38,12 @@ const list = document.querySelector('#entries');
 const count = document.querySelector('#count');
 const byTitle = new Intl.Collator('sv', {sensitivity: 'base', numeric: true});
 const normalize = value => value.toLocaleLowerCase('sv').normalize('NFC');
-const entries = Array.from(list.children, element => {
+const readEntries = elements => Array.from(elements, element => {
   const title = element.querySelector('a').textContent;
   const topics = JSON.parse(element.dataset.topics);
   return {element, title, topics, search: normalize([title, ...topics, element.dataset.keywords].join(' '))};
 });
+let entries = readEntries(list.children);
 const urlScope = new URLSearchParams(location.search).get('del');
 const scope = Array.from(form.elements.format.options).find(option => option.value && option.dataset.section === urlScope);
 if (scope) {
@@ -55,8 +56,9 @@ if (scope) {
   document.title = scope.dataset.label + ' · Explorations';
   document.querySelector('#show-all-formats').hidden = false;
 }
-const alphabetical = [...entries].sort((a, b) => byTitle.compare(a.title, b.title));
-let corpusRequest, scopedMatches, scopedTerm = '', scopedEpoch = 0;
+const sortTitles = () => [...entries].sort((a, b) => byTitle.compare(a.title, b.title));
+let alphabetical = sortTitles();
+let corpusRequest, scopedMatches, scopedTerm = '', scopedEpoch = 0, refreshChronicles=false;
 const canonical = href => new URL(href, location.href).pathname.replace(/\/index\.html$/, '/');
 function lookupScope(query) {
   const section=scope?.dataset.section;
@@ -67,7 +69,8 @@ function lookupScope(query) {
   }
   if (['timmen','halvtimmen','reportage'].includes(section) && window.ExplorationsChronicles) {
     const engine=window.ExplorationsChronicles;
-    return engine.load('../').then(corpus=>engine.search(corpus,query).map(x=>canonical('../'+x.href)));
+    const fresh=refreshChronicles; refreshChronicles=false;
+    return engine.load('../',{fresh}).then(corpus=>engine.search(corpus,query).map(x=>canonical('../'+x.href)));
   }
   return null;
 }
@@ -89,7 +92,8 @@ function filter() {
       || (!words.every(word => search.includes(word)) && !scopedMatches?.has(canonical(element.querySelector('a').href)));
     if (!element.hidden) visible++;
   }
-  count.textContent = visible ? visible + (visible === 1 ? ' träff' : ' träffar') : (scope ? 'Inga träffar i den här delen. Ändra ämne eller sökning.' : 'Inga träffar. Byt ämne eller format, eller ändra sökningen.');
+  const countText = visible ? visible + (visible === 1 ? ' träff' : ' träffar') : (scope ? 'Inga träffar i den här delen. Ändra ämne eller sökning.' : 'Inga träffar. Byt ämne eller format, eller ändra sökningen.');
+  if(count.textContent!==countText) count.textContent=countText;
 }
 function sortAndFilter() {
   const rows = form.elements.sort.value === 'title' ? alphabetical : entries;
@@ -103,4 +107,97 @@ window.addEventListener('pageshow', sortAndFilter);
 sortAndFilter();
 form.hidden = false;
 updateSearch();
+
+// Refresh only the catalogue data, never navigate or replace active search controls.
+if (typeof window.setTimeout === 'function' && typeof DOMParser === 'function') {
+  const quarter=900_000;
+  let timer, lastAttempt=-1, checking=false;
+  const projectRoot=new URL('../',location.href);
+  const rowKey=row=>JSON.stringify([row.dataset.format,row.dataset.topics,row.dataset.keywords,
+    row.querySelector('a').getAttribute('href'),row.querySelector('a').textContent,row.querySelector('small').textContent,
+    Array.from(row.querySelectorAll('time'),t=>[t.dateTime,t.dataset.kind])]);
+  const optionKey=options=>JSON.stringify(Array.from(options,o=>[o.value,o.textContent,o.dataset.section,o.dataset.label]));
+  const catalogKey=(rows,formats,subjects)=>JSON.stringify([Array.from(rows,rowKey),optionKey(formats),optionKey(subjects)]);
+  let fingerprint=catalogKey(list.children,form.elements.format.options,form.elements.subject.options);
+  function copyOptions(target,options,selected) {
+    const next=Array.from(options,source=>{
+      const o=document.createElement('option');
+      o.value=source.value; o.textContent=source.textContent;
+      if(source.dataset.section) o.dataset.section=source.dataset.section;
+      if(source.dataset.label) o.dataset.label=source.dataset.label;
+      return o;
+    });
+    if(optionKey(target.options)!==optionKey(next)) target.replaceChildren(...next);
+    if(Array.from(target.options).some(o=>o.value===selected)) target.value=selected;
+  }
+  function copyRow(row) {
+    const href=row.querySelector('a').getAttribute('href');
+    const url=new URL(href,location.href);
+    if(!href.startsWith('../') || url.origin!==projectRoot.origin || !url.pathname.startsWith(projectRoot.pathname)) {
+      throw Error('Ogiltig katalogadress');
+    }
+    const li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
+    li.dataset.format=row.dataset.format; li.dataset.keywords=row.dataset.keywords;
+    const topics=JSON.parse(row.dataset.topics);
+    if(!Array.isArray(topics)||topics.some(t=>typeof t!=='string')) throw Error('Ogiltiga ämnestaggar');
+    li.dataset.topics=JSON.stringify(topics);
+    a.setAttribute('href',href); a.textContent=row.querySelector('a').textContent;
+    for(const n of row.querySelector('small').childNodes) {
+      if(n.nodeType===3) small.append(document.createTextNode(n.textContent));
+      else if(n.nodeName==='TIME') {
+        const t=document.createElement('time');
+        t.dateTime=n.dateTime; t.dataset.kind=n.dataset.kind; t.textContent=n.textContent; small.append(t);
+      }
+    }
+    li.append(a,small);return li;
+  }
+  function applyCatalog(html) {
+    const next=new DOMParser().parseFromString(html,'text/html');
+    const rows=next.querySelectorAll('#entries > li'), formats=next.querySelectorAll('#format option'), subjects=next.querySelectorAll('#subject option');
+    if(!rows.length||!formats.length||!subjects.length) throw Error('Ofullständig katalog');
+    const key=catalogKey(rows,formats,subjects);
+    if(key===fingerprint) return;
+    const previous=new Map(entries.map(r=>[rowKey(r.element),r.element]));
+    const nextRows=Array.from(rows,r=>previous.get(rowKey(r))??copyRow(r));
+    const active=document.activeElement;
+    const activeLink=list.contains(active)?active.getAttribute('href'):null;
+    const format=form.elements.format, subject=form.elements.subject;
+    copyOptions(format,formats,format.value);
+    copyOptions(subject,subjects,subject.value);
+    entries=readEntries(nextRows); alphabetical=sortTitles();
+    corpusRequest=null; refreshChronicles=true; scopedTerm=null;
+    const rowsInOrder=form.elements.sort.value==='title'?alphabetical:entries;
+    let cursor=list.firstElementChild;
+    for (const row of rowsInOrder) {
+      if(row.element!==cursor) list.insertBefore(row.element,cursor);
+      cursor=row.element.nextElementSibling;
+    }
+    while(cursor){const nextSibling=cursor.nextElementSibling;cursor.remove();cursor=nextSibling;}
+    updateSearch();
+    if(activeLink&&!list.contains(active)) {
+      const replacement=entries.find(r=>!r.element.hidden&&r.element.querySelector('a').getAttribute('href')===activeLink);
+      (replacement?.element.querySelector('a')??form.elements.query).focus({preventScroll:true});
+    }
+    fingerprint=key;
+  }
+  function scheduleCatalog() {
+    window.clearTimeout(timer);
+    if(document.hidden||checking) return;
+    const now=Date.now(), slot=Math.floor(now/quarter)*quarter;
+    timer=window.setTimeout(checkCatalog,lastAttempt<slot?0:slot+quarter-now);
+  }
+  async function checkCatalog() {
+    if(document.hidden||checking) return;
+    lastAttempt=Date.now(); checking=true;
+    try {
+      const response=await fetch(new URL('./',location.href),{cache:'no-cache',signal:AbortSignal.timeout(15000)});
+      if(response.ok) applyCatalog(await response.text());
+    } catch { /* Keep the last complete list on transient failures. */ }
+    finally { checking=false; scheduleCatalog(); }
+  }
+  document.addEventListener('visibilitychange',scheduleCatalog);
+  window.addEventListener('pageshow',scheduleCatalog);
+  scheduleCatalog();
+}
+
 </script></body></html>

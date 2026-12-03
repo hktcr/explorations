@@ -50,7 +50,8 @@
     })});
   }
   let dataRequest;
-  function load(base="") {
+  function load(base="",{fresh=false}={}) {
+    if (fresh) dataRequest=null;
     if (!dataRequest) dataRequest=fetch(base+"kronikor-index-v2.json",{cache:"no-cache"}).then(r=>{
       if(!r.ok) throw Error("Krönikeindex saknas");
       return r.json();
