@@ -176,7 +176,9 @@
       },
       {
         "href": "timkronikan/reportage/2026-12-03-rapport.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-03T10:14:31+00:00",
+        "commit": "f42a8681808d5b0ed567f834691bfe7f922acc83"
       }
     ],
     "essa": [
