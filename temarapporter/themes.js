@@ -30,6 +30,20 @@
   }
   const storageKey = "explorations-theme-read-v1";
   const safePath = /^vetenskaplig-briefing\/tema-([a-z0-9-]+?)(?:-\d{4}-w(?:0[1-9]|[1-4]\d|5[0-3]))?\/(?:index\.html)?$/;
+  function themeForBriefing(slug) {
+    const id = safePath.exec(`vetenskaplig-briefing/${slug}/`)?.[1];
+    return themes.find(([themeId]) => themeId === id);
+  }
+  function prepareSearch(engine) {
+    const alternateNames = {
+      "ai-forbud": "AI förbjuds i skolan",
+      "ai-energi": "Energianvändning för AI och LLM"
+    };
+    return engine.prepare({schemaVersion:1, articles:themes.map(([slug,title,excerpt]) => ({
+      slug,title,excerpt,language:"sv",references:[],
+      blocks:[{kind:"body",text:excerpt}, ...(alternateNames[slug] ? [{kind:"heading",text:alternateNames[slug]}] : [])]
+    }))});
+  }
   function collect(feed, now=Date.now()) {
     if (!feed || feed.version !== 1 || !Array.isArray(feed.titles)) throw new Error("Ogiltigt publiceringsindex");
     return themes.map(([id,title,summary]) => {
@@ -51,8 +65,9 @@
   function isUnread(theme, read, now=Date.now()) {
     return theme.date > Math.max(0, Number(read?.[theme.id]) || 0) && theme.date <= now && dayKey(theme.date) === dayKey(now);
   }
-  if (typeof module !== "undefined" && module.exports) module.exports = {collect,isUnread,dayKey,nextMidnight};
+  if (typeof module !== "undefined" && module.exports) module.exports = {collect,isUnread,dayKey,nextMidnight,themeForBriefing,prepareSearch};
   if (typeof document === "undefined") return;
+  window.ExplorationsThemes = Object.freeze({themeForBriefing,prepareSearch});
   const src = document.currentScript?.src;
   if (!src) return;
   const base = new URL("../", src);
@@ -145,7 +160,11 @@
       }
       fragment.append(article);
     }
+    const firstRender = !cards.childElementCount;
     cards.replaceChildren(fragment);
+    if (firstRender && last.some(theme => location.hash === "#"+theme.id)) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
     if (activeId && activeId !== "themeCards") document.getElementById(activeId)?.focus({preventScroll:true});
   }
   async function refresh() {
