@@ -88,6 +88,7 @@
       "vetenskaplig-briefing/lararsamarbete/index.html",
       "vetenskaplig-briefing/orbitaler/index.html",
       "vetenskaplig-briefing/serie-och-parallell/index.html",
+      "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
     "gransessa": [
@@ -277,6 +278,10 @@
         "revision": "2808909f471d08009ce4e7b79e74428c87ed7eea274710d917a3935eb18e8104",
         "at": "2026-12-02T13:53:55+00:00",
         "commit": "29a30fbef843d5b55d633cdc3528b052458065e8"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [

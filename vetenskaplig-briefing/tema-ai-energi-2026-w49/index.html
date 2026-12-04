@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hur mycket el går åt till en AI-fråga? | Vetenskaplig briefing | Explorations</title>
+<meta name="description" content="Ett typiskt modellanrop, en hel AI-uppgift och ett datacenters nätanslutning är tre olika saker.">
+<link rel="canonical" href="https://hktcr.github.io/explorations/vetenskaplig-briefing/tema-ai-energi-2026-w49/">
+<script src="../../explorations-theme.js?v=20261122-theme-1"></script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../timkronikan/reportage/reportage.css?v=522ba811bf15b8">
+<link rel="stylesheet" href="../../explorations-theme.css?v=20261122-theme-1">
+<link rel="stylesheet" href="../briefing.css?v=20261124-2">
+<link rel="stylesheet" href="../../reader-settings.css?v=20261122-theme-1" data-reader-settings-asset="style">
+<script src="../../reader-settings.js?v=20261122-theme-1" data-reader-settings-asset="runtime" defer></script>
+</head>
+<body>
+<a class="skip" href="#innehall">Till innehållet</a>
+<header class="toolbar"><nav aria-label="Brödsmulor"><a href="../../">Explorations</a> <span aria-hidden="true">/</span> <a href="../">Vetenskaplig briefing</a></nav></header>
+<main class="shell" id="innehall" tabindex="-1">
+<article class="brief-article">
+<header><p class="kicker">Temarapport: Generativ AI och energi</p><h1>Hur mycket el går åt till en AI-fråga?</h1><p><time datetime="2026-12-04">4 december 2026</time> · Vecka 49</p></header>
+<div class="story-body">
+<p>Hur mycket el går åt när en AI svarar? Ett kort svar i en chatt och ett uppdrag där modellen läser flera dokument, söker och omprövar sina svar är inte samma sorts anrop. Och det du ser som en fråga kan sätta igång flera modellkörningar. Vill vi veta hur mycket el våra AI-verktyg använder under ett år måste vi alltså först bestämma vad vi räknar.</p>
+<h2 id="typiskt-anrop">Det typiska anropet är inte genomsnittet</h2>
+<p><a href="https://arxiv.org/abs/2611.31960">Garland och Heneghan</a> modellerade energi för en illustrativ blandning av anrop till avancerade språkmodeller. Medianen var omkring 0,30 Wh, medan medelvärdet var 0,80 Wh. Den skillnaden betyder inte att ett visst verktyg alltid kräver 0,80 Wh. Den visar varför en typisk fråga kan vara ett dåligt underlag för en totalsiffra: ett mindre antal tyngre uppgifter kan väga mer än många lätta. Om ett arbetsflöde dessutom gör flera anrop per synlig fråga räcker det inte att räkna chattrader. Studien är ett förhandsmanus. Siffrorna kommer från modellering och scenarier, inte från ett energibokslut för en svensk skola eller från direkt mätning av slutna kommersiella modeller.</p>
+<h2 id="energi-och-svarstid">När mindre el betyder längre väntan</h2>
+<p><a href="https://arxiv.org/html/2604.07345v1">Vercellino och kollegor</a> mätte effekt för träning, finjustering och användning av modeller på beräkningsnoder utrustade med H100-acceleratorer, med en tidsupplösning ned till en tiondels sekund. I serverprovet använde en given mängd frågor mindre energi när varje modellinstans fick fler frågor att hantera, men svaren tog längre tid. Det ger stöd för en avvägning mellan energi och svarstid i just den miljön. Forskarna använde därefter mätningarna i en separat simulering av datacenter. Modellresultaten är inte mätningar av en hel anläggning eller ett mått på elen för alla AI-tjänster.</p>
+<h2 id="natets-perspektiv">Nätets perspektiv är ett annat</h2>
+<p>I november övervägde Svenska kraftnät en tillfälligt mer restriktiv hantering av stora anslutningar. I <a href="https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/">sitt nya besked</a> avvaktar myndigheten med vissa anslutningsbesked för effektuttag på minst 50 MW till och med 30 juni 2027. Pågående utredningar fortsätter, och myndigheten beskriver ett undantag där ny elproduktion kan matcha användningen i rätt område. Datacenter är en del av bakgrunden, men åtgärden gäller stora elanvändare oavsett bransch. <a href="https://www.svk.se/aktorsportalen/anslut-till-transmissionsnatet/information-om-pagaende-anslutningsarenden/">De cirka 8 200 MW</a> som datacenter hade ansökt om i transmissionsnätet den 1 november är effekt i en kö. Det är inte uppmätt el, beviljad kapacitet eller en siffra för generativ AI.</p>
+<h2 id="nasta-vecka">Vad vi ska leta efter nästa gång</h2>
+<p>På användarsidan behövs bättre uppgifter om hur ofta olika slags uppgifter körs och hur många modellanrop de faktiskt kräver. På nätsidan behöver vi följa skillnaden mellan ansökt effekt, avtalad kapacitet och uppmätt energianvändning. Blandar vi de två perspektiven kan en till synes noggrann siffra säga mycket lite om den fråga vi ställde.</p>
+<section class="sources" aria-labelledby="kallor"><h2 id="kallor">Källor</h2><ul>
+<li><a href="https://arxiv.org/abs/2611.31960">Garland &amp; Heneghan (2026), förhandsmanus, figur 3 och tabell 2</a></li>
+<li><a href="https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/">Svenska kraftnät, besked och frågor/svar</a></li>
+<li><a href="https://www.svk.se/aktorsportalen/anslut-till-transmissionsnatet/information-om-pagaende-anslutningsarenden/">Köstatistik per 1 november</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S2666792426000594">Vercellino m.fl. (2026), tidskriftsartikeln</a></li>
+<li><a href="https://arxiv.org/html/2604.07345v1">Förhandsmanus, avsnitt 3.5 och 4.2</a></li>
+<li><a href="https://doi.org/10.7799/3025227">Öppna effektmätningar</a></li>
+</ul></section>
+</div></article>
+<nav class="anchor-bar brief-links" aria-label="Utforska vidare"><a href="../../temarapporter/">Temarapporter</a><a href="../../natverk/?format=vetenskaplig-briefing">Visa Vetenskaplig briefing i nätverket</a></nav>
+</main>
+</body></html>
