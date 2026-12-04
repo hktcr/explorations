@@ -2,8 +2,27 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "247bdedf44881fbf",
+  "contentHash": "d28d7daac01a7dce",
   "artiklar": [
+    {
+      "slug": "the-long-life-of-the-olm",
+      "id": "EXP#39",
+      "titel": "The Long Life of the Olm",
+      "amne": "Biology Ecology Evolution Karst Salamanders Olm Grottolm Europeisk olm Proteus Livslängd",
+      "excerpt": "From a century-long lifespan estimate to underground rivers, daylight springs and the nine species of European olm.",
+      "datum": "4 December 2026",
+      "lastid": "≈ 31 min read",
+      "ord": 3433,
+      "avsnitt": 10,
+      "nyckelord": [
+        "animal",
+        "animals",
+        "different",
+        "olm",
+        "water",
+        "years"
+      ]
+    },
     {
       "slug": "el-och-magnetism",
       "id": "EXP#38",
@@ -1594,6 +1613,38 @@
         "kunskapsutfall",
         "återkoppling",
         "bedömning"
+      ],
+      "reviewer": "gAIa VEP",
+      "vikt": 1
+    },
+    {
+      "a": "the-long-life-of-the-olm",
+      "b": "muskoxen-norway",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-04",
+      "type": "method-evidence",
+      "reason": "Båda essäerna visar hur dokumentation av djurs ursprung och förflyttningar behövs för att tolka en population som följs över lång tid.",
+      "terms": [
+        "djurpopulationer",
+        "långtidsuppföljning",
+        "proveniens",
+        "naturvård"
+      ],
+      "reviewer": "gAIa VEP",
+      "vikt": 1
+    },
+    {
+      "a": "the-long-life-of-the-olm",
+      "b": "octopus-intelligence",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-04",
+      "type": "method-evidence",
+      "reason": "Olmens elektroreception och bläckfiskens sinnesbiologi ger fall för samma metodfråga: vad kan ett kontrollerat försök säga om hur ett djur använder sina sinnen i sin livsmiljö?",
+      "terms": [
+        "sinnesbiologi",
+        "djurförsök",
+        "beteende",
+        "ekologi"
       ],
       "reviewer": "gAIa VEP",
       "vikt": 1

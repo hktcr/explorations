@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "slug": "the-long-life-of-the-olm",
+      "bodyBlocks": 59,
+      "headings": 9,
+      "referenceTitleLines": 19,
+      "authoredReferenceTitleLines": 19,
+      "enrichedReferenceTitles": [],
+      "unresolvedTitles": []
+    },
+    {
       "slug": "el-och-magnetism",
       "bodyBlocks": 16,
       "headings": 5,
@@ -571,9 +580,9 @@
       "unresolvedTitles": []
     }
   ],
-  "totalArticles": 38,
-  "totalReferenceTitleLines": 705,
-  "totalAuthoredReferenceTitleLines": 699,
+  "totalArticles": 39,
+  "totalReferenceTitleLines": 724,
+  "totalAuthoredReferenceTitleLines": 718,
   "totalEnrichedReferenceTitleRows": 6,
   "externalRequests": 0,
   "externalRequestsScope": "Offline index generation only; prior metadata lookups are attributed in reference-title-enrichment.json."

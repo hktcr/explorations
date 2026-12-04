@@ -392,6 +392,17 @@
       "metaSelector": ".meta",
       "loadMode": "static",
       "language": "sv"
+    },
+    {
+      "id": "EXP#39",
+      "slug": "the-long-life-of-the-olm",
+      "title": "The Long Life of the Olm",
+      "path": "the-long-life-of-the-olm/index.html",
+      "rootSelector": "main article",
+      "toolbarSelector": ".toolbar",
+      "metaSelector": ".meta",
+      "loadMode": "static",
+      "language": "en"
     }
   ]
 }

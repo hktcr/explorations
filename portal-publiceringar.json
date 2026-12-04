@@ -76,6 +76,7 @@
       "support-without-passivity/index.html",
       "the-frame-that-gives-time-back/index.html",
       "the-lesson-that-leaves-room-to-think/index.html",
+      "the-long-life-of-the-olm/index.html",
       "utomjordisk-kunskap/index.html",
       "what-is-sex/index.html"
     ],
@@ -194,6 +195,10 @@
         "kind": "published",
         "at": "2026-12-02T21:40:03+00:00",
         "commit": "dcd283a82875f79859c10749cadc8f04095d85cb"
+      },
+      {
+        "href": "the-long-life-of-the-olm/index.html",
+        "kind": "published"
       }
     ],
     "briefing": [
