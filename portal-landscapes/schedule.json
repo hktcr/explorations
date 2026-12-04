@@ -3,44 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-03",
-      "place": "Jotunheimen",
-      "portraitNightX": 42,
-      "night": "portal-landscapes/2026-12-03-jotunheimen-midnatt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-03-jotunheimen-midnatt.webp",
-          "x": 50,
-          "light": 0.94
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-03-jotunheimen-morning.webp",
-          "x": 49,
-          "light": 1
-        },
-        {
-          "from": 585,
-          "path": "portal-landscapes/2026-12-03-jotunheimen-day.webp",
-          "x": 51,
-          "light": 1
-        },
-        {
-          "from": 915,
-          "path": "portal-landscapes/2026-12-03-jotunheimen-dusk.webp",
-          "x": 50,
-          "light": 1
-        },
-        {
-          "from": 1005,
-          "path": "portal-landscapes/2026-12-03-jotunheimen-midnatt.webp",
-          "x": 50,
-          "light": 0.99
-        }
-      ]
-    },
-    {
       "day": "2026-12-04",
       "place": "Brösarp, Österlen",
       "portraitNightX": 42,
@@ -80,6 +42,49 @@
           "from": 990,
           "path": "portal-landscapes/2026-12-04-brosarp-kvall.webp",
           "x": 42
+        }
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "place": "Sligachan, Skye",
+      "portraitNightX": 50,
+      "night": "portal-landscapes/2026-12-05-sligachan-natt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-05-sligachan-fornatt.webp",
+          "x": 50
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-05-sligachan-gryning.webp",
+          "x": 50
+        },
+        {
+          "from": 585,
+          "path": "portal-landscapes/2026-12-05-sligachan-morgon.webp",
+          "x": 50
+        },
+        {
+          "from": 690,
+          "path": "portal-landscapes/2026-12-05-sligachan-formiddag.webp",
+          "x": 50
+        },
+        {
+          "from": 795,
+          "path": "portal-landscapes/2026-12-05-sligachan-middag.webp",
+          "x": 50
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-05-sligachan-skymning.webp",
+          "x": 50
+        },
+        {
+          "from": 1065,
+          "path": "portal-landscapes/2026-12-05-sligachan-kvall.webp",
+          "x": 50
         }
       ]
     }
