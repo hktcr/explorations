@@ -7,6 +7,8 @@
     const all=document.getElementById('showAll'), home=document.getElementById('showSearch'), clear=document.getElementById('clearSearch'), retry=document.getElementById('retrySearch');
     const cards=Array.from(grid.querySelectorAll('.article-card')), slugs=cards.map(c=>c.getAttribute('href').split('/')[0]);
     const sourceSearch = window.ExplorationsSourceSearch;
+    const themes = window.ExplorationsThemes;
+    const themeIndex = themes?.prepareSearch(engine);
     const fallback=engine.prepare({schemaVersion:1,articles:cards.map(c=>({slug:c.getAttribute('href').split('/')[0],id:c.dataset.explorationId,title:c.querySelector('.card-title').textContent,subject:c.dataset.subject,excerpt:c.dataset.excerpt,language:c.closest('[lang]')?.lang||'',blocks:[],references:[]}))});
     let index=null, loading=null, broken=false, timer=null, generation=0, mode='home', relations=null;
     const readState=()=>window.explorationsReadFilter?.getState?.() || {hideRead:false,slugs:[]};
@@ -53,12 +55,16 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
     }
     function addText(parent,text,tag='span',className,language){const n=document.createElement(tag);if(className)n.className=className;if(language!==undefined)n.lang=language;n.textContent=text;parent.appendChild(n);return n;}
     function render(found,briefings,limited,archive,chronicleFound,chronicleLimited,sourceFound){
+      const query = input.value.trim();
+      const themeSeries = themeIndex ? engine.search(themeIndex, query) : [];
+      const themeEditions = briefings?.filter(row => themes?.themeForBriefing(row.slug)) || [];
+      const otherBriefings = briefings?.filter(row => !themes?.themeForBriefing(row.slug)) || [];
       results.replaceChildren();const visible=found.filter(r=>!isHidden(r.slug));
-      const query=input.value.trim();
       if(query!==filterQuery){excluded.clear();filterQuery=query;}
       const publications = sourceFound?.filter(row => sourceSearch.type(row) !== 'Källa') || [];
       const otherSources = sourceFound?.filter(row => sourceSearch.type(row) === 'Källa') || [];
-      const groups=[['Essäer',visible.length],['Vetenskapliga briefingar',briefings?.length],
+      const groups=[['Essäer',visible.length],['Temarapporter',themeSeries.length+themeEditions.length],
+        ['Vetenskapliga briefingar',otherBriefings.length],
         ['Vetenskapliga publikationer',publications.length],['Övriga källor',otherSources.length],
         ['Redaktionen',chronicleFound.length]];
       const active=document.activeElement?.dataset.format;
@@ -75,7 +81,9 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       }
       const total=found.length;
       status.textContent=(readState().hideRead?visible.length+' av '+total+' träffade essäer visas (lästa dolda).':total===1?'1 essä träffad.':total+' essäer träffade.')+(limited?' Fulltextsökningen kunde inte hämtas; endast essätitlar söks.':' Sorterade efter relevans.');
-      if(briefings) status.textContent+=' '+(briefings.length===1?'1 träff':briefings.length+' träffar')+' i Vetenskaplig briefing.';
+      const themeCount = themeSeries.length + themeEditions.length;
+      if(themeCount) status.textContent+=' '+(themeCount===1?'1 träff':themeCount+' träffar')+' i Temarapporter.';
+      if(briefings) status.textContent+=' '+(otherBriefings.length===1?'1 träff':otherBriefings.length+' träffar')+' i Vetenskaplig briefing.';
       else if(!limited) status.textContent+=' Sökuppgifter för Vetenskaplig briefing saknas.';
       retry.hidden=!limited && !!briefings && !!sourceFound;
       if(sourceFound) status.textContent+=' '+sourceFound.length+' träffar i källregistret.';
@@ -96,9 +104,14 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
         }
         if(chronicleFound.length>24) addText(results,'De första 24 visas. Begränsa sökningen för fler relevanta träffar.','p','result-reason');
       }
-      if(briefings?.length && !excluded.has('Vetenskapliga briefingar')){
+      if(themeCount && !excluded.has('Temarapporter')){
+        addText(results,'Temarapporter','h2','xr-search-group');
+        if(themeSeries.length) renderThemeSeries(themeSeries);
+        if(themeEditions.length) renderArticles(themeEditions,true,'Temarapport');
+      }
+      if(otherBriefings.length && !excluded.has('Vetenskapliga briefingar')){
         addText(results,'Vetenskapliga briefingar','h2','xr-search-group');
-        renderArticles(briefings,true);
+        renderArticles(otherBriefings,true);
       }
       if(visible.length && !excluded.has('Essäer')){
         addText(results,'Essäer','h2','xr-search-group');
@@ -150,11 +163,22 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
         list.children[next]?.querySelector('a')?.focus();
       });
     }
-    function renderArticles(found,isBriefing){
+    function renderThemeSeries(rows) {
+      const list=document.createElement('ol');
+      list.className='search-results';
+      results.appendChild(list);
+      for(const row of rows) {
+        const item=addText(list,'','li','search-result');
+        addText(item,'Temaserie','p','result-type');
+        addText(addText(item,'','h3'),row.title,'a').href='temarapporter/#'+row.slug;
+        addText(item,row.excerpt,'p','result-snippet');
+      }
+    }
+    function renderArticles(found,isBriefing,type=isBriefing?'Vetenskaplig briefing':'Essä'){
       const list=document.createElement('ol');list.className='search-results';results.appendChild(list);
       for(const result of found){
         const item=document.createElement('li');item.className='search-result';list.appendChild(item);
-        addText(item,isBriefing?'Vetenskaplig briefing':'Essä','p','result-type');
+        addText(item,type,'p','result-type');
         if(!isBriefing)addText(item,result.id+' · '+result.subject,'p','result-kicker',result.language);
         const href=isBriefing?'vetenskaplig-briefing/'+result.slug+'/':result.slug+'/index.html';
         const heading=document.createElement('h3');item.appendChild(heading);const link=document.createElement('a');link.href=href;link.lang=result.language;link.textContent=result.title;heading.appendChild(link);
