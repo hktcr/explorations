@@ -27,3 +27,7 @@ html[data-theme="dark"] .theme-card:not([data-unread]){background:#28231e}
 .theme-history{list-style:none;padding:0;margin:0}
 .theme-history li{border-top:1px solid #9a6e4a77;padding:.35rem 0;overflow-wrap:anywhere}
 .theme-history a{min-height:44px;display:flex;align-items:center;flex-wrap:wrap;column-gap:.6rem}
+
+.theme-card .theme-background-label{margin:.85rem 0 .1rem;padding-top:.7rem;border-top:1px solid #9a6e4a77;font-size:.81rem;font-weight:650}
+.theme-background{margin:.1rem 0 0;padding:0;list-style:none;font-size:.91rem}
+.theme-background a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}

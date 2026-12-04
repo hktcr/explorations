@@ -8,6 +8,26 @@
     ["ai-energi", "Generativ AI och energi", "El till träning, användning och datacenter. Mätningar hålls isär från uppskattningar."],
     ["ai-kontroll", "Intelligens och mänsklig kontroll av AI", "Vad modeller klarar och vad som krävs för att människor ska kunna granska, ingripa och behålla kontrollen."]
   ]);
+  // Existing published essays are background, not new thematic editions.
+  const background = Object.freeze({
+    "ai-stod":[["ai-in-education/", "The Architect and the Crutch: How Generative AI Is Reshaping Human Learning"]],
+    "ai-forbud":[["school-digitalisation/", "The Screen Was Not the Strategy"]],
+    "ai-metakog":[["ai-in-education/", "The Architect and the Crutch: How Generative AI Is Reshaping Human Learning"]],
+    "ai-kalltillit":[["hugging-face-incident/", "The Message Board Outside the Test"]],
+    "ai-energi":[["ai-environmental-impact/", "The Invisible Appetite: What Generative AI Really Costs the Planet"]],
+    "ai-kontroll":[["ai-life-consciousness-system/", "The System That Says “I”"],["hugging-face-incident/", "The Message Board Outside the Test"]]
+  });
+  const calendar = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Stockholm",year:"numeric",month:"2-digit",day:"2-digit"});
+  function dayKey(at) { return calendar.format(at); }
+  function nextMidnight(now) {
+    const day = dayKey(now);
+    let low = now, high = now + 27 * 60 * 60 * 1000;
+    while (high - low > 1) {
+      const t = Math.floor((high + low) / 2);
+      if (dayKey(t) === day) low = t; else high = t;
+    }
+    return high;
+  }
   const storageKey = "explorations-theme-read-v1";
   const safePath = /^vetenskaplig-briefing\/tema-([a-z0-9-]+?)(?:-\d{4}-w(?:0[1-9]|[1-4]\d|5[0-3]))?\/(?:index\.html)?$/;
   function collect(feed, now=Date.now()) {
@@ -28,8 +48,10 @@
       return {id,title,summary,entries,date:entries[0]?.date ?? 0};
     }).sort((a,b) => b.date-a.date);
   }
-  function isUnread(theme, read) { return theme.date > Math.max(0, Number(read?.[theme.id]) || 0); }
-  if (typeof module !== "undefined" && module.exports) module.exports = {collect,isUnread};
+  function isUnread(theme, read, now=Date.now()) {
+    return theme.date > Math.max(0, Number(read?.[theme.id]) || 0) && theme.date <= now && dayKey(theme.date) === dayKey(now);
+  }
+  if (typeof module !== "undefined" && module.exports) module.exports = {collect,isUnread,dayKey,nextMidnight};
   if (typeof document === "undefined") return;
   const src = document.currentScript?.src;
   if (!src) return;
@@ -40,7 +62,7 @@
   const status = document.getElementById("themeStatus");
   if (!button && !cards) return;
   const dateFormat = new Intl.DateTimeFormat("sv-SE", {dateStyle:"long",timeStyle:"short",timeZone:"Europe/Stockholm"});
-  let last = null, pending = false, remembered = {};
+  let last = null, pending = false, remembered = {}, renderedDay = "", midnightTimer;
   function state() {
     try {
       const value = JSON.parse(localStorage.getItem(storageKey) || "{}");
@@ -64,25 +86,26 @@
   }
   function render() {
     if (!last) return;
-    const read=state();
-    const count=last.filter(t => isUnread(t,read)).length;
+    const now=Date.now(), read=state();
+    renderedDay=dayKey(now);
+    const count=last.filter(t => isUnread(t,read,now)).length;
     if (badge && button) {
       badge.textContent=String(count);
       badge.hidden=count===0;
-      badge.setAttribute("aria-label", `${count} uppdaterade temarapporter`);
+      badge.setAttribute("aria-label", `${count} uppdaterade temarapporter i dag`);
       button.toggleAttribute("data-unread",count>0);
     }
     if (!cards) return;
-    status.textContent=count===1 ? "1 rapport har uppdaterats sedan du läste den på den här enheten."
-      : count ? `${count} rapporter har uppdaterats sedan du läste dem på den här enheten.`
-      : "Inga olästa uppdateringar på den här enheten.";
+    status.textContent=count===1 ? "1 oläst temauppdatering i dag."
+      : count ? `${count} olästa temauppdateringar i dag.`
+      : "Inga olästa temauppdateringar i dag.";
     const openCards = new Set([...cards.querySelectorAll("details[open]")].map(x => x.closest("article").id));
     const activeId=document.activeElement?.id;
     const fragment = document.createDocumentFragment();
     for (const t of last) {
       const article=el("article",null,"theme-card"); article.id=t.id;
-      article.toggleAttribute("data-unread",isUnread(t,read));
-      if (isUnread(t,read)) article.append(el("span","Uppdaterad","theme-state"));
+      article.toggleAttribute("data-unread",isUnread(t,read,now));
+      if (isUnread(t,read,now)) article.append(el("span","Uppdaterad","theme-state"));
       article.append(el("h2",t.title),el("p",t.summary));
       if (t.entries.length) {
         const [latest,...older]=t.entries;
@@ -108,6 +131,18 @@
       } else {
         article.append(el("p","Ingen utgåva publicerad här ännu.","theme-small"));
       }
+      const reading=background[t.id];
+      if (reading?.length) {
+        const heading=el("p","Publicerad bakgrundsläsning","theme-background-label");
+        const list=el("ul",null,"theme-background");
+        for (const [path,title] of reading) {
+          const li=el("li"), link=el("a",title);
+          link.href=new URL(path,base).href;
+          link.id="bakgrund-"+t.id+"-"+list.children.length;
+          li.append(link); list.append(li);
+        }
+        article.append(heading,list);
+      }
       fragment.append(article);
     }
     cards.replaceChildren(fragment);
@@ -124,15 +159,27 @@
       const next=collect(await response.json());
       const changed=JSON.stringify(last)!==JSON.stringify(next);
       last=next;
-      if (changed || status?.hasAttribute("data-delayed")) render();
+      if (changed || renderedDay!==dayKey(Date.now()) || status?.hasAttribute("data-delayed")) render();
       status?.removeAttribute("data-delayed");
     } catch {
       if (status) {status.setAttribute("data-delayed","");status.textContent=last?"Kunde inte uppdatera listan. Visar senast tillgängliga uppgifter.":"Kunde inte hämta rapporterna. Provar igen om en minut.";}
     } finally {pending=false;}
   }
-  document.addEventListener("visibilitychange",() => {if (document.visibilityState==="visible"){render();refresh();}});
-  window.addEventListener("pageshow",() => {render();refresh();});
+  function scheduleMidnight() {
+    clearTimeout(midnightTimer);
+    const now=Date.now();
+    midnightTimer=setTimeout(() => {
+      if (renderedDay!==dayKey(Date.now())) render();
+      refresh();
+      scheduleMidnight();
+    }, Math.max(1,nextMidnight(now)-now));
+  }
+  function wake() { render(); refresh(); scheduleMidnight(); }
+  document.addEventListener("visibilitychange",() => {if (document.visibilityState==="visible") wake();});
+  window.addEventListener("pageshow",wake);
+  window.addEventListener("focus",() => {if(renderedDay!==dayKey(Date.now())) wake();});
   window.addEventListener("storage",e=>{if(e.key===storageKey||e.key===null)render();});
   setInterval(refresh,60000);
+  scheduleMidnight();
   refresh();
 })();
