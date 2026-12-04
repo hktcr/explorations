@@ -89,7 +89,9 @@ test('the homepage lists only today’s new publications, as titles in Swedish c
     assert.deepEqual(titles(),['Andra i dag','Första i dag']);
     const toggle=doc.getElementById('portalToday');
     assert.equal(toggle.open,false);
-    assert.equal(doc.querySelector('#portalWeather').nextElementSibling,toggle);
+    const themes=doc.getElementById('portalThemes');
+    assert.equal(doc.querySelector('#portalWeather').nextElementSibling,themes);
+    assert.equal(themes.nextElementSibling,toggle);
     assert.equal(doc.getElementById('todayCount').textContent,'2');
     const button=doc.getElementById('portalTodayButton');
     button.click(); assert.equal(toggle.open,true);

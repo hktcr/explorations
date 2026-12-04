@@ -35,3 +35,9 @@ Vid registrering eller rättelse köas källan för nästa ordinarie underhåll.
 Stäm av alla registrerade inflöden minst tre gånger per vecka. Jämför varje samlings ändringsmarkör och varje berörd posts version med senaste verifierade genomgång. Granska nya och ändrade poster samt fel där förutsättningarna har ändrats. Matcha på stabil identitet före införande. Vid rättelse, indragning eller ändrad åtkomst spåras berörda användningar och korrigeras i samma projektion. Ett återkommande fel behåller sin undantagspost tills ny evidens finns. Flytta kontrollmarkören först efter verifierad behandling eller dokumenterat undantag.
 
 Bygg berörda sökindex, källnät och underlag för taggmolnet från samma godkända version. Kontrollera identitet, antal, ämnesfilter och belagda returlänkar mot den serverade versionen. En fristående bibliografisk post kan ha noll användningar.
+
+## Temarapporter
+
+Ett tema har ett styrande original utanför det publika repot. Bara godkänd saktext lämnas till Explorations. Lägg en temarapports löpande publika utgåva i `vetenskaplig-briefing/tema-<temakod>/index.html`, eller en separat veckoutgåva i `vetenskaplig-briefing/tema-<temakod>-YYYY-wVV/index.html`. Använd temakod med gemener enligt `temarapporter/themes.js`. För in utgåvan i ordinarie briefingförteckning. Samma sakuppdatering ska finnas i det privata rapportoriginalet, med nyaste daterade avsnittet först.
+
+Temaknappen och temakorten läser endast tidsstämplade publiceringar eller sakrevisioner i det befintliga `portal-senaste.json`. Kör ordinarie byggsteg och Pages-kvittot även vid temapublicering; markera en sakrevision med `--updated` enligt ovan. På så sätt blir kortet och räknaren inte orange för utkast, ombyggd layout eller en okvitterad publicering. Prova en riktig utgåva i temavyn och kontrollera att ett läst tema blir markerat på nytt först vid nästa kvitterade version. Läsmarkeringen är lokal i webbläsaren.

@@ -1,0 +1,29 @@
+:root{--theme-unread:#ffddb8;--theme-ink:#482504;--theme-accent:#a44d21;--theme-rule:#bc8357}
+#portalThemes{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;gap:.38rem;margin:0;padding:0 .6rem;border:1px solid currentColor;border-radius:7px;background:var(--card);color:var(--accent);text-decoration:none;font:600 .88rem var(--ui)}
+#portalThemes[data-unread],.theme-card[data-unread]{background:var(--theme-unread);color:var(--theme-ink);border-color:var(--theme-rule)}
+#portalThemes[data-unread]:hover{background:var(--theme-unread);text-decoration:underline;text-underline-offset:.2em}
+#portalThemeCount{display:grid;place-items:center;min-width:1.35rem;min-height:1.35rem;border-radius:100px;padding:0 .24rem;background:#fff2e1;color:var(--theme-ink);font-size:.77rem;font-variant-numeric:tabular-nums}
+#portalThemeCount[hidden]{display:none}
+.themes-page{margin:0;background:#faf5eb;color:#28231e;font-family:Inter,system-ui,sans-serif}
+html[data-theme="dark"] .themes-page{background:#1b1916;color:#f5ece0}
+.theme-wrap{max-width:68rem;margin:auto;padding:clamp(1.15rem,4vw,3rem)}
+.theme-wrap a{color:inherit;text-underline-offset:.2em}
+.theme-wrap :focus-visible{outline:2px solid #9a532a;outline-offset:3px}
+.theme-back{display:inline-flex;min-height:44px;align-items:center}
+.theme-header{padding:clamp(1.1rem,5vw,3rem) 0 1.1rem;border-bottom:1px solid #9a6e4a77}
+.theme-eyebrow{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase}
+.theme-header h1{font:500 clamp(2.4rem,7vw,5rem)/1.02 Georgia,serif;margin:.3rem 0 1rem;letter-spacing:-.04em}
+.theme-header p:last-child{max-width:40rem;line-height:1.6;margin-bottom:.65rem}
+#themeStatus{min-height:1.35rem;margin:1.2rem 0;font-size:.88rem}
+.theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.theme-card{min-width:0;background:#fffdf8;border:1px solid #bc835777;border-radius:1.15rem;padding:1.25rem 1.3rem;line-height:1.5}
+html[data-theme="dark"] .theme-card:not([data-unread]){background:#28231e}
+.theme-card h2{font:500 1.65rem/1.14 Georgia,serif;margin:.15rem 0 .45rem}
+.theme-card p{margin:.5rem 0}
+.theme-card time,.theme-card .theme-small,.theme-state{font-size:.79rem}
+.theme-state{display:inline-block;margin-bottom:.45rem;padding:.1rem .5rem;border:1px solid currentColor;border-radius:1rem}
+.theme-open,.theme-card summary{min-height:44px;display:inline-flex;align-items:center;text-align:left}
+.theme-card summary{cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+.theme-history{list-style:none;padding:0;margin:0}
+.theme-history li{border-top:1px solid #9a6e4a77;padding:.35rem 0;overflow-wrap:anywhere}
+.theme-history a{min-height:44px;display:flex;align-items:center;flex-wrap:wrap;column-gap:.6rem}
