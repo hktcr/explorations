@@ -139,3 +139,15 @@ def merge_library(groups, library, taxonomy, identity):
                 group[field] = public_label(rec[field], limit)
         group["library"] = True
         group["tags"] = sorted(tags)
+
+
+def merge_cited_summaries(groups, records):
+    if not isinstance(records, dict):
+        raise ValueError("Ogiltig samling av citerade sammanfattningar")
+    cited = {row["id"]: row for row in groups.values() if row["uses"]}
+    for source_id, record in records.items():
+        if source_id not in cited or "summary" in cited[source_id]:
+            raise ValueError("Källan saknar citering eller har redan sammanfattning")
+        strict_fields(record, {"summary", "evidence"})
+        cited[source_id]["summary"] = public_label(record["summary"], 600)
+        cited[source_id]["evidence"] = public_label(record["evidence"], 160)

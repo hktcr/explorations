@@ -8,7 +8,7 @@ import re
 import unicodedata
 from urllib.parse import parse_qsl, unquote, urlencode, urlsplit, urlunsplit, quote
 
-from source_library import merge_library, read_manifest
+from source_library import merge_cited_summaries, merge_library, read_manifest
 from build_chronicle_index import Read
 from build_landing_search import Node, Tree, extract
 
@@ -252,6 +252,7 @@ def build_projection(root, version):
         catalog_sources(root, texts, add)
         taxonomy = read_manifest(root/"kallor/taggar.json")
         merge_library(groups, read_manifest(root/"kallor/bibliografi.json"), taxonomy, identity)
+        merge_cited_summaries(groups, read_manifest(root/"kallor/citerade-sammanfattningar.json"))
     sources=[]
     for data in groups.values():
         labels=sorted(data["labels"],key=lambda x:(-len(x),norm(x),x))

@@ -7,7 +7,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build_sources_index import identity
-from source_library import load_taxonomy, merge_library, public_address, read_manifest
+from source_library import merge_cited_summaries, load_taxonomy, merge_library, public_address, read_manifest
 
 TAG = {"id":"education", "sv":"Utbildning", "en":"Education", "aliases":["undervisning"]}
 TAXONOMY = {"version":1, "tags":[TAG]}
@@ -59,3 +59,19 @@ class SourceLibraryTest(unittest.TestCase):
             path.write_text('{"version":1,"version":1}')
             with self.assertRaises(ValueError):
                 read_manifest(path)
+
+    def test_citation_summary_preserves_identity_and_membership(self):
+        record = {"summary": "Verifierad text", "evidence": "Originalets abstrakt"}
+        row = {"id": "existing", "uses": [["doc", "article/#source"]]}
+        groups = {"key": row.copy()}
+        merge_cited_summaries(groups, {"existing": record})
+        self.assertEqual(groups, {"key": {**row, **record}})
+        for original, records in [
+            (row, {"unknown": record}),
+            ({**row, "uses": []}, {"existing": record}),
+            ({**row, **record}, {"existing": record}),
+            (row, {"existing": {**record, "library": True}}),
+            (row, {"existing": {**record, "summary": "https://example.org"}}),
+        ]:
+            with self.subTest(records=records), self.assertRaises(ValueError):
+                merge_cited_summaries({"key": original.copy()}, records)
