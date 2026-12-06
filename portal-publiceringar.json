@@ -303,7 +303,9 @@
       },
       {
         "href": "gransessa/kompassen-utan-nal.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-06T19:39:53+00:00",
+        "commit": "5d1b82b45b07976c376394239a51125cb8271eee"
       }
     ]
   }
