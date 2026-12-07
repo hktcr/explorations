@@ -93,6 +93,7 @@
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
     "gransessa": [
+      "gransessa/aldern-inuti-ett-oga.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html"
     ]
@@ -306,6 +307,10 @@
         "kind": "published",
         "at": "2026-12-06T19:39:53+00:00",
         "commit": "5d1b82b45b07976c376394239a51125cb8271eee"
+      },
+      {
+        "href": "gransessa/aldern-inuti-ett-oga.html",
+        "kind": "published"
       }
     ]
   }
