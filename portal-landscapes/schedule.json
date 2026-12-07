@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-06",
-      "place": "Bygdin, Jotunheimen",
-      "portraitNightX": 43,
-      "night": "portal-landscapes/2026-12-06-bygdin-natt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-06-bygdin-forgryning.webp",
-          "x": 44
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-06-bygdin-gryning.webp",
-          "x": 39
-        },
-        {
-          "from": 570,
-          "path": "portal-landscapes/2026-12-06-bygdin-morgon.webp",
-          "x": 43
-        },
-        {
-          "from": 660,
-          "path": "portal-landscapes/2026-12-06-bygdin-formiddag.webp",
-          "x": 41
-        },
-        {
-          "from": 750,
-          "path": "portal-landscapes/2026-12-06-bygdin-middagsljus.webp",
-          "x": 43
-        },
-        {
-          "from": 915,
-          "path": "portal-landscapes/2026-12-06-bygdin-skymning.webp",
-          "x": 38
-        },
-        {
-          "from": 975,
-          "path": "portal-landscapes/2026-12-06-bygdin-kvall.webp",
-          "x": 43
-        }
-      ]
-    },
-    {
       "day": "2026-12-07",
       "place": "Hovs hallar, Bjärehalvön",
       "portraitNightX": 41,
@@ -85,6 +42,49 @@
           "from": 1005,
           "path": "portal-landscapes/2026-12-07-hovs-hallar-kvall.webp",
           "x": 41
+        }
+      ]
+    },
+    {
+      "day": "2026-12-08",
+      "place": "Buttermere, Lake District",
+      "portraitNightX": 44,
+      "night": "portal-landscapes/2026-12-08-buttermere-natt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-08-buttermere-formorker.webp",
+          "x": 50
+        },
+        {
+          "from": 510,
+          "path": "portal-landscapes/2026-12-08-buttermere-gryning.webp",
+          "x": 44
+        },
+        {
+          "from": 570,
+          "path": "portal-landscapes/2026-12-08-buttermere-morgon.webp",
+          "x": 45
+        },
+        {
+          "from": 675,
+          "path": "portal-landscapes/2026-12-08-buttermere-formiddag.webp",
+          "x": 45
+        },
+        {
+          "from": 795,
+          "path": "portal-landscapes/2026-12-08-buttermere-middagsljus.webp",
+          "x": 61
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-08-buttermere-skymning.webp",
+          "x": 50
+        },
+        {
+          "from": 1080,
+          "path": "portal-landscapes/2026-12-08-buttermere-kvall.webp",
+          "x": 45
         }
       ]
     }
