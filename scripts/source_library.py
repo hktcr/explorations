@@ -111,7 +111,9 @@ def public_address(url):
         video = (parts.hostname == "www.youtube.com" and parts.path == "/watch"
                  and re.fullmatch(r"v=[A-Za-z0-9_-]{11}", parts.query))
         catalogue = url in reviewed_addresses() and set(parse_qs(parts.query)) <= {"id", "ID", "uri", "p", "FIS_Nummer", "sv.target", "sokord"}
-        if eric or ssrn or podcast or university_pdf or video or catalogue:
+        project_report = (parts.hostname == "login.lantbruksforskning.se" and parts.path == "/sbs/projectbank/downloadPb"
+                          and re.fullmatch(r"appFormId=[0-9a-f]{32}", parts.query) and url in reviewed_addresses())
+        if eric or ssrn or podcast or university_pdf or video or catalogue or project_report:
             return ""
         raise ValueError("Ogiltig publik sökparameter")
     path = unquote(parts.path)

@@ -220,7 +220,9 @@
       {
         "href": "cellular-respiration-demystified/index.html",
         "kind": "updated",
-        "revision": "05b058b586d085a5459189785947e2d22157716bbc70c8532082357605081ddd"
+        "revision": "05b058b586d085a5459189785947e2d22157716bbc70c8532082357605081ddd",
+        "at": "2026-12-08T10:27:38+00:00",
+        "commit": "89ffc8b216a0b8c265f2e96c9b21eb58281ea2ef"
       }
     ],
     "briefing": [
