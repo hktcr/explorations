@@ -8,7 +8,8 @@
         "artificial-intelligence",
         "digital-competence"
       ],
-      "summary": "I ett förregistrerat experiment läste 284 ungdomar i åldern 11–15 år och deras föräldrar två exempel på hur en chattbot svarade på ett socialt problem. Ungdomarna upplevde större närhet och förtroende när boten uttryckte sig personligt. De bedömde båda svarsstilarna som ungefär lika hjälpsamma."
+      "summary": "I ett förregistrerat experiment läste 284 ungdomar i åldern 11-15 år och deras föräldrar två exempel på hur en chattbot svarade på ett socialt problem. Ungdomarna upplevde större närhet och förtroende när boten uttryckte sig personligt. De bedömde båda svarsstilarna som ungefär lika hjälpsamma.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Standard-anchored delegation in teachers’ use of generative AI",
@@ -20,7 +21,7 @@
       ],
       "summary": "I en liten intervjustudie i Punjab beskrev lärare att de lättare tog hjälp av AI när de kunde kontrollera resultatet mot exempelvis en lärobok eller matris. Ämneskunskap, tid och organisatoriskt stöd påverkade möjligheten att granska. Studien mätte inte effekter på undervisning eller elever. Förtryck.",
       "citation": "Farooq, M. S., Khan, M. A., & Raza, M. J. (2026). Standard-anchored delegation in teachers’ use of generative AI [Preprint]. arXiv.",
-      "evidence": "Förtryck v1, publicerat abstract: intervjuer och tolkning"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Understanding by Design Framework",
@@ -34,7 +35,9 @@
       "url": "https://assets.publishing.service.gov.uk/media/5fbb9e83d3bf7f573228a3b2/UKAT_FinalReport_082520.pdf",
       "tags": [
         "accessibility"
-      ]
+      ],
+      "summary": "Den brittiska litteraturöversikten går igenom användning av assisterande teknik för elever med funktionsnedsättningar och särskilda utbildningsbehov. Den jämför kunskapsläget mellan tillämpningsområden och uppmärksammar behovet av bättre metoder för att bedöma studiernas kvalitet.",
+      "evidence": "Originaltext, executive summary och avsnittet om evidenskvalitet"
     },
     {
       "title": "Implementation of education technology in schools and colleges",
@@ -73,7 +76,8 @@
       "tags": [
         "learning-outcomes"
       ],
-      "summary": "En systematisk översikt om återkoppling och elevers prestationer som skiljer mellan återkopplingstyper och granskar studiernas kvalitet. Den uppmärksammar att tidigare synteser har blandat olika typer av återkoppling och flerledade insatser."
+      "summary": "En systematisk översikt undersökte återkopplingens betydelse för elevers prestationer. För studier med låg eller måttlig risk för snedvridning var den genomsnittliga effekten liten och positiv (Hedges g = 0,17). Resultaten varierade, och tidigare översikter hade använt bredare definitioner av vad som räknas som återkoppling.",
+      "evidence": "Originaltext, resultatavsnitt 5 och jämförelse med tidigare översikter"
     },
     {
       "title": "The misallocation of students to academic sets in maths: A study of secondary schools in England",
@@ -81,14 +85,18 @@
       "tags": [
         "mathematics",
         "educational-equity"
-      ]
+      ],
+      "summary": "Bland drygt 9 300 engelska elever jämfördes placeringen i matematikgrupper med tidigare provpoäng. Omkring 31 procent hade placerats i annan nivå än provpoängen motiverade enligt studiens kriterium. Flickor samt vissa etniska minoritetsgrupper hade högre odds att hamna i en lägre grupp.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "The achievement gap: The impact of between‐class attainment grouping on pupil attainment and educational equity over time",
       "url": "https://doi.org/10.1002/berj.3838",
       "tags": [
         "educational-equity"
-      ]
+      ],
+      "summary": "I engelska skolor följde forskarna elever som placerats i olika prestationsgrupper i engelska och matematik. Elever i högre grupper utvecklades mer än andra även efter justering för tidigare prestation. Skillnaden var större i engelska och ökade avståndet mellan gruppernas resultat.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Targeted school-based interventions for improving reading and mathematics for students with, or at risk of, academic difficulties in Grades 7–12: A systematic review",
@@ -107,7 +115,8 @@
         "mathematics",
         "learning-outcomes"
       ],
-      "summary": "Översikt av 18 randomiserade studier med barn i åldrarna 4–12 år. De studerade insatserna gav i genomsnitt bättre kortsiktiga resultat, men jämförelserna varierade och alla studier hade förhöjd eller oklar risk för bias."
+      "summary": "Översikt av 18 randomiserade studier med barn i åldrarna 4-12 år. De studerade insatserna gav i genomsnitt bättre kortsiktiga resultat, men jämförelserna varierade och alla studier hade förhöjd eller oklar risk för bias.",
+      "evidence": "Originaltext, sammanfattning, huvudresultat och kvalitetsbedömning, fem med hög risk och tretton med metodologiska frågetecken"
     },
     {
       "title": "Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation",
@@ -117,14 +126,16 @@
       ],
       "summary": "I ett norskt skogslandskap följdes hönor och kycklingar hos orre och tjäder i 41 år. Kycklingföda, predatorer, sorkar och vissa vädermått samvarierade med utfallet. I modellerna var mått på födotillgång viktigare än predation, men faktorerna var inte oberoende och analysen skiljer därför inte deras orsakseffekter helt åt.",
       "citation": "Wegge, P., Moss, R., & Rolstad, J. (2022). Annual variation in breeding success in boreal forest grouse: Four decades of monitoring reveals bottom-up drivers to be more important than predation. Ecology and Evolution, 12, e9327.",
-      "evidence": "Original-PDF: hypoteser, resultat från modellval och begränsningar"
+      "evidence": "Originaltext, abstract samt resultat om modellval"
     },
     {
       "title": "VALIDITY OF PSYCHOLOGICAL ASSESSMENT: VALIDATION OF INFERENCES FROM PERSONS' RESPONSES AND PERFORMANCES AS SCIENTIFIC INQUIRY INTO SCORE MEANING",
       "url": "https://doi.org/10.1002/j.2333-8504.1994.tb01618.x",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Messick utvecklar en sammanhållen syn på validitet där innehåll, struktur, generaliserbarhet, externa samband och konsekvenser ingår i prövningen av vad ett provresultat betyder. Bedömningen gäller även om den tolkningen ger stöd för hur resultatet faktiskt används.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "The Effect of Mentoring on School Attendance and Academic Outcomes: A Randomized Evaluation of the Check & Connect Program",
@@ -149,14 +160,16 @@
       ],
       "summary": "I den polska delen av Orawabäckenet minskade antalet spelande orrtuppar och området med kända spel krympte. Fler spel övergavs vid mindre närliggande myrar. Sambandet visar varför det är värt att följa både antal och plats, men bevisar inte att myrarnas storlek ensam orsakade nedgången.",
       "citation": "Ciach, M. (2015). Rapid decline of an isolated population of the black grouse Tetrao tetrix: The crisis at the southern limit of the range. European Journal of Wildlife Research, 61(4), 623–627.",
-      "evidence": "Öppen originalartikel: stickprov vid spel, geografisk avgränsning och samband med myrarnas storlek"
+      "evidence": "Originaltext, resultat om aktiva och övergivna spel samt storlek på närmaste myr"
     },
     {
       "title": "In service of school digitalisation in Sweden – a study on ICT coordinators’ conditions for work in a local municipal context framed by national educational policy",
       "url": "https://doi.org/10.1007/s10639-024-12581-7",
       "tags": [
         "school-leadership"
-      ]
+      ],
+      "summary": "Forskarna intervjuade IKT-samordnare om arbetet med skolans digitalisering i en svensk kommunal kontext. De fann olika sätt att organisera uppdraget trots samma nationella styrning. Handlingsutrymmet berodde bland annat på lokalt mandat, resurser och stöd från ansvariga chefer.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment",
@@ -166,23 +179,27 @@
         "assessment",
         "educational-equity"
       ],
-      "summary": "Forskarna prövade ett DigComp-baserat prov för digital kompetens i Hongkong. Gemensamma uppgifter band ihop tre åldersgrupper och två mättillfällen; uppgifter som fungerade olika mellan grupper användes inte för att länka skalorna. Det är en valideringsstudie, inte ett försök som visar effekten av ett undervisningsprogram.",
+      "summary": "Forskarna prövade ett DigComp-baserat prov för digital kompetens i Hongkong. Gemensamma uppgifter band ihop tre åldersgrupper och två mättillfällen. Uppgifter som fungerade olika mellan grupper användes inte för att länka skalorna. Det är en valideringsstudie, inte ett försök som visar effekten av ett undervisningsprogram.",
       "citation": "Pan, Q., Reichert, F., Liang, Q., de la Torre, J., & Law, N. (2025). Measuring digital literacy across ages and over time: Development and validation of a performance-based assessment. Education and Information Technologies, 30(15), 22065–22100.",
-      "evidence": "Fulltext: metod och resultat, avsnitt 3 och 4"
+      "evidence": "Originaltext, avsnitt 3 och 4 om gemensamma uppgifter och länkning av skalor"
     },
     {
       "title": "What Works for Teaching Word Reading to Adolescents? A Meta-Analytic Investigation",
       "url": "https://doi.org/10.1007/s10648-026-10124-9",
       "tags": [
         "reading"
-      ]
+      ],
+      "summary": "Metaanalysen omfattar 34 studier med 2 718 ungdomar där insatserna framför allt tränade ordläsning. De riktade insatserna gav positiva resultat på flertalet undersökta läsmått. Ungefär hälften av deltagarna hade identifierade inlärningssvårigheter, vilket är viktigt när resultaten överförs till andra elevgrupper.",
+      "evidence": "Författarnas abstract, metaanalysens abstract"
     },
     {
       "title": "Enhancing School Students’ Self-Regulated Learning through Generative AI Support: A Randomized Controlled Trial",
       "url": "https://doi.org/10.1007/s10648-026-10133-8",
       "tags": [
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "I ett randomiserat försök jämfördes två sorters AI-stöd för självreglerat lärande med vanlig ChatGPT. Frågor om ämnets användbarhet hjälpte elever att behålla upplevelsen av nytta. Forskarna fann inga säkra fördelar för ansträngning, ämneskunskap eller användning av fördjupande strategier.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms",
@@ -190,8 +207,8 @@
       "tags": [
         "teaching-methods"
       ],
-      "summary": "En metaanalys av 53 klassrumsstudier fann positiva genomsnittliga effekter av aktiv återkallning, utspridd övning och växling mellan uppgiftstyper. Effekterna varierade med villkoren; genomsnitten är inte en direkt jämförelse av strategierna.",
-      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
+      "summary": "En metaanalys av 53 klassrumsstudier fann positiva genomsnittliga effekter av aktiv återkallning, utspridd övning och växling mellan uppgiftstyper. Effekterna varierade med villkoren. Genomsnitten är inte en direkt jämförelse av strategierna.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Collective pedagogical content knowledge for teaching sustainable development",
@@ -200,14 +217,17 @@
         "teaching-methods",
         "professional-learning"
       ],
-      "summary": "Tolv lärare i två gymnasielag arbetade med planeringsverktyget CoRe för hållbar utveckling. Studien beskriver hur lärarna planerade och resonerade; den jämför inte elevresultat eller olika sätt att sätta samman arbetslag."
+      "summary": "Tolv lärare i två gymnasielag arbetade med planeringsverktyget CoRe för hållbar utveckling. Studien beskriver hur lärarna planerade och resonerade. Den jämför inte elevresultat eller olika sätt att sätta samman arbetslag.",
+      "evidence": "Originaltext, metod, deltagare och resultat"
     },
     {
       "title": "Relationships Between Opportunity to Learn and Class Prior Attainment in Mathematics",
       "url": "https://doi.org/10.1007/s10763-026-10687-7",
       "tags": [
         "mathematics"
-      ]
+      ],
+      "summary": "Forskarna jämförde tidigare matematikprestationer i en klass med den undervisning eleverna sedan fick tillgång till. Sambanden var oftast små och skilde sig när undervisningen skattades av lärare, av elever eller genom observation. Klassens spridning i resultat hade närmare koppling till undervisningens kvalitet än till vilket innehåll som täcktes.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings",
@@ -220,21 +240,25 @@
       ],
       "summary": "Elva svenska grundskollärare prövade AI-stöd under sex månader med workshoppar och klassrumsarbete. De beskrev stöd för idéer och anpassning, men också matematiska fel och material som behövde göras om. Studien visar erfarenheter, inte att AI sparade tid eller förbättrade elevernas lärande.",
       "citation": "Walan, S., & Vinerean-Bernhoff, M. (2026). Generative AI-enhanced STEM-education: Investigating teachers’ experiences from implementation in primary school settings. International Journal of Science and Mathematics Education, 24, Article 123.",
-      "evidence": "Öppen originalartikel: abstract, metod och diskussion"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Early tracking and different types of inequalities in achievement: difference-in-differences evidence from 20 years of large-scale assessments",
       "url": "https://doi.org/10.1007/s11092-020-09346-4",
       "tags": [
         "educational-equity"
-      ]
+      ],
+      "summary": "Studien använder flera internationella kunskapsmätningar för att undersöka följderna av tidig uppdelning av elever i utbildningsspår. Författarna fann inget stöd för högre genomsnittliga prestationer. Effektskattningarna skiftade mellan datamaterialen, delvis eftersom varje jämförelse omfattade få länder.",
+      "evidence": "Författarnas abstract, författarnas abstract, jämförelse mellan internationella undersökningar"
     },
     {
       "title": "Writing evaluation: rater and task effects on the reliability of writing scores for children in Grades 3 and 4",
       "url": "https://doi.org/10.1007/s11145-017-9724-6",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "När texter från elever i årskurs tre och fyra bedömdes berodde omkring 29 till 30 procent av poängvariationen på vilken skrivuppgift eleverna fått. Skillnaderna mellan bedömarna var mindre. För att få ett tillförlitligt mått på en elevs skrivförmåga var flera olika uppgifter viktigare än att en enda text bedömdes fler gånger.",
+      "evidence": "Författarnas abstract, författarnas abstract, skattning av uppgifts- och bedömarvariation"
     },
     {
       "title": "Middle school matters: examining the effects of a schoolwide professional development model to improve reading comprehension",
@@ -242,7 +266,9 @@
       "tags": [
         "reading",
         "professional-learning"
-      ]
+      ],
+      "summary": "Sex skolor lottades parvis till ordinarie arbete eller fortbildning där ämneslärare undervisade om huvudidéer och om att ställa och besvara frågor. Eleverna i insatsskolorna blev bättre på att formulera en huvudidé. Forskarna fann ingen statistiskt säker fördel på måtten för frågearbete eller allmän läsförståelse.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Does subjective task value mediate the effect of digital simulation-based explorations on fraction learning? A randomized-controlled trial",
@@ -252,7 +278,8 @@
         "mathematics",
         "learning-outcomes"
       ],
-      "summary": "En randomiserad studie prövar digitala simuleringsövningar om bråk och undersöker om elevernas upplevda uppgiftsvärde kan förklara en del av sambandet med lärandet."
+      "summary": "I ett randomiserat försök arbetade 292 sjätteklassare med samma idé om bråk genom en digital simulering eller uppgifter på papper. Eleverna som använde simuleringen gav uppgiften högre värde. Analysen visade ett indirekt samband mellan simuleringen och bättre eftertestresultat via elevernas värdering av uppgiften.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Preservice teachers’ professional judgement in GenAI-supported lesson planning",
@@ -264,7 +291,7 @@
       ],
       "summary": "Intervjuer och planeringsmaterial från sex lärarstudenter i Kina visade att de bedömde AI-förslag mot bland annat läroplan, genomförbarhet och förväntade elevreaktioner. Ibland granskades detaljer noga medan AI-förslagets grundstruktur blev kvar. Studien mätte inte undervisningseffekter eller elevresultat.",
       "citation": "Peng, Y., Yip, S. Y., & Xie, W. (2026). Preservice teachers’ professional judgement in GenAI-supported lesson planning. Asia Pacific Education Review. Advance online publication.",
-      "evidence": "Öppen originalartikel: abstract och resultat om planeringsval"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning",
@@ -276,14 +303,16 @@
       ],
       "summary": "Arton lärarstudenter i Australien gjorde en egen lektionsplan, jämförde den med en AI-genererad plan och reviderade. Intervjuerna visade tre sätt att förhålla sig till AI-förslagen. Studien saknar jämförelsegrupp och visar inte om upplägget förbättrade pedagogiskt omdöme eller elevlärande.",
       "citation": "Yip, S. Y., Ji, J., Pretorius, L., & Won, M. (2027). Pre-service teachers’ pedagogical decision-making with generative AI in lesson planning. The Australian Educational Researcher, 54, Article 16.",
-      "evidence": "Utgivarens abstract och studiedesign; publicerad online 2026, placerad i 2027 års volym"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "The Impact of item flaws, testing at low cognitive level, and low distractor functioning on multiple-choice question quality",
       "url": "https://doi.org/10.1007/s40037-015-0212-x",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "I ett medicinskt flervalsprov reviderades frågor med konstruktionsfel, låg kognitiv nivå eller svarsalternativ som nästan ingen valde. Efter ändringarna fick fler frågor god förmåga att skilja mellan kunskapsnivåer, medan en oförändrad kontrollgrupp av frågor inte uppvisade motsvarande förändring.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Piloting Systematic Implementation of Educational Technology in Swedish K-12 Schools – Two-Years-In Report",
@@ -293,16 +322,18 @@
         "school-leadership",
         "professional-learning"
       ],
-      "summary": "En tvåårsrapport från en svensk pilot i fem skolor i fyra kommuner beskriver hur skolteam förbereddes för och började använda digitala läromedel och analysverktyg. Rapporten handlar om hur införandet organiserades och vilka hinder som märktes; den fastställer inte effekter på elevernas resultat.",
+      "summary": "En tvåårsrapport från en svensk pilot i fem skolor i fyra kommuner beskriver hur skolteam förbereddes för och började använda digitala läromedel och analysverktyg. Rapporten handlar om hur införandet organiserades och vilka hinder som märktes. Den fastställer inte effekter på elevernas resultat.",
       "citation": "Nordmark, S., Augustsson, H., Davidsson, M., Andersson-Gidlund, T., Holmberg, K., Mohseni, Z., Rack, J., & Masiello, I. (2024). Piloting systematic implementation of educational technology in Swedish K-12 schools: Two-years-in report. Global Implementation Research and Applications, 4, 309–323.",
-      "evidence": "Fulltext: inledning och pilotens genomförande"
+      "evidence": "Originaltext, pilotens metodbakgrund, genomförande och de fyra kommunerna"
     },
     {
       "title": "Can AI help teachers? Experimental evidence on the effects of generative AI use and AI training on teachers’ lesson preparation",
       "url": "https://doi.org/10.1016/j.caeo.2026.100427",
       "tags": [
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "Lärare som använde generativ AI för lektionsplanering tog i experimentet 34 procent mindre tid och fick högre bedömd kvalitet än jämförelsegruppen. Utbildning i AI-användning sparade ytterligare tid men gav ingen ytterligare kvalitetsvinst. Utfallen gäller planering, inte elevernas lärande.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "On powerpointers, clickerers, and digital pros: Investigating the initiation of digital learning activities by teachers in higher education",
@@ -310,7 +341,8 @@
       "tags": [
         "digital-education"
       ],
-      "summary": "Studien undersöker vilka digitala läraktiviteter lärare i högre utbildning initierar. Författarna skiljer mellan olika nivåer av aktivitet och analyserar faktorer som hänger samman med lärarnas val."
+      "summary": "En kartläggning av lärare i högre utbildning urskilde tre mönster för vilka digitala läraktiviteter de startade. En grupp använde tekniken sparsamt, en annan främst för att förmedla innehåll eller aktivera studenter, och en tredje använde den också för att låta studenter skapa och samspela. Indelningen bygger på lärarnas uppgifter om sin undervisning.",
+      "evidence": "Originaltext, metod och tabell 3 om typer av digitala läraktiviteter"
     },
     {
       "title": "The potential of digital tools to enhance mathematics and science learning in secondary schools: A context-specific meta-analysis",
@@ -320,16 +352,18 @@
         "learning-outcomes",
         "mathematics"
       ],
-      "summary": "En metaanalys av 92 studier jämförde digitalt stödd undervisning med undervisning utan digitala verktyg i matematik och naturvetenskap i årskurs 5–13. Det sammanvägda resultatet var positivt (g = 0,65) och lärarfortbildning var en moderator. Det är inte belägg för likvärdig effekt av varje verktyg.",
+      "summary": "En metaanalys av 92 studier jämförde digitalt stödd undervisning med undervisning utan digitala verktyg i matematik och naturvetenskap i årskurs 5-13. Det sammanvägda resultatet var positivt (g = 0,65) och lärarfortbildning var en moderator. Det är inte belägg för likvärdig effekt av varje verktyg.",
       "citation": "Hillmayr, D., Ziernwald, L., Reinhold, F., Hofer, S. I., & Reiss, K. M. (2020). The potential of digital tools to enhance mathematics and science learning in secondary schools: A context-specific meta-analysis. Computers & Education, 153, Article 103897.",
-      "evidence": "Abstract i lärosätets publikationsregister"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Explicit video-based instruction enhanced students’ online credibility evaluation skills: Did storifying instruction matter?",
       "url": "https://doi.org/10.1016/j.compedu.2025.105252",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Sjätteklassare fick fyra videobaserade lektioner på 45 minuter om hur nätkällors trovärdighet kan bedömas. Studien fann förbättringar efter att bedömningsstrategierna hade förklarats uttryckligen. Insatsen gäller undervisning med särskilt utformade filmer om källgranskning.",
+      "evidence": "Författarnas abstract, författarnas abstract, undervisningsinsats i årskurs sex"
     },
     {
       "title": "Effects of LLM use and note-taking on reading comprehension and memory: A randomised experiment in secondary schools",
@@ -338,28 +372,36 @@
         "artificial-intelligence",
         "learning-outcomes",
         "reading"
-      ]
+      ],
+      "summary": "I ett randomiserat läsexperiment i sekundärskolan fick elever arbeta med en språkmodell, anteckningar eller en kombination. När elever antecknade utöver modellstödet mindes och förstod de mer än med enbart modellen. Många föredrog ändå AI-stödet och beskrev det som mer hjälpsamt.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Estimating peer effects in Swedish high school using school, teacher, and student fixed effects",
       "url": "https://doi.org/10.1016/j.econedurev.2008.04.003",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Studien följer svenska gymnasieelever mellan ämnen och kopplar deras resultat till de lärare och klasskamrater de faktiskt hade i respektive klassrum. Författaren finner positiva kamrateffekter för genomsnittseleven, samtidigt som sambandet varierar över prestationsnivåer.",
+      "evidence": "Författarnas abstract, författarens abstract"
     },
     {
       "title": "The impact of peer achievement and peer heterogeneity on own achievement growth: Evidence from school transitions",
       "url": "https://doi.org/10.1016/j.econedurev.2013.08.002",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I Berlin jämfördes elevers läs- och matematikutveckling efter övergången mellan skolstadier, där sammansättningen av klasskamrater förändrades. Elever med högpresterande kamrater gjorde större framsteg, särskilt de som själva låg lägre från början. För spridningen i kamraternas resultat var skattningarna osäkra.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Through the looking glass: Can classroom observation and coaching improve teacher performance in Brazil?",
       "url": "https://doi.org/10.1016/j.econedurev.2018.03.003",
       "tags": [
         "professional-learning"
-      ]
+      ],
+      "summary": "I brasilianska skolor fick lärare återkoppling från klassrumsobservationer och stöd av pedagogiska handledare. Programskolorna använde mer tid till undervisning och fick högre elevengagemang och något bättre provresultat. På delstatens prov i årskurs tio låg skillnaden på 0,05 till 0,09 standardavvikelser.",
+      "evidence": "Författarnas abstract, författarnas abstract, jämförelsen mellan skolor i Brasilien"
     },
     {
       "title": "The use of scoring rubrics: Reliability, validity and educational consequences",
@@ -375,7 +417,7 @@
         "learning-outcomes"
       ],
       "summary": "En metaanalys av jämförbara texter fann något bättre läsförståelse på papper än på skärm, särskilt under tidspress. Fördelen syntes för sakprosa men inte i studier som enbart använde berättande texter.",
-      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse",
@@ -383,9 +425,9 @@
       "tags": [
         "ornithology"
       ],
-      "summary": "Finska vilttrianglar kopplades till skogens och myrarnas egenskaper runt tjäder-, orr-, järp- och ripkullar. Sambanden varierade mellan arterna. Längre diken var kopplade till mindre tjäderkullar; samma resultat kan inte utan vidare överföras till orre. Studien analyserade befintliga observationer, inte ett dikningsförsök.",
+      "summary": "Finska vilttrianglar kopplades till skogens och myrarnas egenskaper runt tjäder-, orr-, järp- och ripkullar. Sambanden varierade mellan arterna. Längre diken var kopplade till mindre tjäderkullar. Samma resultat kan inte utan vidare överföras till orre. Studien analyserade befintliga observationer, inte ett dikningsförsök.",
       "citation": "Ruottinen, K. M., Melin, M., Miettinen, J., Kervinen, M., Pakanen, V.-M., Forsman, J. T., & Rytkönen, S. (2024). Assessing the effects of drainage and forest structure on presence and absence of fledglings of boreal grouse. Global Ecology and Conservation, 54, e03150.",
-      "evidence": "Original-PDF: metod, artspecifika resultat och diskussion"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "No learning loss in Sweden during the pandemic: Evidence from primary school reading assessments",
@@ -393,14 +435,18 @@
       "tags": [
         "assessment",
         "reading"
-      ]
+      ],
+      "summary": "Läsprov från drygt 97 000 svenska elever i årskurs 1 till 3 visade ingen genomsnittlig nedgång i avkodning eller läsförståelse under pandemin jämfört med före. Andelen med svag avkodning ökade inte heller. Resultaten gäller dessa läsmått i den undersökta elevgruppen.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "The effect of low-achieving peers",
       "url": "https://doi.org/10.1016/j.labeco.2018.10.004",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "En norsk registerstudie utnyttjade skolbytet inför ungdomsskolan och nationella prov före och efter bytet. Analysen fann inget tydligt stöd för att minst en lågpresterande klasskamrat påverkade andra elevers resultat. Mönstret kvarstod i de undersökta undergrupperna.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Discrimination in grading: A scoping review of studies on teachers’ discrimination in school",
@@ -408,28 +454,36 @@
       "tags": [
         "assessment",
         "educational-equity"
-      ]
+      ],
+      "summary": "En kartläggande översikt av 37 studier undersökte om betyg påverkas av elevens grupptillhörighet. Många jämförde anonym och öppen bedömning eller använde experiment. Samlat fanns stöd för snedvridning, men utfallet varierade med sammanhang och slutsatserna begränsades av hur diskriminering mättes.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Teacher ‘quality’ and attainment grouping: The role of within-school teacher deployment in social and educational inequality",
       "url": "https://doi.org/10.1016/j.tate.2018.10.001",
       "tags": [
         "educational-equity"
-      ]
+      ],
+      "summary": "En studie av 380 lärare vid 126 engelska skolor och intervjuer med 118 elever undersökte lärarfördelningen mellan nivågrupper. Lärare med högre kvalifikationer i ämnet placerades mer sällan i lågpresterande grupper. Elever beskrev också olika förväntningar på grupperna.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Global trends in adolescent school loneliness from 2000 to 2022: An analysis of gender and socioeconomic inequalities across 87 countries",
       "url": "https://doi.org/10.1017/s0033291726105510",
       "tags": [
         "educational-equity"
-      ]
+      ],
+      "summary": "Internationella elevdata från 2000 till 2022 visade en ökning av ensamhet i skolan. I ekonomiskt rikare länder ökade den snabbare bland flickor och kom att överstiga pojkarnas nivå. Elever med lägre socioekonomisk status rapporterade genomgående mer ensamhet.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Promoting adolescents’ comprehension of text: A randomized control trial of its effectiveness.",
       "url": "https://doi.org/10.1037/edu0000794",
       "tags": [
         "reading"
-      ]
+      ],
+      "summary": "I en skolrandomiserad utvärdering prövades PACT i amerikansk historieundervisning. Eleverna i de deltagande skolorna fick bättre resultat på eftertestet av ämneskunskaper när de arbetade med PACT. Forskarna redovisar olika skattningar beroende på hur urval och analys viktades.",
+      "evidence": "Författarnas abstract, författarnas abstract, studiens utfallsmått"
     },
     {
       "title": "A tailored small group instruction intervention in mathematics benefits low achievers",
@@ -437,7 +491,9 @@
       "tags": [
         "mathematics",
         "teaching-methods"
-      ]
+      ],
+      "summary": "Två randomiserade danska försök prövade smågruppsundervisning för femtedelen elever med lägst resultat i matematik i årskurs 2 och 8. Flera varianter förbättrade resultaten. Vinsterna kvarstod oftare i årskurs 2, medan de i högre grad avtog över tid i årskurs 8.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
@@ -445,7 +501,9 @@
       "tags": [
         "artificial-intelligence",
         "information-literacy"
-      ]
+      ],
+      "summary": "Forskarna kontrollerade 636 referenser i 84 litteraturöversikter som ChatGPT genererat om 42 ämnen. I materialet var 55 procent av referenserna från GPT-3.5 påhittade, jämfört med 18 procent från GPT-4. Även referenser till verkliga verk innehöll ibland väsentliga fel.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
@@ -453,13 +511,16 @@
       "tags": [
         "artificial-intelligence",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I ett randomiserat universitetsförsök jämfördes en specialutformad AI-handledare med aktiv undervisning i klassrum. Studenterna fick bättre resultat på det prövade innehållet på kortare tid och rapporterade högre engagemang. Jämförelsen gäller denna handledares utformning och de aktuella lektionerna.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Bomb-radiocarbon validated otoliths reveal 130-year lifespans and declining recruitment for blue sucker Cycleptus elongatus of the Upper Missouri River, Montana, USA",
       "url": "https://doi.org/10.1038/s42003-026-11219-3",
       "tags": [],
-      "summary": "Forskarna kombinerade årsband i fiskarnas hörselstenar med en regional kol-14-kurva. Metoderna stödjer mycket höga åldersskattningar, men individen som skattades till 130 år saknar eget kol-14-värde i tabell 1."
+      "summary": "Årsbanden i hörselstenarna gav åldersskattningar på 8 till 131 år för 42 fiskar av arten Cycleptus elongatus i övre Missourifloden. Forskarna prövade skattningarna med kol-14 i ett urval hörselstenar. Den individ som bedömdes vara 130 år saknar ett eget kol-14-värde i tabell 1.",
+      "evidence": "Originaltext, resultat, tabell 1, fisk 42 (Cyel_11350)"
     },
     {
       "title": "Publish and perish: Hedging and fraud in scientific discourse",
@@ -469,14 +530,14 @@
       ],
       "summary": "Roland diskuterar hur hård publiceringskonkurrens kan förändra hur forskare uttrycker säkerhet och redovisar misslyckanden. Texten är ett resonerande perspektiv på forskningskultur och språk, inte en mätning av hur vanligt forskningsfusk är.",
       "citation": "Roland, M.-C. (2007). Publish and perish: Hedging and fraud in scientific discourse. EMBO Reports, 8(5), 424–428.",
-      "evidence": "Original-PDF: perspektivartikel; bibliografi verifierad i PubMed"
+      "evidence": "Originaltext, perspektivartikelns resonemang om språk och forskningspublicering"
     },
     {
       "title": "Effects of reduced grazing on population density and breeding success of black grouse in northern England",
       "url": "https://doi.org/10.1046/j.1365-2664.2002.00753.x",
       "summary": "I norra England jämfördes tio områden med minskat fårbete med tio mer intensivt betade referensområden. Antalet spelande hanar ökade i det första urvalet och en större andel hönor sågs med kull. Områdena matchades men lottades inte, så utfallet behöver inte gälla andra betesregimer.",
       "citation": "Calladine, J., Baines, D., & Warren, P. (2002). Effects of reduced grazing on population density and breeding success of black grouse in northern England. Journal of Applied Ecology, 39, 772–780.",
-      "evidence": "Utgivarens originalstudie: studieupplägg och resultat i förlagets sammanfattning",
+      "evidence": "Författarnas abstract, abstract, metod och resultat",
       "tags": [
         "ornithology"
       ]
@@ -493,7 +554,9 @@
       "url": "https://doi.org/10.1073/pnas.2025334119",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Forskarna jämförde synligheten för politiskt innehåll i Twitters algoritmiska och kronologiska flöden. I flera länder förstärktes den etablerade politiska högerns innehåll mer än vänsterns. De fann däremot inget stöd för att ytterkanterna generellt förstärktes mer än moderata grupper.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
@@ -503,7 +566,8 @@
         "learning-outcomes",
         "mathematics"
       ],
-      "summary": "I ett fältexperiment i gymnasiematematik jämfördes en öppen AI-chatt, en version med pedagogiska begränsningar och undervisning utan AI. Studien skiljer prestation under övning från vad eleverna kunde visa när stödet sedan togs bort."
+      "summary": "Gymnasieelever som fick använda en öppen GPT-4-chatt löste fler matematikuppgifter under övningen men presterade sämre än kontrollgruppen på ett senare prov utan AI. Med en särskild AI-handledare som gav pedagogiskt stöd uteblev den tydliga försämringen. Verktygens utformning spelade alltså roll i detta försök.",
+      "evidence": "Originaltext, försöksvillkor och resultat från provet utan AI"
     },
     {
       "title": "Computer-assisted learning in the real world: How Khan Academy influences student math learning",
@@ -511,7 +575,9 @@
       "tags": [
         "digital-education",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Med tre års administrativa data undersökte forskarna hur variation i användning av Khan Academy hos samma lärare hängde samman med matematikresultat. Även måttlig användning förknippades med förbättringar, särskilt bland elever med högre tidigare prestationer. Användningen varierade i ordinarie undervisning.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Twentieth century climate change: Evidence from small glaciers",
@@ -519,9 +585,9 @@
       "tags": [
         "climate-change"
       ],
-      "summary": "Massbalansserier för mindre glaciärer visar att volymförlusten ökade efter mitten av 1970-talet. Författarna rapporterade samtidigt både ökad avsmältning och ökad tillförsel, med betydande regional variation. Analysen fokuserar på 1961–1997 och inkluderar inte de stora inlandsisarna.",
+      "summary": "Massbalansserier för mindre glaciärer visar att volymförlusten ökade efter mitten av 1970-talet. Författarna rapporterade samtidigt både ökad avsmältning och ökad tillförsel, med betydande regional variation. Analysen fokuserar på 1961-1997 och inkluderar inte de stora inlandsisarna.",
       "citation": "Dyurgerov, M. B., & Meier, M. F. (2000). Twentieth century climate change: Evidence from small glaciers. Proceedings of the National Academy of Sciences, 97(4), 1406–1411.",
-      "evidence": "Original-PDF: dataserier och resultat"
+      "evidence": "Författarnas abstract, abstract, tidsperiod och förändringar i massbalans"
     },
     {
       "title": "What's in a name? Experiments with blind marking in A‐level examinations",
@@ -529,33 +595,43 @@
       "tags": [
         "assessment",
         "educational-equity"
-      ]
+      ],
+      "summary": "I två försök med brittiska A-level-prov varierades namn, handstil och anonymisering medan provsvarens innehåll hölls konstant. Bedömarna i kemi och engelsk litteratur gav inget stöd för den förväntade könssnedvridningen i dessa försök. Resultatet gäller de prövade ämnena, bedömarna och svaren.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Effects of an early warning system on student absence and completion in Norwegian upper secondary schools: a cluster-randomised study",
       "url": "https://doi.org/10.1080/00313831.2022.2116481",
       "tags": [
         "attendance"
-      ]
+      ],
+      "summary": "Norska gymnasieskolor lottades till en modell för att tidigt identifiera och följa upp elever i riskzonen för avbrott. Forskarna fann inga statistiskt säkerställda förbättringar i närvaro, studieresultat eller fullföljande. Det gällde även analyser av elever med förhöjd risk.",
+      "evidence": "Originaltext, författarnas resultat och diskussion"
     },
     {
       "title": "Trends in low school satisfaction among adolescents in Denmark according to sex, grade, and socioeconomic background, 1994–2022",
       "url": "https://doi.org/10.1080/00313831.2025.2468180",
-      "tags": []
+      "tags": [],
+      "summary": "Danska enkäter bland 11- till 15-åringar visade att andelen med låg skoltrivsel minskade från 21,2 procent 1994 till 17,2 procent 2022. Inom perioden syntes dock en mindre uppgång efter 2014. Låg trivsel var vanligare i högre årskurser och i grupper med sämre socioekonomiska förutsättningar.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Whom to believe? Fostering source evaluation skills with interleaved presentation of untrustworthy and trustworthy social media sources",
       "url": "https://doi.org/10.1080/0163853X.2024.2339733",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Elever i två åldersgrupper fick jämföra mer och mindre trovärdiga källor i sociala medier. Växling mellan källtyper hjälpte de äldre eleverna att urskilja vissa trovärdighetssignaler. Yngre elever hade svårare att göra åtskillnad oavsett i vilken ordning källorna presenterades.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Trusting teachers’ judgement: research evidence of the reliability and validity of teachers’ assessment used for summative purposes",
       "url": "https://doi.org/10.1080/02671520500193744",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "En systematisk översikt av 30 studier fann att lärares summativa bedömningar under vissa villkor hade låg samstämmighet eller påverkades av snedvridningar. Författarna väger dessa svagheter mot begränsningar hos externa prov och diskuterar hur lärarbedömningar kan förbättras.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools",
@@ -567,21 +643,25 @@
       ],
       "summary": "En systematisk översikt av 55 studier fann visst stöd för digital formativ bedömning i yngre barns matematik och läsning. Underlaget räckte inte för att visa att den fungerar bättre än formativ bedömning utan teknik, eller för generella slutsatser om äldre elever.",
       "citation": "See, B. H., Gorard, S., Lu, B., Dong, L., & Siddiqui, N. (2022). Is technology always helpful?: A critical review of the impact on learning outcomes of education technology in supporting formative assessment in schools. Research Papers in Education, 37(6), 1064–1096.",
-      "evidence": "Publicerat abstract och fulltextens metod"
+      "evidence": "Författarnas abstract, författarnas sammanfattning, 55 inkluderade studier"
     },
     {
       "title": "Effects of between-class ability grouping on secondary students’ academic achievement: quasi-experimental evidence from Chile",
       "url": "https://doi.org/10.1080/09243453.2024.2349542",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I den chilenska studien jämförs likartade elever som började på skolor med eller utan nivågruppering mellan klasser. Gruppering var förknippad med ungefär 0,07 standardavvikelser lägre läsresultat och 0,08 lägre matematikresultat i årskurs tio. Socialt missgynnade elever påverkades mest.",
+      "evidence": "Författarnas abstract, författarnas abstract, den chilenska jämförelsen"
     },
     {
       "title": "Analytic or holistic? A study about how to increase the agreement in teachers’ grading",
       "url": "https://doi.org/10.1080/0969594x.2021.1884041",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "I en svensk studie lottades 74 lärare till analytisk eller holistisk betygssättning i engelska eller matematik. Analytisk bedömning gav högre samstämmighet, med statistiskt säkerställd skillnad i engelska. Lärarnas motiveringar visade också skillnader i hur de hänvisade till kriterier och betygsnivåer.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Bringing Disability Into the Discussion: Examining Technology Accessibility as An Equity Concern in the Field of Instructional Technology",
@@ -591,9 +671,9 @@
         "educational-equity",
         "digital-education"
       ],
-      "summary": "En litteraturöversikt om teknik i amerikanska K–12-skolor lyfter bristande tillgänglighet som ett likvärdighetsproblem: elever med funktionsnedsättning ska kunna ta del av samma digitalt stödda lärande. Underlaget visar inte storleken på effekten av en specifik anpassning.",
+      "summary": "En litteraturöversikt om teknik i amerikanska K-12-skolor lyfter bristande tillgänglighet som ett likvärdighetsproblem: elever med funktionsnedsättning ska kunna ta del av samma digitalt stödda lärande. Underlaget visar inte storleken på effekten av en specifik anpassning.",
       "citation": "Shaheen, N. L., & Lohnes Watulak, S. (2019). Bringing disability into the discussion: Examining technology accessibility as an equity concern in the field of instructional technology. Journal of Research on Technology in Education, 51(2), 187–201.",
-      "evidence": "Publicerat abstract; inte helartikelgranskad"
+      "evidence": "Författarnas abstract, utgivarens abstract om amerikansk K-12-undervisning"
     },
     {
       "title": "Google and the end of the teacher? How a figuration of the teacher is produced through an ed-tech discourse",
@@ -601,14 +681,17 @@
       "tags": [
         "digital-education"
       ],
-      "summary": "Artikeln analyserar hur lärarrollen framställs i diskussioner om utbildningsteknik och vilka föreställningar om undervisning som därigenom får utrymme."
+      "summary": "Artikeln analyserar hur lärarrollen framställs i diskussioner om utbildningsteknik och vilka föreställningar om undervisning som därigenom får utrymme.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Digital platform work reinforcing performativity: teacher responses to work intensification explored through trace ethnography",
       "url": "https://doi.org/10.1080/17508487.2024.2409661",
       "tags": [
         "school-leadership"
-      ]
+      ],
+      "summary": "Studien undersöker hur lärares vardagsarbete förändras när olika digitala plattformar ska användas parallellt. Lärarna beskriver ökad arbetsintensitet och utvecklar egna anpassningar för att få systemen att fungera. Analysen knyter detta till krav på att göra verksamhet och prestation synliga.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "The Effect of Embedding Formative Assessment on Pupil Attainment",
@@ -617,21 +700,25 @@
         "assessment"
       ],
       "summary": "I 140 engelska sekundärskolor prövades ett tvåårigt program där lärare arbetade kollegialt med formativ bedömning. Huvudanalysen uppskattade en liten förbättring på nationella prov, 0,09 standardavvikelser, som inte var statistiskt signifikant på femprocentsnivån.",
-      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
+      "evidence": "Originaltext, metod, huvudanalys och tabell 2"
     },
     {
       "title": "Can Personalized Attendance Information Mitigate Student Absenteeism? Evidence from Six Randomized Field Trials",
       "url": "https://doi.org/10.1080/19345747.2025.2537112",
       "tags": [
         "attendance"
-      ]
+      ],
+      "summary": "I sex amerikanska skoldistrikt med över 78 000 elever prövades personliga meddelanden till vårdnadshavare om barnets samlade frånvaro. Meddelandena minskade frånvaron med i genomsnitt 1,9 procent jämfört med kontrollgrupperna, en liten men mätbar effekt av en enkel insats.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Longer-Term Effects of Low-Dosage Tutoring in Mathematics",
       "url": "https://doi.org/10.1080/19345747.2026.2744641",
       "tags": [
         "mathematics"
-      ]
+      ],
+      "summary": "I en uppföljning av ett fältförsök studerades matematikundervisning i smågrupper för elever som var sju till nio år vid insatsen. Efter tre och ett halvt till fyra och ett halvt år fann forskarna ingen statistiskt säkerställd effekt. Insatsen var lågintensiv och ersatte annan undervisningstid.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Teacher educators' use of digital tools and needs for digital competence in higher education",
@@ -639,14 +726,17 @@
       "tags": [
         "digital-competence"
       ],
-      "summary": "En enkät vid två svenska universitet undersöker hur lärarutbildare använder digitala verktyg och vilka behov av digital kompetens de beskriver."
+      "summary": "Vid två svenska universitet svarade 105 av 405 tillfrågade lärarutbildare på en enkät om digitala verktyg. Svaren tydde på att pedagogiska ändamål sällan var det främsta skälet att använda dem. Studien beskriver lärarnas egen användning och deras behov av fortbildning.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Technology and school–home communication",
       "url": "https://doi.org/10.1080/22040552.2016.1227252",
       "tags": [
         "accessibility"
-      ]
+      ],
+      "summary": "Artikeln granskar forskning om teknikstödd kontakt mellan skola och hem. Den skiljer enkel informationsöverföring från dialog där även vårdnadshavare kan påverka utbytet. Författaren lyfter såväl former för delaktighet som kostnader och den lärartid som nya kommunikationskanaler kräver.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Leading the digitalization in K–12 education at the municipality level",
@@ -657,14 +747,16 @@
       ],
       "summary": "Genom deltagande observation i ett nätverk med tre svenska kommuner undersöks hur huvudmän leder digitalisering. Studien pekar på samverkan, en gemensam bild av villkoren och stöd till skolledare och lärare. Den är inte en effektmätning av elevers lärande.",
       "citation": "Reis-Andersson, J. (2024). Leading the digitalization in K–12 education at the municipality level. Cogent Education, 11(1), Article 2368997.",
-      "evidence": "Abstract och inledning"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "School Tracking and Development of Cognitive Skills",
       "url": "https://doi.org/10.1086/669493",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Finlands successiva övergång från parallella skolspår till sammanhållen grundskola användes för att jämföra resultat på försvarets kognitiva test. Reformen gav en liten positiv genomsnittlig effekt på verbala resultat. För aritmetik och logiskt resonemang syntes ingen motsvarande genomsnittlig effekt.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986",
@@ -674,7 +766,7 @@
       ],
       "summary": "Hösträkningar av rovfåglar mellan 1934 och 1986 jämfördes med standardiserade perioder för varje art. Serien fångade nedgång och senare återhämtning hos flera arter som är känsliga för klorerade bekämpningsmedel. Den visar värdet av jämförbar mätinsats, men är inte en direkt räkning av hela häckningsbeståndet.",
       "citation": "Bednarz, J. C., Klem, D., Jr., Goodrich, L. J., & Senner, S. E. (1990). Migration counts of raptors at Hawk Mountain, Pennsylvania, as indicators of population trends, 1934–1986. The Auk, 107(1), 96–109.",
-      "evidence": "Original-PDF: metod och resultat; identitet bekräftad hos Oxford Academic"
+      "evidence": "Originaltext, originalartikelns abstract och metod för standardiserade räkneperioder"
     },
     {
       "title": "Evolution of black grouse leks: Female preferences benefit males in larger leks",
@@ -684,13 +776,14 @@
       ],
       "summary": "Större orrspel hade fler besök av hönor och fler parningar. Studien rapporterar högre genomsnittlig parningsframgång för hanar i större spel. Det är ett mått på parning, inte ett mått på hur många kycklingar som senare överlever.",
       "citation": "Alatalo, R. V., Höglund, J., Lundberg, A., & Sutherland, W. J. (1992). Evolution of black grouse leks: Female preferences benefit males in larger leks. Behavioral Ecology, 3(1), 53–59.",
-      "evidence": "Abstract hos utgivaren, inte verifierad öppen PDF"
+      "evidence": "Författarnas abstract, utgivarens abstract, honbesök och parningsframgång"
     },
     {
       "title": "A complete otolith-based bomb radiocarbon chronology for the Baltic Sea and its use in the age validation of regional fishes",
       "url": "https://doi.org/10.1093/icesjms/fsaf220",
       "tags": [],
-      "summary": "En kol-14-kurva för Östersjön 1938–2018 användes för att pröva åldersskattningar från hörselstenar. Kurvan gav stöd för skattningar upp till 22 år för sill och 18 år för skarpsill."
+      "summary": "En kol-14-kurva för Östersjön 1938-2018 användes för att pröva åldersskattningar från hörselstenar. Kurvan gav stöd för skattningar upp till 22 år för sill och 18 år för skarpsill.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Spreading free-riding snow sports represent a novel serious threat for wildlife",
@@ -699,9 +792,9 @@
         "ornithology",
         "disturbance-ecology"
       ],
-      "summary": "I de schweiziska Alperna ökade nivåerna av stresshormonmetaboliter när radiosändarförsedda orrar upprepade gånger stöttes upp ur sina vintergropar. En separat jämförelse visade högre nivåer i störda områden. Mätningen gäller fysiologisk stress; studien mätte inte direkt vad den betydde för överlevnad eller reproduktion.",
+      "summary": "I de schweiziska Alperna ökade nivåerna av stresshormonmetaboliter när radiosändarförsedda orrar upprepade gånger stöttes upp ur sina vintergropar. En separat jämförelse visade högre nivåer i störda områden. Mätningen gäller fysiologisk stress. Studien mätte inte direkt vad den betydde för överlevnad eller reproduktion.",
       "citation": "Arlettaz, R., Patthey, P., Baltic, M., Leu, T., Schaub, M., Palme, R., & Jenni-Eiermann, S. (2007). Spreading free-riding snow sports represent a novel serious threat for wildlife. Proceedings of the Royal Society B: Biological Sciences, 274, 1219–1224.",
-      "evidence": "Original-PDF: experiment, miljöjämförelse och uttalad begränsning"
+      "evidence": "Författarnas abstract, originalartikelns abstract, fältexperiment och områdesjämförelse"
     },
     {
       "title": "Short- and long-term population dynamical consequences of asymmetric climate change in black grouse",
@@ -712,14 +805,14 @@
       ],
       "summary": "I Finland hade orrens fortplantning tidigarelagts samtidigt som temperaturen under tidig sommar inte hade förskjutits lika mycket. Författarna kopplade detta till kallare förhållanden efter kläckning och till häckningsutfall. Det är ett regionalt resultat, inte stöd för att alla tidigare vårar missgynnar orre.",
       "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., Lindén, H., Lindström, J., & Siitari, H. (2006). Short- and long-term population dynamical consequences of asymmetric climate change in black grouse. Proceedings of the Royal Society B: Biological Sciences, 273(1597), 2009–2016.",
-      "evidence": "Öppen originalartikel; källtextens resultat samt institutionell bibliografipost"
+      "evidence": "Originaltext, diskussion, avsnitt 4 om tidigare vår och temperatur vid kläckning"
     },
     {
       "title": "Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse",
       "url": "https://doi.org/10.1098/rspb.2017.1528",
       "summary": "I sydöstra Norge jämfördes häckningsutfall hos orre och tjäder med flera årtiondens temperatur- och vårdata. Häckningen försköts mindre än den första vårvärmen. Varmare vår förknippades med bättre utfall här, men forskarna kan inte utesluta att förändringar hos gnagare eller predatorer också bidrog.",
       "citation": "Wegge, P., & Rolstad, J. (2017). Climate change and bird reproduction: Warmer springs benefit breeding success in boreal forest grouse. Proceedings of the Royal Society B: Biological Sciences, 284, 20171528.",
-      "evidence": "Öppen originalartikel: figurer 2–3 och diskussion om alternativa förklaringar",
+      "evidence": "Originaltext, resultat och diskussion kring tabell 2b",
       "tags": [
         "ornithology",
         "climate-change"
@@ -733,7 +826,7 @@
       ],
       "summary": "Forskarna utvecklade ett tvådelat test om enkla elektriska kretsar efter intervjuer med nio elever. De prövade sedan 25 uppgifter med 1 568 elever i Österrike och Tyskland. Spänning hörde till de begrepp som eleverna hade svårast att förstå.",
       "citation": "Ivanjek m.fl. (2021). Physical Review Physics Education Research, 17, 020123.",
-      "evidence": "Förlagets originalartikel, abstract och resultat."
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Digitalization and school leadership: On the complexity of leading for digitalization in school",
@@ -741,7 +834,8 @@
       "tags": [
         "school-leadership"
       ],
-      "summary": "Med reflektionsjournaler och intervjuer undersöker forskarna hur svenska skolledare förstår digitalisering och vilka kompetenser de uppfattar att arbetet kräver."
+      "summary": "I 32 reflektionsjournaler och åtta intervjuer beskrev svenska skolledare digitalisering som en uppgift som berör teknik, pedagogik, administration och skolans organisation. En fråga för huvudmännen är hur skolledare får tid, resurser och kompetensutveckling för arbetet.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Long‐term effects of an online math tool on U.S. adolescents' achievement",
@@ -750,7 +844,9 @@
         "digital-education",
         "learning-outcomes",
         "mathematics"
-      ]
+      ],
+      "summary": "Elever i en amerikansk delstat använde den digitala plattformen ASSISTments för formativ matematikbedömning i årskurs sju. Ett år efter att insatsen upphörde syntes fortfarande fördelar i matematikresultaten, särskilt för elever från marginaliserade grupper. Uppföljningen gäller den studerade elevgruppen.",
+      "evidence": "Författarnas abstract, författarnas abstract, uppföljningen i årskurs åtta"
     },
     {
       "title": "Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge",
@@ -760,9 +856,9 @@
         "digital-education",
         "mathematics"
       ],
-      "summary": "I ett randomiserat försök med engelska 16–18-åringar gav mänsklig matematikhandledning lägst upplevd svårighet och flest påbörjade uppgifter. AI-gruppen rapporterade mer ansträngning än gruppen med mänsklig handledare i den andra delen. Studien mätte reaktioner på en kort uppgift, inte varaktigt lärande.",
+      "summary": "I ett randomiserat försök med engelska 16-18-åringar gav mänsklig matematikhandledning lägst upplevd svårighet och flest påbörjade uppgifter. AI-gruppen rapporterade mer ansträngning än gruppen med mänsklig handledare i den andra delen. Studien mätte reaktioner på en kort uppgift, inte varaktigt lärande.",
       "citation": "Ennion, M., & McLellan, R. (2026). Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students’ responses to academic challenge. British Journal of Educational Technology. Advance online publication.",
-      "evidence": "Utgivarens abstract: försöksvillkor och resultat"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Embedding, Copilot, or Agent? L2 Teachers Modes of Collaboration With Generative AI in Providing Feedback on Writing Assignments: Rubric Influences, Workload Dynamics, and Barriers to Integration",
@@ -770,7 +866,8 @@
       "tags": [
         "artificial-intelligence"
       ],
-      "summary": "Under nio veckor följde forskarna hur tretton universitetslärare använde generativ AI för att ge respons på texter i ett andraspråk. Lärarna styrde oftare själva när de bedömde innehåll och helhet. När responsen gällde språkbruk arbetade de oftare tillsammans med AI eller lät verktyget ta ledningen."
+      "summary": "Under nio veckor följde forskarna hur tretton universitetslärare använde generativ AI för att ge respons på texter i ett andraspråk. Lärarna styrde oftare själva när de bedömde innehåll och helhet. När responsen gällde språkbruk arbetade de oftare tillsammans med AI eller lät verktyget ta ledningen.",
+      "evidence": "Originaltext, abstract och resultat, avsnitt 4.1, tabell 2"
     },
     {
       "title": "Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis",
@@ -781,7 +878,7 @@
       ],
       "summary": "Långtidsdata för fem simandarter i Saskatchewan gav svagt stöd för att varmare vår kan öka en tidsmässig obalans för stjärtand. I det observerade temperaturspannet samvarierade varmare vår samtidigt med högre bosuccé hos alla fem arter. Det är en regional observationsstudie.",
       "citation": "Drever, M. C., & Clark, R. G. (2007). Spring temperature, clutch initiation date and duck nest success: A test of the mismatch hypothesis. Journal of Animal Ecology, 76(1), 139–148.",
-      "evidence": "Original-PDF: metod och resultat"
+      "evidence": "Originaltext, resultat om artskillnader, tabell 2 och diskussion om varma vårar"
     },
     {
       "title": "Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems",
@@ -792,7 +889,7 @@
       ],
       "summary": "I Alperna samvarierade antalet orrtuppar med typen av livsmiljö och tätheten av skidliftar. Forskarna använde antalet liftar som ett indirekt mått på vinteraktiviteter. Studien mätte lokalt antal, inte vad som hände med enskilda fåglar som blev störda.",
       "citation": "Patthey, P., Wirthner, S., Signorell, N., & Arlettaz, R. (2008). Impact of outdoor winter sports on the abundance of a key indicator species of alpine ecosystems. Journal of Applied Ecology, 45(6), 1704–1711.",
-      "evidence": "Öppen originalartikel: resultat och diskussion om måttet på störning"
+      "evidence": "Originaltext, tabell 2 och figur 2 om livsmiljö och skidliftar"
     },
     {
       "title": "Birds and recreational disturbance",
@@ -803,35 +900,43 @@
       ],
       "summary": "Inledning till ett temanummer om hur friluftsliv kan störa fåglar. Drewitt beskriver brittiska förändringar i tillträdesrätt som skäl att undersöka när störning påverkar fågelpopulationer och vilka förvaltningsåtgärder som fungerar. Texten redovisar inga egna effektskattningar.",
       "citation": "Drewitt, A. L. (2007). Birds and recreational disturbance. Ibis, 149(Suppl. 1), 1–2.",
-      "evidence": "Original-PDF: inledning till temanummer"
+      "evidence": "Originaltext, ibis 149, supplement 1, s. 1-2, introduktionen om ny tillträdesrätt"
     },
     {
       "title": "Sampling Variability of Performance Assessments",
       "url": "https://doi.org/10.1111/j.1745-3984.1993.tb00424.x",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Författarna analyserar praktiska bedömningar som urval av uppgifter, tillfällen, bedömare och mätmetoder. I deras material från matematik och naturvetenskap var valet av uppgifter den största felkällan. Det behövdes därför många uppgifter för att resultaten skulle bli tillförlitliga på den studerade skolnivån.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Three Options Are Optimal for Multiple‐Choice Items: A Meta‐Analysis of 80 Years of Research",
       "url": "https://doi.org/10.1111/j.1745-3992.2005.00006.x",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Metaanalysen jämför flervalsfrågor med olika antal svarsalternativ. Frågor med tre alternativ kunde ge likvärdig mätkvalitet och göra det möjligt att täcka mer innehåll under samma provtid. Författaren diskuterar därför värdet av två fungerande distraktorer per fråga.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Examining the structure of credibility evaluation when sixth graders read online texts",
       "url": "https://doi.org/10.1111/jcal.12779",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Sjätteklassare bedömde bland annat avsändarens sakkunskap och beläggens kvalitet när de jämförde texter på nätet. En modell med två skilda förmågor passade svaren bäst. Eleverna behövde både kunna känna igen goda skäl att lita på en källa och kunna ifrågasätta svagare källor.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Validating the Interpretations and Uses of Test Scores",
       "url": "https://doi.org/10.1111/jedm.12000",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Kane formulerar ett argumentbaserat synsätt på validitet. Varje slutsats eller beslut som bygger på ett provresultat kräver belägg för de antaganden som leder från elevens svar till just den användningen. En väl underbyggd tolkning garanterar därför inte att alla tänkbara beslut är försvarbara.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Small‐ and large‐group instruction and a didactic method in mathematics for low‐performing adolescents: results from a randomized field experiment",
@@ -839,14 +944,18 @@
       "tags": [
         "mathematics",
         "teaching-methods"
-      ]
+      ],
+      "summary": "Åttondeklassare med svaga matematikresultat fick olika kombinationer av undervisningsmaterial, gruppstorlek och utbildning för lärarna. Små grupper med utbildade lärare och nytt material förbättrades med 0,06 standardavvikelser. Den kombinerade insatsen gör det svårt att tillskriva vinsten enbart gruppstorleken.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Deep Neural Networks for YouTube Recommendations",
       "url": "https://doi.org/10.1145/2959100.2959190",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "YouTubes forskare beskriver ett rekommendationssystem i två steg. Ett neuralt nätverk väljer först ut ett hanterligt antal videor och ett annat rangordnar urvalet för användaren. Artikeln redogör för hur man byggde och utvärderade denna version av tjänsten.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "AI-Mediated Feedback Improves Student Revisions: A Randomized Trial with FeedbackWriter in a Large Undergraduate Course",
@@ -856,7 +965,7 @@
       ],
       "summary": "I en randomiserad högskolestudie med 354 ekonomistudenter blev uppsatsernas revideringar bättre när lärarassistenter fick AI-förslag som de kunde redigera eller avvisa. Författarna såg ingen statistiskt säker skillnad på det frivilliga eftertestet. Bättre uppsatser var inte samma sak som visad kunskapsvinst.",
       "citation": "Lu, X., Ju, K. P., Dudley, M., Sano, L., & Wang, X. (2026). AI-mediated feedback improves student revisions: A randomized trial with FeedbackWriter in a large undergraduate course. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery.",
-      "evidence": "Författarnas öppna arXiv-version 2602.16820v1: metod och tabell 4"
+      "evidence": "Originaltext, abstract samt publicerade artikelns tabell 4 om eftertestet"
     },
     {
       "title": "A Large Scale Randomized Control Trial Showing LLM Generated Feedback Helps Low-Knowledge Middle School Math Students with Short-Term Learning",
@@ -864,14 +973,18 @@
       "tags": [
         "mathematics",
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "Två stora randomiserade försök på en digital matematikplattform undersökte återkoppling från en språkmodell. Jämfört med enbart rätt eller fel lyckades särskilt elever med svaga tidigare resultat bättre på nästa uppgift. I det andra försöket gav AI-genererad och lärarskriven återkoppling jämförbara kortsiktiga resultat.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "LLM-Generated Summaries for Teachers: A Randomized Field Experiment in a Digital Learning Platform",
       "url": "https://doi.org/10.1145/3774398.3811606",
       "tags": [
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "I ett randomiserat fältexperiment fick lärare tillgång till AI-genererade sammanfattningar i en digital lärplattform. Elevers sannolikhet att påbörja och slutföra uppgifter ökade med omkring tre till fyra procentenheter. Ändringar i lärarnas agerande utanför plattformen är en möjlig förklaring som studien inte observerade direkt.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Observational study of behavior: Sampling methods",
@@ -879,9 +992,9 @@
       "tags": [
         "ornithology"
       ],
-      "summary": "Altmann jämför metoder för att observera spontant beteende. Vilken metod som passar beror på om frågan gäller till exempel händelsefrekvens, varaktighet eller samtidighet. Fokalobservation följer en individ och registrerar synlighet; regelbundna ögonblicksurval lämpar sig för andra frågor. Ett bekvämlighetsurval kan överrepresentera iögonfallande beteenden.",
+      "summary": "Altmann jämför metoder för att observera spontant beteende. Vilken metod som passar beror på om frågan gäller till exempel händelsefrekvens, varaktighet eller samtidighet. Fokalobservation följer en individ och registrerar synlighet. Regelbundna ögonblicksurval lämpar sig för andra frågor. Ett bekvämlighetsurval kan överrepresentera iögonfallande beteenden.",
       "citation": "Altmann, J. (1974). Observational study of behavior: Sampling methods. Behaviour, 49(3–4), 227–267.",
-      "evidence": "Originalartikeln, Princeton: tryckta sidor 227 och 267 samt metodavsnitten I, III, V och IX"
+      "evidence": "Originaltext, originalartikelns metodavsnitt III, V och IX"
     },
     {
       "title": "Bias in grading: A meta-analysis of experimental research findings",
@@ -889,14 +1002,18 @@
       "tags": [
         "assessment",
         "educational-equity"
-      ]
+      ],
+      "summary": "I 20 experiment fick bedömare information om exempelvis elevens bakgrund eller tidigare prestation som saknade betydelse för det aktuella arbetets kvalitet. Informationen påverkade i genomsnitt poängen vid subjektiv bedömning. Effekten varierade och innebär inte att varje bedömare eller uppgift påverkades.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Ability Grouping’s Effects on Grades and the Attainment of Higher Education",
       "url": "https://doi.org/10.1177/0038040716642498",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "En förändring av gymnasieantagningen i Stockholm ökade sorteringen mellan skolor efter tidigare betyg. Sex elevkullar med totalt 79 020 personer följdes till 26 års ålder. Genomsnittseffekterna på betyg och högre utbildning var nära noll, medan skillnader mellan elevgrupper ibland rörde sig åt olika håll.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Comparing Use of Human-Created to AI-Generated Instructional Materials to Teach Science Vocabulary: A Randomized Controlled Trial",
@@ -905,9 +1022,9 @@
         "artificial-intelligence",
         "learning-outcomes"
       ],
-      "summary": "En randomiserad studie med 116 elever i årskurs 5 och 6 jämförde forskarskapade och AI-genererade multimediainslag för naturvetenskapliga begrepp. Den prövade också om kognitiv belastning hängde ihop med resultaten.",
+      "summary": "I ett randomiserat försök fick 116 elever i årskurs 5 och 6 lära sig naturvetenskapliga begrepp med forskarskapade eller AI-genererade multimediainslag. Vid de undersökta mättillfällena fann forskarna ingen statistiskt säker skillnad i begreppskunskap mellan grupperna. Elevernas upplevda kognitiva belastning hade däremot samband med resultaten.",
       "citation": "Waterfield, D. A., Kunemund, R., Xie, E., Welker, N. P., McClain, S., Aigotti, S., Bellamkonda, V. A., Rhodes, R. T., Brinkley, C., McMahon, E., & Kennedy, M. J. (2026). Comparing use of human-created to AI-generated instructional materials to teach science vocabulary: A randomized controlled trial. Journal of Special Education Technology. Advance online publication.",
-      "evidence": "Utgivarens publicerade abstract: randomisering, urval och ordförrådsresultat"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Classroom Discussions of Social Issues in the Age of Generative AI: Epistemic Vigilance Against Bias and Bullshit",
@@ -915,14 +1032,18 @@
       "tags": [
         "artificial-intelligence",
         "information-literacy"
-      ]
+      ],
+      "summary": "Studien följer klassrumsdiskussioner om samhällsfrågor där elever använde generativ AI för att ta fram information. I diskussionen om kön fick vissa föreställningar större utrymme medan andra perspektiv trängdes undan. Författarna lyfter betydelsen av att elever granskar vad modellen utelämnar och vad uppgiften kräver.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Online Mathematics Homework Increases Student Achievement",
       "url": "https://doi.org/10.1177/2332858416673968",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I 43 skolor i Maine prövades ett verktyg som gav sjundeklassare återkoppling under matematikläxorna och deras lärare information om elevernas lösningar. Den randomiserade utvärderingen med 2 850 elever visade förbättrade resultat för kombinationen av verktyg och lärarfortbildning.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "An Efficacy Study of a Digital Core Curriculum for Grade 5 Mathematics",
@@ -932,9 +1053,9 @@
         "mathematics",
         "learning-outcomes"
       ],
-      "summary": "En randomiserad skolstudie prövade ett digitalt huvudläromedel i matematik i årskurs 5 i amerikanska West Virginia. På delstatens årsslutsprov påvisades ingen statistiskt säker fördel. Resultatet gäller ett specifikt läromedel och införande; det visar inte att alla digitala arbetssätt är likvärdiga.",
+      "summary": "En randomiserad skolstudie prövade ett digitalt huvudläromedel i matematik i årskurs 5 i amerikanska West Virginia. På delstatens årsslutsprov påvisades ingen statistiskt säker fördel. Resultatet gäller ett specifikt läromedel och införande. Det visar inte att alla digitala arbetssätt är likvärdiga.",
       "citation": "Shechtman, N., Roschelle, J., Feng, M., & Singleton, C. (2019). An efficacy study of a digital core curriculum for grade 5 mathematics. AERA Open, 5(2).",
-      "evidence": "Fulltext: metod och huvudsakliga resultat i tabell 2"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills",
@@ -945,9 +1066,9 @@
         "reading",
         "learning-outcomes"
       ],
-      "summary": "En metaanalys av 36 interventionsstudier om utbildningsappar från förskola till årskurs 3 gav i snitt g = 0,31 (95 procents konfidensintervall 0,20–0,42). Resultaten varierade mycket och var större med forskarutvecklade än standardiserade mått. Studien ger inte stöd för att överföra den siffran till högstadiet.",
+      "summary": "En metaanalys av 36 interventionsstudier om utbildningsappar från förskola till årskurs 3 gav i snitt g = 0,31 (95 procents konfidensintervall 0,20-0,42). Resultaten varierade mycket och var större med forskarutvecklade än standardiserade mått. Studien ger inte stöd för att överföra den siffran till högstadiet.",
       "citation": "Kim, J., Gilbert, J., Yu, Q., & Gale, C. (2021). Measures matter: A meta-analysis of the effects of educational apps on preschool to Grade 3 children’s literacy and math skills. AERA Open, 7, Article 23328584211004183.",
-      "evidence": "Fulltext: resultat och tabell 4"
+      "evidence": "Originaltext, metod, moderatorer och tabell 4"
     },
     {
       "title": "Instruction Increases Canadian Students’ Preference for and Use of Lateral Reading Strategies to Fact-Check Online Information",
@@ -957,9 +1078,9 @@
         "digital-competence",
         "teaching-methods"
       ],
-      "summary": "Kanadensiska elever som undervisades i lateral läsning slog oftare upp vem som stod bakom en uppgift och jämförde källor. Elevbeteendet förbättrades även jämfört med lärarmatchade kontrollklasser. Jämförelsen var inte randomiserad; uppföljningen omfattade bara en del av eleverna.",
+      "summary": "Kanadensiska elever som undervisades i lateral läsning slog oftare upp vem som stod bakom en uppgift och jämförde källor. Elevbeteendet förbättrades även jämfört med lärarmatchade kontrollklasser. Jämförelsen var inte randomiserad. Uppföljningen omfattade bara en del av eleverna.",
       "citation": "Brodsky, J. E., Brooks, P. J., Pavlounis, D., & Johnston, J. L. (2023). Instruction increases Canadian students’ preference for and use of lateral reading strategies to fact-check online information. AERA Open, 9, Article 23328584231192106.",
-      "evidence": "Fulltext: metod och resultat"
+      "evidence": "Originaltext, metod, lärarmatchade klasser och resultat om lateral läsning"
     },
     {
       "title": "The effects of using exploratory computerized environments in grades 1 to 8 mathematics: a meta-analysis of research",
@@ -969,9 +1090,9 @@
         "mathematics",
         "learning-outcomes"
       ],
-      "summary": "En metaanalys av 24 studier om utforskande datormiljöer i matematik i årskurs 1–8 fann en genomsnittlig effektstorlek på 0,60 (95 procents konfidensintervall 0,53–0,66). Värdet 0,65 i originalet gäller årskurs 6–8. Resultatet avser undervisningsmiljöerna i studierna, inte all skärmanvändning.",
+      "summary": "En metaanalys av 24 studier om utforskande datormiljöer i matematik i årskurs 1-8 fann en genomsnittlig effektstorlek på 0,60 (95 procents konfidensintervall 0,53-0,66). Värdet 0,65 i originalet gäller årskurs 6-8. Resultatet avser undervisningsmiljöerna i studierna, inte all skärmanvändning.",
       "citation": "Sokolowski, A., Li, Y., & Willson, V. (2015). The effects of using exploratory computerized environments in grades 1 to 8 mathematics: A meta-analysis of research. International Journal of STEM Education, 2, Article 8.",
-      "evidence": "Fulltext: resultat och tabell 3"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Digital technology and practices for school improvement: innovative digital school model",
@@ -979,7 +1100,8 @@
       "tags": [
         "school-leadership"
       ],
-      "summary": "Författarna utvecklar en modell för att beskriva hur skolor arbetar med digital teknik. Modellen ska göra det lättare att jämföra skolors arbetssätt och identifiera områden för utveckling."
+      "summary": "Författarna utvecklar en modell för att beskriva hur skolor arbetar med digital teknik. Modellen ska göra det lättare att jämföra skolors arbetssätt och identifiera områden för utveckling.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "The Language Factor in Mathematics Tests",
@@ -987,14 +1109,18 @@
       "tags": [
         "assessment",
         "mathematics"
-      ]
+      ],
+      "summary": "Forskarna jämförde matematikuppgifter i original med versioner där onödigt svår engelska hade förenklats. Bland 1 174 åttondeklassare blev resultaten något bättre på den språkligt bearbetade versionen. Bland dem som gynnades mer fanns elever som lärde sig engelska och elever i grupper med lägre tidigare matematikresultat.",
+      "evidence": "Författarnas abstract, författarnas abstract, prov med 1 174 åttondeklassare"
     },
     {
       "title": "A Review of Multiple-Choice Item-Writing Guidelines for Classroom Assessment",
       "url": "https://doi.org/10.1207/s15324818ame1503_5",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Haladyna och kollegor sammanställde 31 riktlinjer för att skriva flervalsfrågor. De jämförde rekommendationer i 27 läroböcker om bedömning med empiriska studier av hur frågorna fungerar. Det gör det möjligt att skilja råd som vilar på resultat från råd som främst har stöd i facklitteraturens samsyn.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Profiling Teaching and Learning Needs in Beginning Literacy Instruction: The Case of Children in 'Low Decile' Schools in New Zealand",
@@ -1002,28 +1128,35 @@
       "tags": [
         "reading"
       ],
-      "summary": "Forskarna följer hur olika delar av läsning och skrivning utvecklas under det första undervisningsåret i ett urval nyzeeländska skolor. De undersöker hur kunskap om elevernas utveckling kan vägleda den tidiga läsundervisningen."
+      "summary": "Forskarna jämförde läs- och skrivprofiler hos 346 barn i tre åldersgrupper vid tolv skolor i södra Auckland. Bokstavs- och språkljudskunskaperna motsvarade den förväntade utvecklingen, medan ordigenkänning, skrivning av ord och läsning av sammanhängande text låg efter. Det var en tvärsnittsstudie.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Peer Effects, Teacher Incentives, and the Impact of Tracking: Evidence from a Randomized Evaluation in Kenya",
       "url": "https://doi.org/10.1257/aer.101.5.1739",
       "tags": [
         "education-policy"
-      ]
+      ],
+      "summary": "I ett försök vid 121 grundskolor i Kenya gynnades lågpresterande elever av att läraren kunde anpassa undervisningen bättre till deras kunskapsnivå när klasser delades efter tidigare prestation. Studien visar hur lärarnas arbetssätt kan påverka följderna av en förändrad klassammansättning.",
+      "evidence": "Författarnas abstract, författarnas abstract, fältexperiment vid 121 kenyanska skolor"
     },
     {
       "title": "Not Too Late: Improving Academic Outcomes among Adolescents",
       "url": "https://doi.org/10.1257/aer.20210434",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Två randomiserade försök i Chicago visade att intensiv matematikhandledning gav bättre provresultat för ungdomar i socioekonomiskt utsatta områden. Effekterna på matematikproven varierade mellan 0,18 och 0,40 standardavvikelser, och skillnader kvarstod under senare skolår.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "From Proof of Concept to Scalable Policies: Challenges and Solutions, with an Application",
       "url": "https://doi.org/10.1257/jep.31.4.73",
       "tags": [
         "education-policy"
-      ]
+      ],
+      "summary": "Författarna följer flera randomiserade försök att införa undervisning anpassad till elevers faktiska kunskapsnivå i indiska grundskolor. Vissa varianter gav inga mätbara förbättringar i ordinarie verksamhet. Lärdomarna användes för att utforma två genomförbara modeller som förbättrade elevernas lärande.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Does the “Boost for Mathematics” Boost Mathematics? A Large-Scale Evaluation of the “Lesson Study” Methodology on Student Performance",
@@ -1032,7 +1165,9 @@
         "mathematics",
         "professional-learning",
         "teaching-methods"
-      ]
+      ],
+      "summary": "Forskarna utnyttjade det stegvisa införandet av Matematiklyftet för att utvärdera det svenska fortbildningsprogrammet. De fann förbättrade undervisningspraktiker och bättre matematikresultat hos eleverna. Den positiva skillnaden i resultat fanns kvar även efter insatsen.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Competence Assessment of Students With Special Educational Needs—Identification of Appropriate Testing Accommodations",
@@ -1040,7 +1175,9 @@
       "tags": [
         "accessibility",
         "assessment"
-      ]
+      ],
+      "summary": "En studie av läsprov jämförde ordinarie, förkortade och förenklade versioner för elever med inlärningssvårigheter. Anpassningarna minskade antalet obesvarade uppgifter och förbättrade vissa mätegenskaper. Analyserna gav ändå inte tillräckligt stöd för att poängen var fullt jämförbara mellan grupper.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Swedish Bird Survey: Swedish waterbird census (January)",
@@ -1050,28 +1187,34 @@
       ],
       "summary": "Den svenska midvinterinventeringen följer hur antalet övervintrande sjöfåglar och deras utbredning förändras. Version 1.1 omfattar 49 586 inventeringstillfällen. Ett besök i en sektor kan ge flera artobservationer. Originalarkivet har separata tabeller för artobservationer och kompletterande mätuppgifter.",
       "citation": "Haas, F. & Jönsson, A. (2025). Swedish Bird Survey: Swedish waterbird census (January). Version 1.1. Lunds universitet.",
-      "evidence": "GBIF Sveriges originalmetadata, avsnitten Data Records, How to cite och Sampling Methods (version 1.1)."
+      "evidence": "Originaltext, data Records och How to cite, version 1.1"
     },
     {
       "title": "Examining the impact of specific types of item-writing flaws on student performance and psychometric properties of the multiple choice question",
       "url": "https://doi.org/10.15694/mep.2018.0000225.1",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "I ett övningsprov för läkarstudenter jämfördes tio sorters konstruktionsfel i flervalsfrågor. Bara fyra ändrade medelpoängen i förutsagd riktning. Bland annat kunde ett ovanligt långt rätt svar och orimliga distraktorer ge ledtrådar, vilket visar hur prov kan mäta annat än den avsedda kunskapen.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Better Incentives, Better Marks: A Synthetic Control Evaluation of the Educational Policies in Ceará, Brazil",
       "url": "https://doi.org/10.1590/1981-3821202300010005",
       "tags": [
         "education-policy"
-      ]
+      ],
+      "summary": "Studien jämför delstaten Ceará med en statistiskt konstruerad kontroll för att utvärdera kommunala ekonomiska incitament och pedagogiskt stöd. När de två insatserna infördes tillsammans var resultaten förenliga med cirka 12 procent högre provresultat i portugisiska på det första skolstadiet och 6,5 procent på nästa.",
+      "evidence": "Författarnas abstract, abstract, syntetisk kontroll för Ceará"
     },
     {
       "title": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria",
       "url": "https://doi.org/10.1596/1813-9450-11125",
       "tags": [
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "I ett sex veckor långt randomiserat försök i Nigeria fick gymnasieelever stöd av en språkmodell i engelskundervisningen. Gruppen presterade 0,23 standardavvikelser bättre på engelska och 0,31 bättre på ett sammansatt prov som även prövade digital kompetens och AI-kunskap. Resultaten gäller det prövade programmet.",
+      "evidence": "Författarnas abstract, författarnas abstract, resultat för engelska och kombinerat prov"
     },
     {
       "title": "Not Faster, but Better: Generative AI and Teacher Skill in Peru",
@@ -1080,7 +1223,7 @@
         "artificial-intelligence"
       ],
       "citation": "Glave, C. Z., Lopez, C., Molina, E., & Zárate, R. A. (2026). Not faster, but better: Generative AI and teacher skill in Peru (Policy Research Working Paper No. 11476). World Bank.",
-      "evidence": "Världsbankens arbetsrapport: publicerat abstract och resultat",
+      "evidence": "Originaltext, arbetsrapportens sammanfattning och resultat om arbetsuppgifter och AI-färdighet",
       "summary": "Ett randomiserat program för 1 269 sjätteklasslärare vid 390 offentliga skolor i Lima ökade AI-användningen utan påvisad tidsbesparing i kärnuppgifterna. Lärare skrev bättre instruktioner till AI och upptäckte fler svaga svar. Utfallet gäller den studerade utbildningen och arbetsmiljön."
     },
     {
@@ -1088,7 +1231,9 @@
       "url": "https://doi.org/10.1596/1813-9450-9509",
       "tags": [
         "education-policy"
-      ]
+      ],
+      "summary": "Författarna undersöker en reform i Ceará där delstatens ekonomiska överföringar till kommunerna berodde på elevernas resultat. Reformen följdes av bättre resultat på språk- och matematikprov. Skillnaderna blev större när kommunerna dessutom fick pedagogiskt och administrativt stöd.",
+      "evidence": "Författarnas abstract, världsbankens arbetspapper, abstract"
     },
     {
       "title": "Knowing What Students Know",
@@ -1119,7 +1264,8 @@
       "tags": [
         "school-leadership"
       ],
-      "summary": "OECD diskuterar hur lärare och skolledare kan förberedas för ett större lokalt beslutsansvar. Rapporten använder bland annat PISA-data och internationella exempel för att belysa ledarskap och stödsystem."
+      "summary": "OECD diskuterar hur lärare och skolledare kan förberedas för ett större lokalt beslutsansvar. Rapporten använder bland annat PISA-data och internationella exempel för att belysa ledarskap och stödsystem.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Following the Impact Chain of the LA Cockpit: An Intervention Study Investigating a Teacher Dashboard’s Effect on Student Learning",
@@ -1129,7 +1275,8 @@
         "assessment",
         "learning-outcomes"
       ],
-      "summary": "En kvasiexperimentell klassrumsstudie jämförde 22 klasser med eller utan stöd från en lärarpanel. Den undersöker stegen från lärarens användning av panelen och återkoppling till elevresultat."
+      "summary": "I 22 klasser jämfördes undervisning med och utan en digital panel som hjälpte läraren att hitta elever som hade svårt med uppgifterna och ge återkoppling. Elever i klasser med panelen förbättrade sina resultat mer mellan för- och eftertest. Det var en kvasiexperimentell jämförelse.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Sambedömning för ökad likvärdighet?",
@@ -1137,7 +1284,9 @@
       "tags": [
         "assessment",
         "educational-equity"
-      ]
+      ],
+      "summary": "Litteraturöversikten undersöker när lärares gemensamma bedömning kan öka tillförlitligheten. Mötenas upplägg, urvalet av elevprestationer och vilka steg i bedömningsprocessen som behandlas spelar roll. Att lärare möts för sambedömning är i sig ingen garanti för likvärdiga resultat.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "The Evidence Base on AI in K-12: A November 2026 Review",
@@ -1145,9 +1294,9 @@
       "tags": [
         "artificial-intelligence"
       ],
-      "summary": "Stanfords forskningsöversikt från november 2026 omfattar 52 arbeten om AI i skolan. Resultaten för elevers lärande var mer lovande när de använde AI för att förstå nytt stoff än när verktyget gjorde uppgiften åt dem. Effekterna varierade mellan studierna, och elevernas positiva upplevelser motsvarades inte alltid av bättre kunskapsresultat.",
+      "summary": "Stanfords genomgång omfattar 52 arbeten om AI med relevans för skolan. Studier där elever använde AI för att förstå nytt stoff gav mer lovande resultat än studier där verktyget utförde uppgifter åt eleverna. Effekterna varierade, och positiva elevupplevelser åtföljdes inte alltid av bättre kunskapsresultat. Endast en del av studierna genomfördes i amerikanska skolor.",
       "citation": "Walker, S., Fesler, L., Martinez Claeys, J. P., Agnew, C., & Loeb, S. (2026). The evidence base on AI in K–12: A November 2026 review. SCALE Initiative, Stanford University.",
-      "evidence": "Originalöversikt: metod och avgränsningar hos Stanford SCALE"
+      "evidence": "Originaltext, novemberöversiktens Key findings"
     },
     {
       "title": "Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix",
@@ -1157,14 +1306,16 @@
       ],
       "summary": "En finsk studie följde märkta orrhönor runt kläckningen. Mer blåbärsris i den använda miljön hängde samman med att minst en kyckling levde efter de första tio dagarna. Utfallet gäller om hela kullen gick förlorad, inte sannolikheten att varje enskild kyckling överlevde.",
       "citation": "Ludwig, G. X., Alatalo, R. V., Helle, P., & Siitari, H. (2010). Individual and environmental determinants of early brood survival in black grouse Tetrao tetrix. Wildlife Biology, 16(4), 367–378.",
-      "evidence": "Utgivarens originalartikel: metod och överlevnadsutfall"
+      "evidence": "Originaltext, abstract, modell för kullöverlevnad och figur om blåbärsris"
     },
     {
       "title": "Effects of Ability Grouping on Secondary School Students: A Meta-analysis of Evaluation Findings",
       "url": "https://doi.org/10.3102/00028312019003415",
       "tags": [
         "teaching-methods"
-      ]
+      ],
+      "summary": "En metaanalys av 52 studier om nivågruppering i sekundärskolan fann en genomsnittlig fördel på omkring en tiondels standardavvikelse på kunskapsprov. Fördelen var tydligast för högpresterande elever som också fick berikad undervisning. För övriga grupper var effekterna nära noll.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Effects of a University-Led High-Impact Tutoring Program on Low-Achieving High School Students: A 3-Year Randomized Controlled Trial",
@@ -1172,7 +1323,9 @@
       "tags": [
         "teaching-methods",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Vid sju gymnasieskolor lottades elever till en universitetsledd matematikinsats i grupper om två eller tre eller till en ordinarie stödkurs. Insatsen gav en fördel på 0,13 standardavvikelser. Grupper om två elever visade ingen säker fördel framför tre, och insatsen var kostsam.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Teachers’ Bias Against the Mathematical Ability of Female, Black, and Hispanic Students",
@@ -1180,7 +1333,9 @@
       "tags": [
         "educational-equity",
         "mathematics"
-      ]
+      ],
+      "summary": "Studien jämför lärares bedömningar av elevers matematiska förmåga och finner mönster kopplade till elevens kön och grupptillhörighet. Mönstren varierade mellan lärargrupper. Resultaten gäller systematiska skillnader i skattningarna på gruppnivå och bedömer inte enskilda lärares avsikter.",
+      "evidence": "Författarnas abstract, författarnas abstract, skattningar av matematisk förmåga"
     },
     {
       "title": "Achievement Effects of Ability Grouping in Secondary Schools: A Best-Evidence Synthesis",
@@ -1188,14 +1343,18 @@
       "tags": [
         "learning-outcomes",
         "teaching-methods"
-      ]
+      ],
+      "summary": "Slavin sammanställde försök och observationsstudier om nivågruppering i sekundärskolan. I jämförelser mellan grupperade och blandade undervisningsformer låg den genomsnittliga skillnaden i prestation nära noll, även för elever med olika förkunskaper. Underlaget var större för de yngre årskurserna.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Within-Class Grouping: A Meta-Analysis",
       "url": "https://doi.org/10.3102/00346543066004423",
       "tags": [
         "teaching-methods"
-      ]
+      ],
+      "summary": "Metaanalysen fann en liten genomsnittlig fördel för arbete i smågrupper inom klassen jämfört med undervisning utan sådan gruppering. När homogena och heterogena grupper jämfördes var skillnaden ännu mindre. Författarna betonar att material och undervisningssätt behöver anpassas till arbetet i grupperna.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Test Accommodations for Students With Disabilities: An Analysis of the Interaction Hypothesis",
@@ -1203,7 +1362,9 @@
       "tags": [
         "assessment",
         "accessibility"
-      ]
+      ],
+      "summary": "Översikten undersöker om provanpassningar minskar hinder för elever med funktionsnedsättning. Förlängd tid hjälpte ofta flera grupper, men elever med funktionsnedsättning tenderade att vinna mer. Effekterna varierade med elevgrupp, uppgift och hur anpassningen genomfördes.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "What One Hundred Years of Research Says About the Effects of Ability Grouping and Acceleration on K–12 Students’ Academic Achievement",
@@ -1211,14 +1372,18 @@
       "tags": [
         "learning-outcomes",
         "teaching-methods"
-      ]
+      ],
+      "summary": "Två översikter av metaanalyser jämförde olika slags nivågruppering och snabbare studiegång. Grupper inom en klass och ämnesgrupper över årskurser visade positiva genomsnittliga resultat, medan uppdelning i separata klasser gav små skillnader. Elever som accelererat presterade bättre än jämnåriga som följde ordinarie takt.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "The Effect of Teacher Coaching on Instruction and Achievement: A Meta-Analysis of the Causal Evidence",
       "url": "https://doi.org/10.3102/0034654318759268",
       "tags": [
         "professional-learning"
-      ]
+      ],
+      "summary": "I 60 studier med upplägg som kunde pröva orsakssamband förbättrade lärarcoachning i genomsnitt undervisningen med 0,49 och elevprestationerna med 0,18 standardavvikelser. En stor del av underlaget gällde läsundervisning för yngre elever i USA. Effekterna var mindre i större program.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "The Effect of School Tracking on Student Achievement and Inequality: A Meta-Analysis",
@@ -1226,7 +1391,9 @@
       "tags": [
         "learning-outcomes",
         "educational-equity"
-      ]
+      ],
+      "summary": "En metaanalys av 53 studier undersökte uppdelning av elever mellan skolspår eller klasser. Den genomsnittliga förändringen i prestationsnivå var inte statistiskt säkerställd. Däremot ökade ojämlikheten i utfall eller möjligheter i genomsnitt, med variation mellan studiernas upplägg.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "High dosage tutoring in pre-vocational secondary education: Experimental evidence from Amsterdam",
@@ -1234,21 +1401,27 @@
       "tags": [
         "teaching-methods",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I ett randomiserat försök fick elever i början av sekundärskolan daglig matematikhandledning två och två under 16 veckor. Gruppen fick vid terminsslutet högre resultat både på textuppgifter och på uppgifter utan text. Skillnaden var störst på det senare provet.",
+      "evidence": "Författarnas abstract, förhandsmanusets abstract, intervention och terminsprov"
     },
     {
       "title": "Intensive Math Instruction and Educational Attainment",
       "url": "https://doi.org/10.3368/jhr.50.1.108",
       "tags": [
         "mathematics"
-      ]
+      ],
+      "summary": "Niondeklassare med svagare tidigare resultat tilldelades en algebrakurs med dubbel undervisningstid, nya elevgrupper och betoning på problemlösning. Jämförelsen kring urvalsgränsen visar bättre provresultat och högre sannolikhet för examen och fortsatta studier. Effekten gäller hela kurspaketet.",
+      "evidence": "Författarnas abstract, författarnas abstract, regression discontinuity-design"
     },
     {
       "title": "One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment",
       "url": "https://doi.org/10.3386/w35620",
       "tags": [
         "artificial-intelligence"
-      ]
+      ],
+      "summary": "I ett tvåårigt skolförsök förbättrades matematikresultaten när elever fick Khan Academy med AI-stödet Khanmigo under stödundervisningen. Vinsten liknade den som tidigare setts med enbart plattformens övningar. De flesta provade AI-stödet, men få använde det återkommande för matematiska samtal.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "The effect of a formative assessment practice on student achievement in mathematics",
@@ -1256,7 +1429,9 @@
       "tags": [
         "assessment",
         "mathematics"
-      ]
+      ],
+      "summary": "Efter fortbildning i formativ bedömning följdes 14 matematiklärares arbetssätt och elevernas resultat. När förkunskaper beaktades fann forskarna ingen statistiskt säker skillnad mellan insats- och kontrollgruppens eftertest. Antalet formativa aktiviteter förutsade heller inte resultatet.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Tendencies in technology use in initial reading and writing education",
@@ -1265,7 +1440,8 @@
         "digital-education",
         "reading"
       ],
-      "summary": "Kartlägger tio tidigare forskningsöversikter om digitala verktyg i tidig läs- och skrivundervisning. Beskriver olika arbetssätt och blandade utfall; skattar inte en ny samlad effekt."
+      "summary": "Kartlägger tio tidigare forskningsöversikter om digitala verktyg i tidig läs- och skrivundervisning. Beskriver olika arbetssätt och blandade utfall. Skattar inte en ny samlad effekt.",
+      "evidence": "Originaltext, urval, avsnitt 3 och diskussion om tidig läsning och skrivning"
     },
     {
       "title": "Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment",
@@ -1273,7 +1449,9 @@
       "tags": [
         "artificial-intelligence",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Forskarna jämförde språkmodellers och mänskliga examinatorers bedömning av essäsvar i folkhälsoutbildning. Några modeller hade måttlig överensstämmelse med examinatorerna men gav färre ytterlighetsbetyg, och resultaten varierade mellan körningar. Det begränsar hur bedömningarna kan användas självständigt.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Differentiated Instruction in Secondary Education: A Systematic Review of Research Evidence",
@@ -1282,7 +1460,7 @@
         "teaching-methods"
       ],
       "summary": "En översikt av differentierad undervisning inom klasser i sekundärskolan fann 12 studier. Flera pekade mot små till måttliga förbättringar i skolprestation, men underlaget var för tunt för att avgöra vilka upplägg som fungerar bäst.",
-      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
@@ -1290,8 +1468,8 @@
       "tags": [
         "teaching-methods"
       ],
-      "summary": "En metaanalys av 435 studier fann att återkoppling i genomsnitt förbättrade lärandet. Effekterna varierade mycket; vad återkopplingen faktiskt förmedlade hade betydelse.",
-      "evidence": "Originalpublikation: sammanfattning och relevanta resultat"
+      "summary": "En metaanalys av 435 studier fann att återkoppling i genomsnitt förbättrade lärandet. Effekterna varierade mycket. Vad återkopplingen faktiskt förmedlade hade betydelse.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Determining an Evidence Base for Particular Fields of Educational Practice: A Systematic Review of Meta-Analyses on Effective Mathematics and Science Teaching",
@@ -1300,7 +1478,8 @@
         "teaching-methods",
         "mathematics"
       ],
-      "summary": "Jämför 41 metaanalyser om matematik- och naturvetenskapsundervisning och undersöker hur väl resultaten kan vägleda beslut i ett bestämt ämne och sammanhang."
+      "summary": "Jämför 41 metaanalyser om matematik- och naturvetenskapsundervisning och undersöker hur väl resultaten kan vägleda beslut i ett bestämt ämne och sammanhang.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Comparing human-AI collaboration and teacher-student collaboration in developing pre-service teachers' instructional design competence: an experimental study",
@@ -1311,7 +1490,7 @@
       ],
       "summary": "Lärarstudenter förbättrade sina uppgifter i undervisningsdesign efter åtta veckor. Forskarna såg ingen statistiskt säker skillnad i totalpoäng mellan AI-samarbete och lärarsamarbete, men skilda mönster i delmått och upplevelse. Det är inte ett belägg för att arbetssätten är likvärdiga eller ger samma elevresultat.",
       "citation": "Wang, B., Zhang, Q., Zheng, W., Jiang, Y., Gao, J., & Li, M. (2026). Comparing human-AI collaboration and teacher-student collaboration in developing pre-service teachers’ instructional design competence: An experimental study. Frontiers in Psychology, 17, Article 1869502.",
-      "evidence": "Öppen originalartikel: metod och resultat i abstract"
+      "evidence": "Originaltext, resultat 4.3 samt diskussion av försöksperiod och jämförelsens osäkerhet"
     },
     {
       "title": "Independent judgment before viewing generative AI recommendations reduces susceptibility to misleading advice: a randomized scenario-based experiment with preservice teachers",
@@ -1320,7 +1499,7 @@
         "artificial-intelligence"
       ],
       "citation": "Yan, D. (2026). Independent judgment before viewing generative AI recommendations reduces susceptibility to misleading advice: A randomized scenario-based experiment with preservice teachers. Frontiers in Psychology, 17, Article 1936522.",
-      "evidence": "Öppen originalartikel: randomisering och resultat i abstract",
+      "evidence": "Originaltext, metod och resultat, 0,535 respektive 0,373 vid missvisande råd",
       "summary": "Lärarstudenter som gjorde en egen bedömning innan de såg missvisande AI-råd svarade oftare i linje med expertbedömningen än de som fick rådet först. Försöket gällde simulerade situationer vid ett universitet, inte verklig undervisning eller elevutfall."
     },
     {
@@ -1333,7 +1512,7 @@
       ],
       "summary": "I en enkät tog 487 kinesiska lärare ställning till fyra AI-scenarier i fast ordning. Bedömningarna varierade både mellan lärare och mellan scenarier för samma lärare. Studien mätte ställningstaganden och avsikter, inte faktisk undervisning eller effekten av att använda AI.",
       "citation": "Sun, X. (2026). General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: A repeated-vignette study. Frontiers in Psychology, 17, Article 1992619.",
-      "evidence": "Utgivarens abstract: accepterad artikel; slutligt formaterad fulltext inte tillgänglig"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Teacher-regulated generative AI in structured group tasks: independent performance and metacognitive judgements in higher education",
@@ -1342,9 +1521,9 @@
         "artificial-intelligence",
         "learning-outcomes"
       ],
-      "summary": "Efter en kort randomiserad gruppaktivitet fick högskolestudenterna med AI-stöd något högre resultat på ett omedelbart enskilt eftertest (126 deltagare; beskrivande d = 0,20). Forskarna såg inga statistiskt säkra skillnader i tilltro eller träffsäkerhet i självbedömningen. Varaktigt lärande undersöktes inte.",
+      "summary": "Efter en kort randomiserad gruppaktivitet fick högskolestudenterna med AI-stöd något högre resultat på ett omedelbart enskilt eftertest (126 deltagare. Beskrivande d = 0,20). Forskarna såg inga statistiskt säkra skillnader i tilltro eller träffsäkerhet i självbedömningen. Varaktigt lärande undersöktes inte.",
       "citation": "Zhang, W., Yang, M., Bai, L., Liu, Y., & Dong, X. (2026). Teacher-regulated generative AI in structured group tasks: Independent performance and metacognitive judgements in higher education. Frontiers in Psychology, 17, Article 2007654.",
-      "evidence": "Öppen originalartikel: metod och resultat i abstract"
+      "evidence": "Författarnas abstract, methods och Results i abstract"
     },
     {
       "title": "School Effectiveness in Multilingual Education: A Review of Success Factors",
@@ -1352,14 +1531,17 @@
       "tags": [
         "teaching-methods"
       ],
-      "summary": "Översikten sammanför forskning om flerspråkig utbildning och om skolors förmåga att stödja elevers lärande. Den undersöker vilka förutsättningar tidigare studier pekar ut som betydelsefulla."
+      "summary": "En systematisk översikt undersökte vilka förutsättningar som förknippas med framgångsrik flerspråkig utbildning. De flesta studierna handlade om faktorer på skolnivå. Författarna framhåller skolledningens roll och konstaterar att enskilda elever och regionala förhållanden undersökts mer sällan.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Perspectives on the Validity of Classroom Assessments",
       "url": "https://doi.org/10.4324/9780429507533-2",
       "tags": [
         "assessment"
-      ]
+      ],
+      "summary": "Kapitlet skiljer mellan hur väl en bedömning tjänar sitt pedagogiska ändamål och hur väl poängen fungerar som mätning. Vid lokal klassrumsbedömning kan ändamålet väga tungt. Om resultat ska jämföras eller spridas krävs starkare underlag för att poängen kan generaliseras.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "Exploring the Readability of Assessment Tasks: The Influence of Text and Reader Factors",
@@ -1367,7 +1549,9 @@
       "tags": [
         "assessment",
         "accessibility"
-      ]
+      ],
+      "summary": "Översikten kopplar läsbarhetsforskning till konstruktion av provuppgifter. Såväl språkets och textens egenskaper som elevens förkunskaper avgör vad en fråga kräver. När läsning inte är provets huvudsakliga mål kan språklig belastning göra poängen svårtolkad.",
+      "evidence": "Författarnas abstract, författarnas abstract, återfunnet med publikationens DOI"
     },
     {
       "title": "AI assistance for discretionary work: Increasing feedback provision in higher education",
@@ -1379,7 +1563,7 @@
       ],
       "summary": "I ett randomiserat försök i en amerikansk universitetskurs ökade AI-utkast sannolikheten att 11 lärarassistenter gav frivillig återkoppling med 10,8 procentenheter. Den totala tiden i återkopplingssteget ökade med 10,55 sekunder per frågesvar. Ingen elevkunskap mättes. Förtryck.",
       "citation": "Mahinpei, R., Dean, V., Fong, R., Liu, L. T., & Horta Ribeiro, M. (2026). AI assistance for discretionary work: Increasing feedback provision in higher education [Preprint]. arXiv.",
-      "evidence": "Förtryck v2, publicerat abstract: design och resultat"
+      "evidence": "Originaltext, sammanfattning och tabellen Feedback Stage Time, +10,55 sekunder"
     },
     {
       "title": "Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix)",
@@ -1387,9 +1571,9 @@
       "tags": [
         "ornithology"
       ],
-      "summary": "I Mellansverige följdes orrtuppar under året. Spelplatsen var en tydlig geografisk utgångspunkt för deras rörelser, även om enskilda hanar kunde använda ett annat spel. Underlaget gäller hanar; det beskriver inte hönornas eller kycklingarnas rörelser.",
+      "summary": "I Mellansverige följdes orrtuppar under året. Spelplatsen var en tydlig geografisk utgångspunkt för deras rörelser, även om enskilda hanar kunde använda ett annat spel. Underlaget gäller hanar. Det beskriver inte hönornas eller kycklingarnas rörelser.",
       "citation": "Borecha, D. E., Willebrand, T., & Nielsen, O. K. (2017). Lek site defines annual spatial use of male Black Grouse (Tetrao tetrix). Ornis Fennica, 94, 150–160.",
-      "evidence": "Institutionsdeponerad originalartikel: radiotelemetri, resultat och begränsningar"
+      "evidence": "Originaltext, metod, märkning och resultat om rumslig användning av spelplatser"
     },
     {
       "title": "Understanding Quality Characteristics of EdTech Interventions and Implementation for Disadvantaged Pupils - Systematic Review with Meta-Analysis",
@@ -1414,7 +1598,8 @@
         "artificial-intelligence",
         "learning-outcomes"
       ],
-      "summary": "En jämförelse av GPT-4 och fyra utbildade bedömare på 40 engelska uppsatser. Studien undersöker bland annat hur strängt de olika bedömarna använder skalan och hur ofta GPT-4 undviker skalans ytterlägen."
+      "summary": "Fyra utbildade bedömare och GPT-4 betygsatte 40 uppsatser i akademisk engelska. Modellen använde skalan relativt konsekvent men undvek oftare ytterlägena. Analysen gäller modellens bedömningsmönster i just detta material.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "How Principals Affect Students and Schools: A Systematic Synthesis of Two Decades of Research",
@@ -1422,7 +1607,8 @@
       "tags": [
         "school-leadership"
       ],
-      "summary": "En systematisk forskningssyntes om rektorers betydelse för skolor, lärare och elever. Den sammanfattar forskning över två årtionden och skiljer resultat om ledarskap från frågor där forskningsunderlaget är svagare."
+      "summary": "En systematisk forskningssyntes om rektorers betydelse för skolor, lärare och elever. Den sammanfattar forskning över två årtionden och skiljer resultat om ledarskap från frågor där forskningsunderlaget är svagare.",
+      "evidence": "Originaltext, forskningsfrågor och syntes i huvudrapporten"
     },
     {
       "title": "Digitally Competent School Organizations – Developing Supportive Organizational Infrastructures",
@@ -1431,9 +1617,9 @@
         "school-leadership",
         "digital-competence"
       ],
-      "summary": "Intervjuer med skolledare och teknikstöd vid fem gymnasieskolor belyser hur organisation, kompetensutveckling och stöd påverkar arbetet med digitalisering. Studien undersöker organisatoriska villkor snarare än effekter på elevresultat.",
+      "summary": "Intervjuer med skolledare och pedagogiskt teknikstöd vid fem gymnasieskolor visade två sätt att organisera digitaliseringen. Vissa betonade mål och strukturer, andra skolans gemensamma kultur. Studien undersökte hur arbetet organiserades.",
       "citation": "Pettersson, F. (2018). Digitally competent school organizations: Developing supportive organizational infrastructures. Seminar.net, 14(2), 132–143.",
-      "evidence": "Publicerat abstract, bibliografisk identitet och metodbeskrivning"
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Digital technology (2019)",
@@ -1442,7 +1628,8 @@
         "digital-education",
         "school-leadership"
       ],
-      "summary": "En forskningsöversikt beställd av Education Endowment Foundation för deras vägledning om digital teknik i undervisningen. Den ger bakgrunden till vägledningen och är inte en utvärdering av en viss produkt."
+      "summary": "En forskningsöversikt beställd av Education Endowment Foundation för deras vägledning om digital teknik i undervisningen. Den ger bakgrunden till vägledningen och är inte en utvärdering av en viss produkt.",
+      "evidence": "Originaltext, eEF:s presentation av översikten, Evidence Review"
     },
     {
       "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
@@ -1450,14 +1637,18 @@
       "tags": [
         "artificial-intelligence",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "I ett fältexperiment fick matematikhandledare stöd av Tutor CoPilot under samtal med elever. Elever vars handledare hade tillgång till stödet behärskade de aktuella momenten fyra procentenheter oftare. Vinsten var större för elever med lägre skattade handledare, som också började ställa fler undersökande frågor.",
+      "evidence": "Författarnas abstract"
     },
     {
       "title": "Elevers digitala arbetsmiljö: Förutsättningar för en likvärdig, jämlik och jämställd skola",
       "url": "https://elevernasriksforbund.se/wp-content/uploads/2025/08/Elevers-digitala-arbetsmiljo-20250815.pdf",
       "tags": [
         "accessibility"
-      ]
+      ],
+      "summary": "Rapporten undersöker skolans digitala arbetsmiljö tillsammans med elever och personal. Arbetet följde konkreta situationer där elever gör uppgifter och kommunicerar digitalt för att identifiera hinder för tillgänglighet och likvärdighet. Huvuddelen av arbetet gjordes på ett begränsat antal skolor.",
+      "evidence": "Originaltext, inledning och metod, s. 3 och 4"
     },
     {
       "title": "Let’s Think Secondary Science: Evaluation report and executive summary",
@@ -1472,35 +1663,44 @@
       "tags": [
         "school-leadership"
       ],
-      "summary": "Rapporten jämför hur tre amerikanska program för skolutveckling utformades och genomfördes. Under fyra läsår samlades data från 115 grundskolor för att undersöka hur reformernas upplägg hängde samman med arbetet i klassrummen."
+      "summary": "Rapporten jämför hur tre amerikanska program för skolutveckling utformades och genomfördes. Under fyra läsår samlades data från 115 grundskolor för att undersöka hur reformernas upplägg hängde samman med arbetet i klassrummen.",
+      "evidence": "Originaltext, rapportens inledning, studiepopulation och period"
     },
     {
       "title": "Switch-on Reading: Evaluation Report and Executive Summary",
       "url": "https://files.eric.ed.gov/fulltext/ED581466.pdf",
       "tags": [
         "reading"
-      ]
+      ],
+      "summary": "I en utvärdering av läsinsatsen Switch-on Reading vid 19 skolor gjorde de 308 deltagande eleverna i genomsnitt framsteg motsvarande cirka tre extra månader jämfört med kontrollgruppen. Rapporten beskriver även urvalet av skolor inom en kommun och andra begränsningar för generaliserbarheten.",
+      "evidence": "Originaltext, executive summary, tabell över huvudeffekten"
     },
     {
       "title": "Sökkritik: En utvidgad källkritik i skolan",
       "url": "https://lucris.lub.lu.se/ws/portalfiles/portal/67794689/M22_04_1a_so_kkritik.pdf",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Olof Sundin visar varför källkritik på nätet även behöver omfatta vägen fram till källan. Sökord, rangordning och personliga flöden påverkar vilka texter elever över huvud taget ser. Materialet är riktat till lärare och skolbibliotekarier.",
+      "evidence": "Originaltext, sökkritik, inledning och diskussion av algoritmisk sortering"
     },
     {
       "title": "Ungar & medier 2025: En statistisk undersökning av ungas medievanor och attityder till medieanvändning",
       "url": "https://mediemyndigheten.se/globalassets/rapporter-och-analyser/ungar-och-medier/mediemyndigheten-rapport-ungar-och-medier.pdf",
       "tags": [
         "digital-competence"
-      ]
+      ],
+      "summary": "Mediemyndigheten redovisar barns och ungas medievanor och attityder genom en nationell enkät. Uppgifterna för 2025 års rapport samlades in hösten och vintern 2024. Barn mellan nio och arton år svarade själva, vilket är viktigt när deras upplevelser tolkas.",
+      "evidence": "Originaltext, mediemyndighetens undersökningsbeskrivning och rapporten Ungar & medier 2025"
     },
     {
       "title": "Texting Parents: Evaluation Report and Executive Summary",
       "url": "https://pure.ulster.ac.uk/en/publications/texting-parents-evaluation-report-and-executive-summary/",
       "tags": [
         "attendance"
-      ]
+      ],
+      "summary": "I ett klusterrandomiserat försök vid 36 engelska skolor fick föräldrar i genomsnitt omkring 30 sms om skolarbetet. Eleverna hade lägre frånvaro och ungefär en månads extra progression i matematik jämfört med kontrollgruppen. Resultaten avser den prövade formen av skolkontakt.",
+      "evidence": "Författarnas abstract, rapportens sammanfattning och resultat för matematik och frånvaro"
     },
     {
       "title": "Digitala lärresurser i matematikundervisningen, delrapport skola",
@@ -1508,7 +1708,9 @@
       "tags": [
         "digital-education",
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Skolforskningsinstitutets översikt visar att digitala resurser kan stödja matematiklärandet, men att resultaten varierar mellan och inom olika typer av resurser. Hur ett verktyg är utformat och hur läraren använder det i undervisningen anges som möjliga förklaringar till variationen.",
+      "evidence": "Originaltext, resultatsammanfattningen och diskussionen"
     },
     {
       "title": "Barnen och internet 2025",
@@ -1523,7 +1725,8 @@
       "tags": [
         "learning-outcomes"
       ],
-      "summary": "Arbetsrapporten använder amerikanska klass- och lärardata för att pröva kamrateffekter. Sambanden är små i flera modeller men varierar med elevens och klasskamraternas tidigare prestation i andra modeller. Resultaten beror på hur modellen specificeras."
+      "summary": "Arbetsrapporten använder amerikanska klass- och lärardata för att pröva kamrateffekter. Sambanden är små i flera modeller men varierar med elevens och klasskamraternas tidigare prestation i andra modeller. Resultaten beror på hur modellen specificeras.",
+      "evidence": "Författarnas abstract, arbetsrapportens abstract, resultat för linjära och icke-linjära modeller"
     },
     {
       "title": "A laptop for every child? The impact of ICT on educational outcomes",
@@ -1531,7 +1734,8 @@
       "tags": [
         "learning-outcomes"
       ],
-      "summary": "Forskarna jämförde skolor i 26 svenska kommuner som vid olika tidpunkter införde en egen dator eller surfplatta per elev. De fann ingen statistiskt säkerställd genomsnittlig effekt på provresultat i matematik eller språk."
+      "summary": "Forskarna jämförde skolor i 26 svenska kommuner som vid olika tidpunkter införde en egen dator eller surfplatta per elev. De fann ingen statistiskt säkerställd genomsnittlig effekt på provresultat i matematik eller språk.",
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "GDPR vid användning av generativ AI",
@@ -1539,14 +1743,18 @@
       "tags": [
         "artificial-intelligence",
         "data-protection"
-      ]
+      ],
+      "summary": "Integritetsskyddsmyndigheten beskriver hur verksamheter som använder generativ AI kan tillämpa GDPR:s principer. Rapporten framhåller bland annat att användningen av personuppgifter behöver begränsas och att berörda personer måste kunna förstå hur uppgifterna behandlas.",
+      "evidence": "Originaltext, iMY:s rapport, tillämpning av dataskyddsprinciperna"
     },
     {
       "title": "För personuppgiftsansvariga inom skola och förskola",
       "url": "https://www.imy.se/verksamhet/dataskydd/dataskydd-pa-olika-omraden/skola-och-forskola/for-personuppgiftsansvariga-inom-skola-och-forskola",
       "tags": [
         "data-protection"
-      ]
+      ],
+      "summary": "Integritetsskyddsmyndigheten beskriver ansvaret för hur barns, elevers och anställdas personuppgifter behandlas i skola och förskola. Vägledningen riktar sig till den personuppgiftsansvariga organisationen och förklarar vad den behöver ta ställning till vid behandling av uppgifter.",
+      "evidence": "Originaltext, iMY:s vägledning för personuppgiftsansvariga"
     },
     {
       "title": "Kontinuitetshantering",
@@ -1554,7 +1762,8 @@
       "tags": [
         "data-protection"
       ],
-      "summary": "IMY beskriver hur verksamheter kan förbereda sig för avbrott i behandling av personuppgifter: kartlägga risker, fördela ansvar, prova reservrutiner och följa upp incidenter."
+      "summary": "IMY beskriver hur verksamheter kan skydda tillgången till personuppgifter vid avbrott. En kontinuitetsplan anger hur personalen ska arbeta tillfälligt, vem som ansvarar för återställningen och hur man återgår till ordinarie arbetssätt. Myndigheten betonar att planen behöver övas.",
+      "evidence": "Originaltext, vad bör planen innehålla? Reserv-, återställnings- och återgångsrutiner"
     },
     {
       "title": "Konsekvensbedömning enligt GDPR",
@@ -1575,7 +1784,9 @@
       "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/skollag-2010800_sfs-2010-800/",
       "tags": [
         "data-protection"
-      ]
+      ],
+      "summary": "Skollagen anger vilka verksamheter som ingår i det svenska skolväsendet och hur offentliga och enskilda huvudmän får anordna utbildning. Den samlade författningstexten visar också när en paragraf ändras, vilket gör det möjligt att kontrollera vilken lydelse som gäller vid en viss tidpunkt.",
+      "evidence": "Originaltext, sFS 2010:800, 1 kap. 1 § och hänvisningen till 2 kap"
     },
     {
       "title": "Att säkerställa vetenskaplig grund och beprövad erfarenhet i utbildningen",
@@ -1586,7 +1797,7 @@
       ],
       "summary": "Skolinspektionen granskade 30 huvudmän för grundskola och gymnasieskola hösten 2025. Hos 17 bedömdes arbetet med vetenskaplig grund och beprövad erfarenhet inte hålla tillräcklig kvalitet. Granskningen gäller huvudmännens arbetsprocesser och det stöd de ger rektorer och lärare, inte hur vanliga bristerna är i hela landet.",
       "citation": "Skolinspektionen. (2026). Att säkerställa vetenskaplig grund och beprövad erfarenhet i utbildningen.",
-      "evidence": "Myndighetens originalrapport, sammanfattning och metod."
+      "evidence": "Originaltext, rapportens sammanfattning och resultat, 17 av 30 huvudmän"
     },
     {
       "title": "Kommentarmaterial till kursplanen i svenska: Grundskolan",
@@ -1594,7 +1805,8 @@
       "tags": [
         "information-literacy"
       ],
-      "summary": "Skolverket förklarar hur svenskämnets syfte, långsiktiga mål, centrala innehåll och bedömningskriterier hänger ihop. Materialet är ett planerings- och tolkningsstöd till kursplanen, inte en studie av en undervisningsmetod."
+      "summary": "Skolverket förklarar hur svenskämnets syfte, långsiktiga mål, centrala innehåll och bedömningskriterier hänger ihop. Materialet är ett planerings- och tolkningsstöd till kursplanen, inte en studie av en undervisningsmetod.",
+      "evidence": "Originaltext, kommentarmaterialets innehållsförteckning, syfte och kriterier"
     },
     {
       "title": "Råd om AI, chattbottar och liknande verktyg",
@@ -1603,7 +1815,8 @@
         "artificial-intelligence",
         "digital-competence"
       ],
-      "summary": "Skolverket tar upp källkritik, personuppgifter, tillgång och pedagogiskt syfte när skolan bedömer AI-verktyg. Vägledningen skiljer AI som stöd från lärarens ansvar för undervisning och betyg."
+      "summary": "Skolverket tar upp källkritik, personuppgifter, tillgång och pedagogiskt syfte när skolan bedömer AI-verktyg. Vägledningen skiljer AI som stöd från lärarens ansvar för undervisning och betyg.",
+      "evidence": "Originaltext, skolverkets råd om pedagogik, dataskydd och gemensamma förhållningssätt"
     },
     {
       "title": "Det här är vetenskaplig grund och beprövad erfarenhet",
@@ -1614,7 +1827,7 @@
       ],
       "summary": "Skolverket beskriver hur vetenskaplig kunskap används för att planera, genomföra och utvärdera utbildningen. Beprövad erfarenhet är gemensam kunskap som växer fram när professionen prövar, omprövar och kritiskt granskar arbetssätt. Ett kollegialt samtal är inte i sig ett belägg för beprövad erfarenhet.",
       "citation": "Skolverket. (u.å.). Det här är vetenskaplig grund och beprövad erfarenhet.",
-      "evidence": "Myndighetens vägledning och begreppsdefinitioner."
+      "evidence": "Originaltext, skolverkets begreppsdefinitioner och frågor om att pröva erfarenhet gemensamt"
     },
     {
       "title": "Medie- och informationskunnighet och digital kompetens",
@@ -1628,35 +1841,45 @@
       "url": "https://www.skolverket.se/larande-och-trygghet/skolbibliotek-och-lasning/skapa-forutsattningar-och-struktur",
       "tags": [
         "information-literacy"
-      ]
+      ],
+      "summary": "Skolverket beskriver hur bemanning, planering och samarbete mellan lärare och bibliotekarier gör skolbiblioteket till en del av undervisningen. Vägledningen omfattar både läsning och informationskunnighet och tar också upp bibliotekets självständiga roll för elevernas fördjupning och fritidsläsning.",
+      "evidence": "Originaltext, skolverkets vägledning om att organisera skolbibliotek"
     },
     {
       "title": "Bedömning i formativt syfte",
       "url": "https://www.skolverket.se/prov-och-bedomning/bedomning/bedomning-i-formativt-syfte",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Skolverket beskriver hur lärare kan använda bedömning för att följa elevers kunnande och anpassa undervisningen. Materialet tar upp hur återkoppling planeras och hur syftet kommuniceras till eleverna. Reflektionsfrågorna är avsedda för lärares enskilda och kollegiala arbete.",
+      "evidence": "Originaltext, skolverkets introduktion och artiklarna om återkoppling"
     },
     {
       "title": "Från bedömningar till betyg",
       "url": "https://www.skolverket.se/prov-och-bedomning/betyg/fran-bedomningar-till-betyg",
       "tags": [
         "learning-outcomes"
-      ]
+      ],
+      "summary": "Skolverket beskriver hur lärare kan väga samman bedömningar till ett betyg som speglar elevens kunnande vid terminens slut. Senare prestationer kan ofta väga tyngre, men läraren behöver också ta hänsyn till vilka delar av ämnet varje underlag faktiskt belyser.",
+      "evidence": "Originaltext, avsnittet om att värdera betygsunderlag"
     },
     {
       "title": "Genomförande och bedömning av nationella prov",
       "url": "https://www.skolverket.se/prov-och-bedomning/nationella-prov/genomforande-och-anpassningar",
       "tags": [
         "data-protection"
-      ]
+      ],
+      "summary": "Skolverket redogör för rektors ansvar och vad som krävs för likvärdiga nationella prov. Proven genomförs i skolans lokaler, och den bedömande läraren ska vara där vid muntliga delprov. Vägledningen tar också upp hur skolan hanterar praktiska situationer vid provtillfället.",
+      "evidence": "Originaltext, skolverkets vägledning om provgenomförandet"
     },
     {
       "title": "ICILS 2023",
       "url": "https://www.skolverket.se/sok-publikationer/publikationsserier/rapporter/2024/icils-2023",
       "tags": [
         "digital-competence"
-      ]
+      ],
+      "summary": "ICILS 2023 jämför elevers dator- och informationskunnighet och datalogiska tänkande i 34 länder. Skolverkets rapport presenterar resultaten för svenska elever i ett internationellt sammanhang. Studien bedömer vad elever kan göra med digital information och datorbaserad problemlösning.",
+      "evidence": "Originaltext, skolverkets presentation av ICILS 2023"
     },
     {
       "title": "Läroplan för grundskolan, förskoleklassen och fritidshemmet – Lgr22",
@@ -1664,14 +1887,17 @@
       "tags": [
         "data-protection"
       ],
-      "summary": "Skolverkets läroplan anger skolans värdegrund, övergripande mål och riktlinjer och innehåller kursplaner för grundskolan. Används som styrdokument, inte som forskningsbelägg för en viss metod."
+      "summary": "Skolverkets läroplan anger skolans värdegrund, övergripande mål och riktlinjer och innehåller kursplaner för grundskolan. Används som styrdokument, inte som forskningsbelägg för en viss metod.",
+      "evidence": "Originaltext, skolverkets beskrivning av läroplanens fem delar"
     },
     {
       "title": "Lärverktyg på undervisningsnivå",
       "url": "https://www.spsm.se/laromedel/valja-anvanda-och-utvardera-larverktyg/larverktyg-pa-undervisningsniva/",
       "tags": [
         "accessibility"
-      ]
+      ],
+      "summary": "SPSM beskriver hur assisterande lärverktyg kan hjälpa elever att uppfatta och själva producera text. Valet av stöd kopplas till kartläggning av elevens konkreta svårigheter och behov i undervisningen, exempelvis vid dyslexi, språkstörning eller synnedsättning.",
+      "evidence": "Originaltext, avsnitten om läsning och skrivning"
     },
     {
       "title": "A Systematic Review of the Evidence of Reliability and Validity of Assessment by Teachers Used for Summative Purposes",
@@ -1680,7 +1906,7 @@
         "assessment"
       ],
       "summary": "Översikten undersöker hur tillförlitliga lärares sammanfattande bedömningar är och om de fångar det eleverna ska lära sig. Författarna framhåller att bedömningen behöver täcka flera slags kunskaper och påverka undervisningens innehåll och arbetssätt så lite som möjligt.",
-      "evidence": "Universitetets katalogpost återger rapportens inledande stycke."
+      "evidence": "Författarnas abstract, abstract, metod och resultat"
     },
     {
       "title": "Guidance on AI and Children, version 3.0",
@@ -1688,14 +1914,1122 @@
       "tags": [
         "artificial-intelligence",
         "digital-competence"
-      ]
+      ],
+      "summary": "Unicef beskriver hur beslutsfattare och företag kan ta hänsyn till barns rättigheter när AI-system utformas och används. Tio vägledande krav omfattar bland annat tillsyn, skydd mot skada samt barns möjligheter att förstå och påverka teknikens roll i deras liv.",
+      "evidence": "Originaltext, version 3.0, Requirements for child-centred AI"
     },
     {
       "title": "LCC i inköpsprocessen",
       "url": "https://www.upphandlingsmyndigheten.se/om-hallbar-upphandling/ekonomiskt-hallbar-upphandling/lcc-for-langsiktigt-hallbara-inkop/lcc-i-inkopsprocessen/",
       "tags": [
         "school-leadership"
+      ],
+      "summary": "Upphandlingsmyndigheten förklarar hur livscykelkostnader kan användas från förberedelse av ett inköp till utvärdering av anbud och uppföljning av avtalet. Kalkylen hjälper beställaren att bedöma kostnader under hela användningstiden utöver inköpspriset.",
+      "evidence": "Originaltext, upphandlingsmyndighetens vägledning om livscykelkostnad"
+    },
+    {
+      "title": "A memory system in Octopus vulgaris Lamarck",
+      "url": "https://www.jstor.org/stable/82971",
+      "tags": []
+    },
+    {
+      "title": "MORPHOLOGICAL AND MOLECULAR VARIATION ACROSS A MIGRATORY DIVIDE IN WILLOW WARBLERS, PHYLLOSCOPUS TROCHILUS",
+      "url": "https://www.jstor.org/stable/2640451",
+      "tags": []
+    },
+    {
+      "title": "Reed warbler orientation - initiation of nocturnal migratory flights in relation to visibility of celestial cues at dusk",
+      "url": "https://doi.org/10.1006/anbe.2000.1562",
+      "tags": []
+    },
+    {
+      "title": "Year-round tracking of small trans-Saharan migrants using light-level geolocators",
+      "url": "https://doi.org/10.1371/journal.pone.0009566",
+      "tags": []
+    },
+    {
+      "title": "Quantum Entanglements and Hauntological Relations of Inheritance - Dis - continuities, SpaceTime Enfoldings, and Justice-to-Come",
+      "url": "https://doi.org/10.3366/e1754850010000813",
+      "tags": []
+    },
+    {
+      "title": "More than just a phase - the search for membraneless organelles in the bacterial cytoplasm",
+      "url": "https://doi.org/10.1007/s00294-018-00927-x",
+      "tags": []
+    },
+    {
+      "title": "The Effect of Handwriting upon Grading",
+      "url": "https://www.jstor.org/stable/803599",
+      "tags": [
+        "assessment"
       ]
+    },
+    {
+      "title": "Wicked Problems in Design Thinking",
+      "url": "https://www.jstor.org/stable/1511637",
+      "tags": []
+    },
+    {
+      "title": "Large-scale Portfolio Assessments in the US: Evidence pertaining to the quality of measurement",
+      "url": "https://doi.org/10.1080/0969595980050302",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Component processes in task switching",
+      "url": "https://doi.org/10.1006/cogp.2000.0736",
+      "tags": []
+    },
+    {
+      "title": "Using Research to Answer Practical Questions About Homework",
+      "url": "https://doi.org/10.1207/s15326985ep3603_1",
+      "tags": []
+    },
+    {
+      "title": "More Than Minutes: Teachers' Roles in Designing Homework",
+      "url": "https://doi.org/10.1207/s15326985ep3603_4",
+      "tags": []
+    },
+    {
+      "title": "Differential effects of cue changes and task changes on task-set selection costs",
+      "url": "https://doi.org/10.1037/0278-7393.29.3.362",
+      "tags": []
+    },
+    {
+      "title": "On the Structure of Educational Assessments",
+      "url": "https://doi.org/10.1207/s15366359mea0101_02",
+      "tags": [
+        "assessment"
+      ],
+      "summary": "Mislevy och kollegor visar hur en bedömning bygger på slutsatser från det en elev gör i några utvalda uppgifter till vad eleven kan mer generellt. De beskriver hur teorier om ämneskunnande, uppgifternas utformning och statistiska modeller bidrar till samma bedömningsargument.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "The Motivational Benefits of Homework: A Social-Cognitive Perspective",
+      "url": "https://doi.org/10.1207/s15430421tip4303_4",
+      "tags": []
+    },
+    {
+      "title": "Homework as the Job of Childhood",
+      "url": "https://doi.org/10.1207/s15430421tip4303_9",
+      "tags": [],
+      "summary": "Corno och Xu undersöker hur elever i olika årskurser upplever läxor. De beskriver hur elever med tiden kan lära sig att planera och slutföra uppgifter under begränsad tillsyn. Kopplingen till ett framtida arbetsliv är författarnas tolkning av läxans möjliga funktion.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Reconsidering Political and Popular Understandings of the Digital Divide",
+      "url": "https://doi.org/10.1177/1461444804042519",
+      "tags": [
+        "digital-education"
+      ]
+    },
+    {
+      "title": "Different written assessment methods: what can be said about their strengths and weaknesses?",
+      "url": "https://doi.org/10.1111/j.1365-2929.2004.01916.x",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Generalizability of writing scores: an application of structural equation modeling",
+      "url": "https://doi.org/10.1191/0265532205lt295oa",
+      "tags": []
+    },
+    {
+      "title": "Effective Teaching Strategies for Middle School Learners in Multicultural, Multilingual Classrooms",
+      "url": "https://doi.org/10.1080/00940771.2007.11461619",
+      "tags": []
+    },
+    {
+      "title": "The Paradoxical Future of Digital Learning",
+      "url": "https://doi.org/10.1007/s11519-007-0001-5",
+      "tags": [
+        "digital-education"
+      ]
+    },
+    {
+      "title": "The 'Digital Natives' Debate: A Critical Review of the Evidence",
+      "url": "https://doi.org/10.1111/j.1467-8535.2007.00793.x",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "Bennett, Maton och Kervin granskar idén att unga som vuxit upp med digital teknik skulle dela avancerade färdigheter och samma sätt att lära. De finner svagt stöd för att behandla en hel generation som en enhetlig grupp eller låta antagandet ensamt motivera skolreformer.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Tales of the expected: the influence of students' expectations on question validity and implications for writing exam questions",
+      "url": "https://doi.org/10.1080/00131880801920445",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "The relationship between homework time and achievement is not universal: evidence from multilevel analyses in 40 countries",
+      "url": "https://doi.org/10.1080/09243450902904601",
+      "tags": []
+    },
+    {
+      "title": "Determining validity in national curriculum assessments",
+      "url": "https://doi.org/10.1080/00131880902891305",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Quality assurance of item writing: during the introduction of multiple choice questions in medicine for high stakes examinations",
+      "url": "https://doi.org/10.1080/01421590802155597",
+      "tags": []
+    },
+    {
+      "title": "Assessment, Technology, and Change",
+      "url": "https://doi.org/10.1080/15391523.2010.10782553",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "Clarke-Midura och Dede beskriver tidiga försök att låta elever visa naturvetenskapligt kunnande genom att undersöka problem i virtuella miljöer. Där kan elevens handlingar ge andra underlag för bedömning än svaren på enskilda provfrågor.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Perspectives on the Integration of Technology and Assessment",
+      "url": "https://doi.org/10.1080/15391523.2010.10782565",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ]
+    },
+    {
+      "title": "Digital Tools and Challenges to Institutional Traditions of Learning: Technologies, Social Memory and the Performative Nature of Learning",
+      "url": "https://doi.org/10.1111/j.1365-2729.2009.00341.x",
+      "tags": [
+        "digital-education"
+      ]
+    },
+    {
+      "title": "Interpretive validity theory: mapping a methodology for validating educational assessments",
+      "url": "https://doi.org/10.1080/00131881.2011.598659",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Ethics and Validity Stance in Educational Assessment",
+      "url": "https://doi.org/10.5539/ells.v1n2p89",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Reading Into the Future - Competence for the 21st Century",
+      "url": "https://doi.org/10.1080/00461520.2012.722511",
+      "tags": [
+        "reading"
+      ]
+    },
+    {
+      "title": "Towards a better understanding of the legibility bias in performance assessments: the case of gender-based inferences",
+      "url": "https://doi.org/10.1111/j.2044-8279.2011.02029.x",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Rethinking validation in complex high-stakes assessment contexts",
+      "url": "https://doi.org/10.1080/0969594x.2011.604023",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Critical Reflections on the Benefits of ICT in Education",
+      "url": "https://doi.org/10.1080/03054985.2011.577938",
+      "tags": []
+    },
+    {
+      "title": "Metacognitive Strategies and Test Performance: An Experience Sampling Analysis of Students' Learning Behavior",
+      "url": "https://doi.org/10.1155/2012/958319",
+      "tags": []
+    },
+    {
+      "title": "A framework for evidencing assessment validity in large-scale, high-stakes international examinations",
+      "url": "https://doi.org/10.1080/0969594x.2011.563356",
+      "tags": [
+        "assessment"
+      ],
+      "summary": "Shaw, Crisp och Johnson utvecklar ett ramverk för att pröva vilka slutsatser som kan dras från resultat på internationella examina. Utgångspunkten är den avsedda tolkningen av resultaten. Den styr vilka antaganden som behöver prövas och vilken evidens som behöver samlas in.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "K–12 Online Distance Education: Issues and Frameworks",
+      "url": "https://doi.org/10.1080/08923647.2013.759452",
+      "tags": []
+    },
+    {
+      "title": "How accurate are examiners' holistic judgements of script quality?",
+      "url": "https://doi.org/10.1080/0969594x.2013.779229",
+      "tags": []
+    },
+    {
+      "title": "Challenges for Information Technology Supporting Educational Assessment",
+      "url": "https://doi.org/10.1111/jcal.12033",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "Författarna för samman forskning om formativ bedömning med en modell för hur digitala prov kan utformas. De föreslår att digitala elevuppgifter kan ge återkoppling under arbetet och samtidigt bidra till en samlad bedömning. Eleverna ska kunna se och diskutera underlaget.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Educational assessment in Norway",
+      "url": "https://doi.org/10.1080/0969594x.2013.830079",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Precession of a Spinning Ball Rolling Down an Inclined Plane",
+      "url": "https://doi.org/10.1119/1.4914559",
+      "tags": []
+    },
+    {
+      "title": "Dual modes for written assessments: Examining validity and reliability",
+      "url": "https://doi.org/10.18296/am.0009",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "A comparative judgement approach to teacher assessment",
+      "url": "https://doi.org/10.1080/0969594x.2014.978839",
+      "tags": [
+        "assessment"
+      ]
+    },
+    {
+      "title": "Using digital technologies to improve the authenticity of performance assessment for high-stakes purposes",
+      "url": "https://doi.org/10.1080/1475939x.2013.851031",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "Under tre år undersöktes digitala prov, portföljer och inspelningar i fyra gymnasiekurser i västra Australien. I studien deltog 82 lärare och 1 015 elever. Forskarna prövade bland annat om mer verklighetsnära prestationer kunde dokumenteras på ett praktiskt och tekniskt genomförbart sätt.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Study of compensatory tools and dispensatory devices in Italian inclusive education",
+      "url": "https://doi.org/10.9790/7388-0605010713",
+      "tags": []
+    },
+    {
+      "title": "A Case Study of the Application of SAMR and TPACK for Reflection on Technology Integration into Two Social Studies Classrooms",
+      "url": "https://doi.org/10.1080/00377996.2015.1124376",
+      "tags": [
+        "digital-education"
+      ]
+    },
+    {
+      "title": "An international literature review of 1:1 computing in schools",
+      "url": "https://doi.org/10.1007/s10833-016-9271-y",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "Översikten följer internationell forskning om skolor där varje elev får en egen dator eller annan digital enhet. Studierna rapporterade förbättringar, försämringar och uteblivna effekter. Resultaten ger därför inget entydigt besked om vad tillgång till en egen enhet innebär för lärandet.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Badges to Acknowledge Open Practices: A Simple, Low-Cost, Effective Method for Increasing Transparency",
+      "url": "https://doi.org/10.1371/journal.pbio.1002456",
+      "tags": []
+    },
+    {
+      "title": "Significant Structuring Resources in the Reading Practices of a Digital Classroom",
+      "url": "https://doi.org/10.28945/3513",
+      "tags": [
+        "digital-education",
+        "reading"
+      ],
+      "summary": "Forskarna följde en klass med 13- och 14-åringar under en vecka i flera ämnen. Eleverna hade varsin surfplatta och växlade mellan olika sätt att läsa, men arbetet styrdes främst av att lösa skoluppgiften. Surfplattornas särskilda möjligheter påverkade bara ibland hur de läste.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Exploring the Relationship between Validity and Comparability in Assessment",
+      "url": "https://doi.org/10.18546/lre.15.3.13",
+      "tags": [
+        "assessment"
+      ],
+      "summary": "Crisp undersöker hur jämförbarhet mellan provresultat hänger samman med validitet. Vilka jämförelser som behöver prövas beror på vad resultaten ska användas till och vilka slutsatser man vill dra. Artikeln diskuterar följderna för granskningen av offentliga examina.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "A study of the effects of digital learning on learning motivation and learning outcome",
+      "url": "https://doi.org/10.12973/eurasia.2017.00744a",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "I en kvasiexperimentell studie med 116 elever i fyra klasser jämfördes ett digitalt undervisningsupplägg med traditionell undervisning. Forskarna rapporterade högre motivation och bättre läranderesultat i det digitala upplägget. Jämförelsen gäller de upplägg och klasser som studerades.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Development of a self-efficacy scale for digital competences in schools",
+      "url": "https://doi.org/10.1109/FIE.2017.8190673",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "Författarna utvecklade en skala där lärare kan skatta tilltron till sin förmåga att använda digital teknik. Frågorna bygger på DigComp 2.0 och riktas främst till lärare från förskoleklass till årskurs nio. Skalan fångar självupplevd förmåga.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Reading across mediums: Effects of reading digital and print texts on comprehension and calibration",
+      "url": "https://doi.org/10.1080/00220973.2016.1143794",
+      "tags": [
+        "digital-education",
+        "reading"
+      ]
+    },
+    {
+      "title": "Nationella prov i Sverige – tradition, utmaning, förändring",
+      "url": "https://doi.org/10.5617/adno.6434",
+      "tags": []
+    },
+    {
+      "title": "Assistive technology policy: a position paper from the first global research, innovation, and education on assistive technology (GREAT) summit",
+      "url": "https://doi.org/10.1080/17483107.2018.1468496",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "I detta ställningstagande om hjälpmedel identifierar författarna sex hinder som begränsar människors tillgång till tekniken. De föreslår att användare och deras organisationer får inflytande över politiken och visar med Norge som exempel hur hjälpmedelsförsörjning kan organiseras.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Test-taker feedback i utvecklingsprocessen av nationella prov i engelska",
+      "url": "https://doi.org/10.5617/adno.6288",
+      "tags": []
+    },
+    {
+      "title": "The Effects of Collaborative Note-Taking in Flipped Learning Contexts",
+      "url": "https://doi.org/10.17323/jle.2019.9726",
+      "tags": []
+    },
+    {
+      "title": "Impact of Digitalization on Education in the Knowledge Economy",
+      "url": "https://doi.org/10.25019/mdke/7.3.06",
+      "tags": [
+        "digital-education"
+      ]
+    },
+    {
+      "title": "A systematic review of research on reading in English on screen and on paper",
+      "url": "https://doi.org/10.2478/linpo-2019-0001",
+      "tags": [
+        "reading"
+      ]
+    },
+    {
+      "title": "Digital writing tools from the student perspective: Access, affordances, and agency",
+      "url": "https://doi.org/10.1007/s10639-018-9844-x",
+      "tags": [
+        "digital-education"
+      ],
+      "summary": "En enkät och intervjuer i sex klasser på fem svenska skolor belyser vad elever upplever att digitala skrivverktyg gör möjligt. Många delade verktyg med familjen. Elevernas möjlighet att skriva, redigera och berätta hängde samman med deras tillgång till verktygen och tillfällen att öva.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "A national survey of school psychologists' practices in identifying specific learning disabilities",
+      "url": "https://doi.org/10.1037/spq0000344",
+      "tags": [],
+      "summary": "Över 1 300 amerikanska skolpsykologer svarade på frågor om hur de identifierar specifika inlärningssvårigheter. Olika bedömningsmodeller användes. Delstaternas regler hade överlag starkare samband med arbetssätten än psykologernas ålder, utbildning och yrkeserfarenhet.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Trainings and Tools to Foster Source Credibility Evaluation During Web Search",
+      "url": "https://doi.org/10.1007/978-3-030-38825-6_11",
+      "tags": [],
+      "summary": "Kapitlet jämför tre sätt att stödja källkritik vid webbsökningar. Längre utbildningar tränar hela sökprocessen, korta insatser fokuserar på trovärdighet och digitala gränssnitt ger stöd under sökningen. Författarna diskuterar vilka delar av bedömningen varje ansats kan stödja.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "In Education We Trust: On Handling the COVID-19 Pandemic in the Swedish Welfare State",
+      "url": "https://doi.org/10.1007/s11618-021-01001-y",
+      "tags": [],
+      "summary": "Författarna analyserar hur Sveriges strategi att hålla skolorna öppna under covidpandemin växte fram genom samspel mellan myndigheter och andra aktörer. De beskriver hur beslut och riskhantering till stor del överläts till kommuner och skolor.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Variations of homework amount assigned in elementary school can impact academic achievement",
+      "url": "https://doi.org/10.1080/00220973.2020.1861422",
+      "tags": [],
+      "summary": "I årskurs två fördelades 440 elever slumpmässigt mellan tre olika mängder skriv- och matematikläxor under 20 dagar. Läxmängden påverkade skrivresultaten direkt efter försöket, medan någon motsvarande effekt på matematiken inte påvisades. Fyra månader senare kvarstod skriveffekten enbart i gruppen med måttlig läxmängd.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Developing digital creativity through authentic assessment",
+      "url": "https://doi.org/10.1080/02602938.2021.1968791",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "I en universitetskurs i redovisning fick studenter använda digitala verktyg i en yrkesanknuten examinationsuppgift. Många arbeten visade begränsad digital kreativitet, samtidigt som flertalet studenter beskrev uppgiften positivt och såg nya användningar av digital kreativitet inom sitt ämne.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Computers in Education: The Association Between Computer Use and Test Scores in Primary School",
+      "url": "https://doi.org/10.1080/20004508.2020.1831288",
+      "tags": [
+        "assessment",
+        "digital-education"
+      ],
+      "summary": "En analys av TIMSS-data från drygt 900 000 fjärdeklassare fann att frekvent datoranvändning i skolan sammanföll med lägre provresultat även vid jämförelser inom samma skola. Sambandet var starkare bland lågpresterande elever. Studien kan inte avgöra om datoranvändningen orsakade skillnaderna.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Impact of Text-to-Speech Features on the Reading Comprehension of Children with Reading and Language Difficulties",
+      "url": "https://doi.org/10.1007/s11881-023-00281-9",
+      "tags": [
+        "reading"
+      ],
+      "summary": "Barn mellan åtta och tolv år med läs- eller språksvårigheter läste texter under fem olika villkor. Med talsyntes svarade de bättre på förståelsefrågorna än efter tyst läsning. Forskarna fann ingen säker skillnad mellan talsyntes med och utan markering av de upplästa orden.",
+      "evidence": "Författarnas abstract, originalartikelns sammanfattning"
+    },
+    {
+      "title": "Speed of Bird Flight",
+      "url": "https://www.jstor.org/stable/4076639",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Historical studies on the phlogiston theory—I. The levity of phlogiston",
+      "url": "https://doi.org/10.1080/00033793700200691",
+      "tags": []
+    },
+    {
+      "title": "Recent secular changes of global temperature",
+      "url": "https://doi.org/10.1111/j.1749-6632.1961.tb50036.x",
+      "tags": []
+    },
+    {
+      "title": "Flight Energy and Estimated Flight Ranges of Some Migratory Birds",
+      "url": "https://www.jstor.org/stable/4082185",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Orientation of Spring Migrants Studied by Radar",
+      "url": "https://www.jstor.org/stable/4511383",
+      "tags": []
+    },
+    {
+      "title": "Matter, Elements and Substance in Aristotle",
+      "url": "https://doi.org/10.1353/hph.2008.1672",
+      "tags": []
+    },
+    {
+      "title": "The Beginnings of Metallurgy: A New Look",
+      "url": "https://www.jstor.org/stable/1737722",
+      "tags": []
+    },
+    {
+      "title": "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis",
+      "url": "https://doi.org/10.3402/tellusa.v26i1-2.9731",
+      "tags": []
+    },
+    {
+      "title": "Nocturnal Migration of Thrushes (Turdus spp.) in Southern Sweden",
+      "url": "https://www.jstor.org/stable/3543464",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Malthus, Darwin, and the Concept of Struggle",
+      "url": "https://www.jstor.org/stable/2709028",
+      "tags": []
+    },
+    {
+      "title": "Analysis and a Theory of Visible Bird Migration",
+      "url": "https://www.jstor.org/stable/3543483",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Reoriented Bird Migration in Coastal Areas - Dispersal to Suitable Resting Grounds",
+      "url": "https://www.jstor.org/stable/3543491",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Relative importance of stars and the magnetic field for the accuracy of orientation in night-migrating birds",
+      "url": "https://www.jstor.org/stable/3543479",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Patterns of European Wild Boar Rooting in the Western Great Smoky Mountains",
+      "url": "https://www.jstor.org/stable/4033085",
+      "tags": []
+    },
+    {
+      "title": "Optimal fat loads in migrating birds: a test of the time-minimization hypothesis",
+      "url": "https://www.jstor.org/stable/2462777",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Flight tracks and speeds of Antarctic and Atlantic seabirds - radar and optical measurements",
+      "url": "https://www.jstor.org/stable/55684",
+      "tags": []
+    },
+    {
+      "title": "Indigenous African Metallurgy: Nature and Culture",
+      "url": "https://www.jstor.org/stable/2155851",
+      "tags": []
+    },
+    {
+      "title": "In My Experience: Mitochondrial DNA in Wildlife Taxonomy and Conservation Biology: Cautionary Notes",
+      "url": "https://www.jstor.org/stable/3782874",
+      "tags": []
+    },
+    {
+      "title": "Stopover Site Fidelity of Four Migrant Warblers in the Iberian Peninsula",
+      "url": "https://www.jstor.org/stable/3677031",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Song flight performance in the Skylark Alauda arvensis",
+      "url": "https://www.jstor.org/stable/3677050",
+      "tags": []
+    },
+    {
+      "title": "A Neoproterozoic Snowball Earth",
+      "url": "https://doi.org/10.1126/science.281.5381.1342",
+      "tags": []
+    },
+    {
+      "title": "A mathematical expectation model for bird navigation based on the clock-and-compass strategy",
+      "url": "https://doi.org/10.1006/jtbi.2000.2171",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Greenhouse gases in intensive agriculture: contributions of individual gases to the radiative forcing of the atmosphere",
+      "url": "https://doi.org/10.1126/science.289.5486.1922",
+      "tags": []
+    },
+    {
+      "title": "Optimal departure decisions of songbirds from an experimental stopover site and the significance of weather",
+      "url": "https://doi.org/10.1006/anbe.2001.1749",
+      "tags": []
+    },
+    {
+      "title": "The problem of estimating wind drift in migrating birds",
+      "url": "https://doi.org/10.1006/yjtbi.3094",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Orientation scatter of free-flying nocturnal passerine migrants: components and causes",
+      "url": "https://doi.org/10.1006/anbe.2003.2119",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Bird orientation: compensation for wind drift in migrating raptors is age dependent",
+      "url": "https://doi.org/10.1098/rsbl.2003.0014",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Avian Navigation: From Historical to Modern Concepts",
+      "url": "https://doi.org/10.1006/anbe.2003.2054",
+      "tags": []
+    },
+    {
+      "title": "Arrival and Departure Dates",
+      "url": "https://doi.org/10.1016/s0065-2504(04)35001-4",
+      "tags": []
+    },
+    {
+      "title": "Twelve years of tracking 52-Hz whale calls from a unique source in the North Pacific",
+      "url": "https://doi.org/10.1016/j.dsr.2004.08.006",
+      "tags": []
+    },
+    {
+      "title": "Flexible seasonal timing and migratory behavior: results from stonechat breeding programs",
+      "url": "https://doi.org/10.1196/annals.1343.019",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Bats are natural reservoirs of SARS-like coronaviruses",
+      "url": "https://doi.org/10.1126/science.1118391",
+      "tags": []
+    },
+    {
+      "title": "Edward Jenner and the history of smallpox and vaccination",
+      "url": "https://doi.org/10.1080/08998280.2005.11928028",
+      "tags": []
+    },
+    {
+      "title": "Climate Change and Human Evolution",
+      "url": "https://doi.org/10.1126/science.1116051",
+      "tags": []
+    },
+    {
+      "title": "Global mammal distributions, biodiversity hotspots, and conservation",
+      "url": "https://doi.org/10.1073/pnas.0609334103",
+      "tags": []
+    },
+    {
+      "title": "Population-scale drivers of individual arrival times in migratory birds",
+      "url": "https://doi.org/10.1111/j.1365-2656.2006.01131.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Polarized Light Cues Underlie Compass Calibration in Migratory Songbirds",
+      "url": "https://doi.org/10.1126/science.1129709",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Movement patterns of Common Crossbills Loxia curvirostra in Europe",
+      "url": "https://doi.org/10.1111/j.1474-919x.2006.00585.x",
+      "tags": []
+    },
+    {
+      "title": "Breeding birds on small islands: island biogeography or optimal foraging?",
+      "url": "https://doi.org/10.1111/j.1365-2656.2006.01052.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Pareto front analysis of flight time and energy use in long-distance bird migration",
+      "url": "https://doi.org/10.1111/j.2007.0908-8857.03909.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Survey trends of North American shorebirds: population declines or shifting distributions?",
+      "url": "https://doi.org/10.1111/j.2007.0908-8857.03698.x",
+      "tags": []
+    },
+    {
+      "title": "Temporal dynamics and diversity of avian malaria parasites in a single host species",
+      "url": "https://doi.org/10.1111/j.1365-2656.2006.01176.x",
+      "tags": []
+    },
+    {
+      "title": "The Enigma of the Inclined Plane from Hero to Galileo",
+      "url": "https://doi.org/10.1007/978-1-4020-5967-4_8",
+      "tags": []
+    },
+    {
+      "title": "Migration Speed and Scheduling of Annual Events by Migrating Birds in Relation to Climate Change",
+      "url": "https://doi.org/10.3354/cr00715",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Continental efforts: migration speed in spring and autumn in an inner-Asian migrant",
+      "url": "https://doi.org/10.1111/j.2007.0908-8857.04300.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Impact of climate change on migratory birds: community reassembly versus adaptation",
+      "url": "https://doi.org/10.1111/j.1466-8238.2007.00341.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Garden Warbler Sylvia borin migration in sub-Saharan West Africa",
+      "url": "https://doi.org/10.1111/j.1474-919x.2006.00646.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Homo ergaster and its contemporaries",
+      "url": "https://doi.org/10.1007/978-3-642-27800-6_53-5",
+      "tags": []
+    },
+    {
+      "title": "Estimating variation among individuals in migration direction",
+      "url": "https://doi.org/10.1111/j.2007.0908-8857.03708.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Dark-bellied brent geese Branta b. bernicla breeding near snowy owl Nyctea scandiaca nests lay more and larger eggs",
+      "url": "https://doi.org/10.1111/j.2007.0908-8857.03639.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Uncertainty and assessment of the issues posed by urgent climate change: An editorial comment",
+      "url": "https://doi.org/10.1007/s10584-008-9529-3",
+      "tags": []
+    },
+    {
+      "title": "Vulnerability of Antarctic shelf biodiversity to predicted regional warming",
+      "url": "https://doi.org/10.3354/cr00760",
+      "tags": []
+    },
+    {
+      "title": "Alternative strategies of space use and response to resource change in a wintering migrant songbird",
+      "url": "https://doi.org/10.1093/beheco/arn073",
+      "tags": []
+    },
+    {
+      "title": "Bird-habitat associations predict population trends in central European forest and farmland birds",
+      "url": "https://doi.org/10.1007/s10531-008-9430-4",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Migratory behaviour of the Schreiber's bat: When, where and why do cave bats migrate in a Mediterranean region",
+      "url": "https://doi.org/10.1111/j.1469-7998.2007.00361.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Quantification of bird migration by radar – a detection probability problem",
+      "url": "https://doi.org/10.1111/j.1474-919x.2007.00797.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Trade-off between migration and reproduction: does a high workload affect body condition and reproductive state?",
+      "url": "https://doi.org/10.1093/beheco/arn066",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Uncertainty and the IPCC: An editorial comment",
+      "url": "https://doi.org/10.1007/s10584-008-9533-7",
+      "tags": []
+    },
+    {
+      "title": "The Expanded Biology of Serotonin",
+      "url": "https://doi.org/10.1146/annurev.med.60.042307.110802",
+      "tags": []
+    },
+    {
+      "title": "An indicator of the impact of climatic change on European bird populations",
+      "url": "https://doi.org/10.1371/journal.pone.0004678",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Worldwide decline in tonal frequencies of blue whale songs",
+      "url": "https://doi.org/10.3354/esr00217",
+      "tags": []
+    },
+    {
+      "title": "Problems with 'procaryote'",
+      "url": "https://doi.org/10.1128/jb.01224-08",
+      "tags": []
+    },
+    {
+      "title": "New frontiers in biologging science",
+      "url": "https://doi.org/10.1098/rsbl.2009.0089",
+      "tags": []
+    },
+    {
+      "title": "From Land to Water: The Origin of Whales, Dolphins, and Porpoises",
+      "url": "https://doi.org/10.1007/s12052-009-0135-2",
+      "tags": []
+    },
+    {
+      "title": "Migration speeds among eleven species of long-distance migrating passerines across Europe, the desert and eastern Africa",
+      "url": "https://doi.org/10.1111/j.1600-048x.2008.04403.x",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Antibiotic resistance is ancient",
+      "url": "https://doi.org/10.1038/nature10388",
+      "tags": []
+    },
+    {
+      "title": "The peppered moth's dark genetic past revealed",
+      "url": "https://doi.org/10.1038/news.2011.238",
+      "tags": []
+    },
+    {
+      "title": "Atmospheric CO2 sink: Silicate weathering or carbonate weathering?",
+      "url": "https://doi.org/10.1016/j.apgeochem.2011.03.085",
+      "tags": []
+    },
+    {
+      "title": "Soundscape Ecology: The Science of Sound in the Landscape",
+      "url": "https://doi.org/10.1525/bio.2011.61.3.6",
+      "tags": []
+    },
+    {
+      "title": "Fragment C of tetanus toxin: new insights into its neuronal signaling pathway",
+      "url": "https://doi.org/10.3390/ijms13066883",
+      "tags": []
+    },
+    {
+      "title": "The Shared Antibiotic Resistome of Soil Bacteria and Human Pathogens",
+      "url": "https://doi.org/10.1126/science.1220761",
+      "tags": []
+    },
+    {
+      "title": "Primitive duplicate Hox clusters in the European eel's genome",
+      "url": "https://doi.org/10.1371/journal.pone.0032231",
+      "tags": []
+    },
+    {
+      "title": "Constructing a Climate Change Logic - An Institutional Perspective on the “Tragedy of the Commons”",
+      "url": "https://doi.org/10.1287/orsc.1120.0799",
+      "tags": []
+    },
+    {
+      "title": "Earliest fire in Africa: towards the convergence of archaeological evidence and the cooking hypothesis",
+      "url": "https://doi.org/10.1080/0067270x.2012.756754",
+      "tags": []
+    },
+    {
+      "title": "An overview on the biological production of vinegar",
+      "url": "https://doi.org/10.5958/2321-712x.2014.01315.5",
+      "tags": []
+    },
+    {
+      "title": "When a virus is not a parasite: the beneficial effects of prophages on bacterial fitness",
+      "url": "https://doi.org/10.1007/s12275-014-4083-3",
+      "tags": []
+    },
+    {
+      "title": "A review of the physics of ice surface friction and the development of ice skating",
+      "url": "https://doi.org/10.1080/15438627.2014.915833",
+      "tags": []
+    },
+    {
+      "title": "A fresh view of glycolysis and glucokinase regulation: history and current status",
+      "url": "https://doi.org/10.1074/jbc.r114.557314",
+      "tags": []
+    },
+    {
+      "title": "Triggers for the Cambrian Explosion: Hypotheses and Problems",
+      "url": "https://doi.org/10.1016/j.gr.2013.06.001",
+      "tags": []
+    },
+    {
+      "title": "The time scale of the silicate weathering negative feedback on atmospheric CO2",
+      "url": "https://doi.org/10.1002/2014gb005054",
+      "tags": []
+    },
+    {
+      "title": "Effects of surface roughness on rolling friction",
+      "url": "https://doi.org/10.1088/0143-0807/36/6/065029",
+      "tags": []
+    },
+    {
+      "title": "Lactate is always the end product of glycolysis",
+      "url": "https://doi.org/10.3389/fnins.2015.00022",
+      "tags": []
+    },
+    {
+      "title": "Lactate metabolism is associated with mammalian mitochondria",
+      "url": "https://doi.org/10.1038/nchembio.2172",
+      "tags": []
+    },
+    {
+      "title": "Consensus on consensus: a synthesis of consensus estimates on human-caused global warming",
+      "url": "https://doi.org/10.1088/1748-9326/11/4/048002",
+      "tags": []
+    },
+    {
+      "title": "From Australopithecus to Homo: the transition that wasn't",
+      "url": "https://doi.org/10.1098/rstb.2015.0248",
+      "tags": []
+    },
+    {
+      "title": "The Origin and Evolution of Homo sapiens",
+      "url": "https://doi.org/10.1098/rstb.2015.0237",
+      "tags": []
+    },
+    {
+      "title": "Anatomical study of the ostrich (Struthio camelus) foot locomotor system",
+      "url": "https://doi.org/10.18805/ijar.9300",
+      "tags": []
+    },
+    {
+      "title": "Antibiotic resistance in Escherichia coli in husbandry animals - the African perspective",
+      "url": "https://doi.org/10.1111/lam.12724",
+      "tags": []
+    },
+    {
+      "title": "Evolution - Skull secrets of an ancient ape",
+      "url": "https://doi.org/10.1038/548160a",
+      "tags": []
+    },
+    {
+      "title": "New infant cranium from the African Miocene sheds light on ape evolution",
+      "url": "https://doi.org/10.1038/nature23456",
+      "tags": []
+    },
+    {
+      "title": "Dissolved oxygen dynamics under ice: Three winters of high-frequency data from Lake Tovel, Italy",
+      "url": "https://doi.org/10.1002/2017wr020599",
+      "tags": []
+    },
+    {
+      "title": "Neoteny, prolongation of youth: from naked mole rats to 'naked apes' (humans)",
+      "url": "https://doi.org/10.1152/physrev.00040.2015",
+      "tags": []
+    },
+    {
+      "title": "JBS Haldane and the Origin of Life",
+      "url": "https://doi.org/10.1007/s12041-017-0831-6",
+      "tags": []
+    },
+    {
+      "title": "The Grand Challenges of Migration Ecology That Radar Aeroecology Can Help Answer",
+      "url": "https://doi.org/10.1111/ecog.04083",
+      "tags": [
+        "ornithology"
+      ]
+    },
+    {
+      "title": "Mitochondrial DNA replication in mammalian cells: overview of the pathway",
+      "url": "https://doi.org/10.1042/ebc20170100",
+      "tags": []
+    },
+    {
+      "title": "Singular sublimation of ice and snow crystals",
+      "url": "https://doi.org/10.1038/s41467-018-06689-x",
+      "tags": []
+    },
+    {
+      "title": "Editorial: Progress in ecological stoichiometry",
+      "url": "https://doi.org/10.3389/fmicb.2018.01957",
+      "tags": []
+    },
+    {
+      "title": "No evidence for the expensive-tissue hypothesis in Fejervarya limnocharis",
+      "url": "https://doi.org/10.1163/15707563-17000094",
+      "tags": []
+    },
+    {
+      "title": "Early Neolithic Human Bog Finds from Falbygden, Western Sweden: New Isotopic, Osteological and Histological Investigations",
+      "url": "https://doi.org/10.12766/JNA.2017.4",
+      "tags": []
+    },
+    {
+      "title": "Quantum Teleportation Across a Metropolitan Fibre Network",
+      "url": "https://doi.org/10.1038/nphoton.2016.180",
+      "tags": []
+    },
+    {
+      "title": "Metacognition and Cognitive Monitoring: A New Area of Cognitive-Developmental Inquiry",
+      "url": "https://doi.org/10.1037/0003-066x.34.10.906",
+      "tags": []
+    },
+    {
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "url": "https://doi.org/10.1207/s15430421tip4102_2",
+      "tags": []
+    },
+    {
+      "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+      "url": "https://doi.org/10.1111/j.1467-9620.2006.00684.x",
+      "tags": []
+    },
+    {
+      "title": "The Power of Testing Memory: Basic Research and Implications for Educational Practice",
+      "url": "https://doi.org/10.1111/j.1745-6916.2006.00012.x",
+      "tags": []
+    },
+    {
+      "title": "Reliability and validity in a nutshell",
+      "url": "https://doi.org/10.1111/j.1365-2702.2009.02939.x",
+      "tags": []
+    },
+    {
+      "title": "Denialism: what is it and how should scientists respond?",
+      "url": "https://doi.org/10.1093/eurpub/ckn139",
+      "tags": []
+    },
+    {
+      "title": "Multilingual students' use of translanguaging in science classrooms",
+      "url": "https://doi.org/10.1080/09500693.2018.1477261",
+      "tags": []
+    },
+    {
+      "title": "Digital ambidexterity in the public sector: empirical evidence of a bias in balancing practices",
+      "url": "https://doi.org/10.1108/tg-02-2020-0028",
+      "tags": []
+    },
+    {
+      "title": "Educational design research: Portraying, conducting, and enhancing productive scholarship",
+      "url": "https://doi.org/10.1111/medu.14280",
+      "tags": []
+    },
+    {
+      "title": "21st-Century Readers: Developing Literacy Skills in a Digital World",
+      "url": "https://doi.org/10.1787/a83d84cb-en",
+      "tags": []
+    },
+    {
+      "title": "Compensation for wind drift by migrating swifts",
+      "url": "https://doi.org/10.1016/j.anbehav.2010.05.023",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Håkan Karlsson och medförfattare följde tornseglare med radar under nattlig flyttning vid Lund. Vid östliga och västliga vindar styrde fåglarna upp mot vinden så att de höll ungefär samma färdriktning. De flög också snabbare vid starkare vind. Materialet räcker inte för att avgöra om just sidvinden förklarar fartökningen.",
+      "evidence": "Författarnas abstract, författarnas abstract i Lunds universitets publikationsdatabas",
+      "citation": "Karlsson, H., Henningsson, P., Bäckman, J., Hedenström, A., & Alerstam, T. (2010). Compensation for wind drift by migrating swifts. Animal Behaviour, 80(3), 399 till 404."
+    },
+    {
+      "title": "Flight speeds of swifts (Apus apus): seasonal differences smaller than expected",
+      "url": "https://doi.org/10.1098/rspb.2009.0195",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Per Henningsson, Håkan Karlsson och medförfattare använde följradar för att jämföra tornseglares hastighet under nattflygningar över södra Sverige. Tornseglarna flög snabbare under vårflyttningen än under höstflyttningen och sommarens nattflygningar. De två senare hastigheterna låg nära varandra. Skillnaden mellan årstiderna var mindre än flygmodellerna förutsade.",
+      "evidence": "Författarnas abstract, författarnas abstract i Lunds universitets publikationsdatabas",
+      "citation": "Henningsson, P., Karlsson, H., Bäckman, J., Alerstam, T., & Hedenström, A. (2009). Flight speeds of swifts (Apus apus): seasonal differences smaller than expected. Proceedings of the Royal Society B, 276(1666), 2395 till 2401."
+    },
+    {
+      "title": "A polar system of intercontinental bird migration",
+      "url": "https://doi.org/10.1098/rspb.2007.0633",
+      "tags": [
+        "ornithology"
+      ],
+      "summary": "Med följradar ombord på isbrytaren Oden registrerade Thomas Alerstam, Håkan Karlsson och kollegor fågelflyttningen över Beringsregionen sommaren 2005. Av de uppmätta flygriktningarna gick 79 procent österut. Uppskattningen att över två miljoner fåglar använder det större flyttsystemet byggde på en rekonstruktion som också omfattade andra radarmätningar.",
+      "evidence": "Författarnas abstract, författarnas abstract i Lunds universitets publikationsdatabas",
+      "citation": "Alerstam, T., Bäckman, J., Gudmundsson, G. A., Hedenström, A., Henningsson, S., Karlsson, H., Rosén, M., & Strandberg, R. (2007). A polar system of intercontinental bird migration. Proceedings of the Royal Society B, 274(1625), 2523 till 2530."
     }
   ]
 }

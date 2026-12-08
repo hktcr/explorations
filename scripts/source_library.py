@@ -98,6 +98,8 @@ def public_address(url):
         raise ValueError("Ogiltig publicerad källsökväg")
     if parts.hostname == "doi.org" and DOI_PATH.fullmatch(path):
         return path[1:].casefold()
+    if parts.hostname == "www.jstor.org" and re.fullmatch(r"/stable/[0-9]+", path):
+        return ""
     if not any(path.startswith(p) and len(path) > len(p)
                for p in PUBLISHER_PATHS.get(parts.hostname, ())):
         raise ValueError("Utgivardomän eller sökväg är inte godkänd")
