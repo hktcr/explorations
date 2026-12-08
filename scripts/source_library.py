@@ -1,5 +1,7 @@
 """Merge reviewed public bibliography into the citation graph, without inventing uses."""
 from hashlib import sha256
+from functools import lru_cache
+from pathlib import Path
 import json
 import re
 import unicodedata
@@ -85,20 +87,37 @@ def load_taxonomy(raw):
     return ids
 
 
+@lru_cache(maxsize=1)
+def reviewed_addresses():
+    path = Path(__file__).resolve().parents[1] / "kallor" / "granskade-adresser.json"
+    return frozenset(read_manifest(path))
+
+
 def public_address(url):
     if (not isinstance(url, str) or not 1 <= len(url) <= 1600
-            or re.search(r"[\s<>@\\?#]", url)):
+            or re.search(r"[\s<>@\\#]", url)):
         raise ValueError("Ogiltig eller icke-kanonisk publik källadress")
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.netloc != parts.hostname or not parts.path.startswith("/"):
         raise ValueError("Källan behöver en kanonisk HTTPS-adress")
+    if parts.query:
+        eric = parts.hostname == "eric.ed.gov" and parts.path == "/" and re.fullmatch(r"id=E[DJ][0-9]+", parts.query)
+        ssrn = parts.hostname == "papers.ssrn.com" and parts.path == "/sol3/papers.cfm" and re.fullmatch(r"abstract_id=[0-9]+", parts.query)
+        podcast = (parts.hostname == "podcasts.apple.com" and re.fullmatch(r"/[a-z]{2}/podcast/[a-z0-9-]+/id[0-9]+", parts.path)
+                   and re.fullmatch(r"i=[0-9]+", parts.query))
+        if eric or ssrn or podcast:
+            return ""
+        raise ValueError("Ogiltig publik sökparameter")
     path = unquote(parts.path)
     if (any(p in (".", "..") for p in path.split("/")) or "//" in path or "%" in path
-            or re.search(r"[\x00-\x20\x7f<>@\\?#]", path)):
+            or re.search(r"[\x00-\x1f\x7f<>@\\?#]", path)
+            or (" " in path and url not in reviewed_addresses())):
         raise ValueError("Ogiltig publicerad källsökväg")
     if parts.hostname == "doi.org" and DOI_PATH.fullmatch(path):
         return path[1:].casefold()
     if parts.hostname == "www.jstor.org" and re.fullmatch(r"/stable/[0-9]+", path):
+        return ""
+    if url in reviewed_addresses():
         return ""
     if not any(path.startswith(p) and len(path) > len(p)
                for p in PUBLISHER_PATHS.get(parts.hostname, ())):

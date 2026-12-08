@@ -60,6 +60,16 @@ class SourceLibraryTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 read_manifest(path)
 
+    def test_named_public_record_addresses(self):
+        for url in ("https://www.jstor.org/stable/82971", "https://eric.ed.gov/?id=ED612174",
+                    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7007339"):
+            with self.subTest(url=url):
+                self.assertEqual(public_address(url), "")
+        for url in ("https://www.jstor.org/stable/profile", "https://eric.ed.gov/?id=ED612174&token=x",
+                    "https://papers.ssrn.com/account?abstract_id=7007339"):
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                public_address(url)
+
     def test_citation_summary_preserves_identity_and_membership(self):
         record = {"summary": "Verifierad text", "evidence": "Originalets abstrakt"}
         row = {"id": "existing", "uses": [["doc", "article/#source"]]}

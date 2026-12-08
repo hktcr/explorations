@@ -116,8 +116,8 @@ test('source view keeps curated analysis separate from exact citation edges and 
  w.eval(read('natverk.js'));w.eval(read('kallor.js'));
  try{
   await new Promise(r=>setTimeout(r,35));
-  for(const doi of ['10.1002/bmb.2005.494033010419','10.1146/annurev.biochem.66.1.717']) {
-   id('sourceQuery').value=doi;id('sourceQuery').dispatchEvent(new w.Event('input'));
+  for(const term of ['Lehninger Principles of Biochemistry','10.1146/annurev.biochem.66.1.717']) {
+   id('sourceQuery').value=term;id('sourceQuery').dispatchEvent(new w.Event('input'));
    id('sourceList').querySelector('.pick-source').click();
   }
   id('viewGraph').click();

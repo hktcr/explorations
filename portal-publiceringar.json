@@ -204,6 +204,16 @@
         "kind": "published",
         "at": "2026-12-04T13:46:06+00:00",
         "commit": "c2beabd8af5199a7a22386755e72e6479d01985f"
+      },
+      {
+        "href": "djur-kloning/index.html",
+        "kind": "updated",
+        "revision": "cb8b0b4ee95af66f92a2ac94ff2c1a4b37fb6684df4c808995bccb048ee6c177"
+      },
+      {
+        "href": "djur-kloning/index.html",
+        "kind": "updated",
+        "revision": "d523721a720798e8f6063d417d7612df3cef1904103c5a7e833754c37ce703bf"
       }
     ],
     "briefing": [

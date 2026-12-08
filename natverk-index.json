@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "d28d7daac01a7dce",
+  "contentHash": "7aa86d87ce8a8f87",
   "artiklar": [
     {
       "slug": "the-long-life-of-the-olm",
@@ -240,7 +240,7 @@
       "excerpt": "A field-first journey through particles, gauge structure, renormalisation, electromagnetism, the weak and strong interactions, and gravity's unfinished quantum story.",
       "datum": "August 9, 2026",
       "lastid": "≈ 41 min read",
-      "ord": 5554,
+      "ord": 5536,
       "avsnitt": 45,
       "nyckelord": [
         "field",
@@ -259,7 +259,7 @@
       "excerpt": "Whether modern AI is intelligent, alive, agentic, or conscious, and why systemhood clarifies every question without settling any of them.",
       "datum": "August 4, 2026",
       "lastid": "≈ 43 min read",
-      "ord": 6599,
+      "ord": 6589,
       "avsnitt": 22,
       "nyckelord": [
         "system",
@@ -278,14 +278,14 @@
       "excerpt": "Cloning, parthenogenesis, and the evolutionary strategies that allow reproduction without a mate.",
       "datum": "July 2026",
       "lastid": "≈ 16 min read",
-      "ord": 2004,
+      "ord": 1996,
       "avsnitt": 7,
       "nyckelord": [
         "genetic",
         "cell",
         "cloning",
-        "verified",
         "evolutionary",
+        "verified",
         "egg"
       ]
     },

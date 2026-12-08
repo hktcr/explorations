@@ -187,6 +187,7 @@ def editorial_source_notes(entry, links):
 
 
 def build_projection(root, version):
+    stable_ids = read_manifest(root/"kallor/kallidentiteter.json")
     suffix = '' if version == 1 else '-v2'
     essay=json.loads((root/"landing-search-index.json").read_text(encoding="utf-8"))
     chrono=json.loads((root/f"kronikor-index{suffix}.json").read_text(encoding="utf-8"))
@@ -202,7 +203,8 @@ def build_projection(root, version):
         if doi: url="https://doi.org/"+quote(doi,safe="/-._;():+")
         prior_url=PUBLIC_DOI_ALIASES.get(doi) if version == 2 else None
         key=identity(citation,prior_url,"") if prior_url else identity(citation,url,doi)
-        group=groups.setdefault(key,dict(id="src-"+sha256(key.encode()).hexdigest()[:16],labels=set(),urls=set(),doi=doi,uses=[]))
+        source_id = stable_ids.get(key, "src-"+sha256(key.encode()).hexdigest()[:16])
+        group=groups.setdefault(key,dict(id=source_id,labels=set(),urls=set(),doi=doi,uses=[]))
         group["labels"].add(citation)
         if url:group["urls"].add(url)
         if note:
