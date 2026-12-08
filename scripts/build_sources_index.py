@@ -40,6 +40,8 @@ def safe_url(s):
 def identified_doi(url, citation):
     p=urlsplit(url)
     text=unquote(p.path) if p.hostname in {"doi.org","dx.doi.org"} else citation
+    if p.hostname in {"doi.org","dx.doi.org"} and re.fullmatch(r"/10\.\d{4,9}/[-._;()/:A-Z0-9+]*\[[0-9A-Z:]+\][-._;()/:A-Z0-9+]+",text,re.I):
+        return text[1:].casefold()
     found={x.casefold().rstrip(".,;:") for x in DOI.findall(text)}
     return next(iter(found)) if len(found)==1 else ""
 

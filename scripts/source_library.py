@@ -8,7 +8,7 @@ import unicodedata
 from urllib.parse import parse_qs, unquote, urlsplit
 
 TAG_ID = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
-DOI_PATH = re.compile(r"/10\.\d{4,9}/[-._;()/:a-z0-9+]+", re.I)
+DOI_PATH = re.compile(r"/10\.\d{4,9}/[-._;()/:a-z0-9+\[\]]+", re.I)
 
 # Additional public publisher paths are reviewed when a new collection needs them.
 PUBLISHER_PATHS = {
@@ -113,10 +113,19 @@ def public_address(url):
         catalogue = url in reviewed_addresses() and set(parse_qs(parts.query)) <= {"id", "ID", "uri", "p", "FIS_Nummer", "sv.target", "sokord"}
         project_report = (parts.hostname == "login.lantbruksforskning.se" and parts.path == "/sbs/projectbank/downloadPb"
                           and re.fullmatch(r"appFormId=[0-9a-f]{32}", parts.query) and url in reviewed_addresses())
-        if eric or ssrn or podcast or university_pdf or video or catalogue or project_report:
+        university_urn = (parts.hostname == "urn.kb.se" and parts.path == "/resolve"
+                          and re.fullmatch(r"urn=urn:nbn:se:[a-z]+:diva-[0-9]+", parts.query))
+        if eric or ssrn or podcast or university_pdf or video or catalogue or project_report or university_urn:
             return ""
         raise ValueError("Ogiltig publik sökparameter")
     path = unquote(parts.path)
+    if (parts.hostname == "web.archive.org" and url in reviewed_addresses() and not parts.query
+            and re.fullmatch(r"/web/[0-9]{14}/https?://[a-z0-9.-]+(?::80|:443)?/[a-zA-Z0-9_./%~+,()-]+", parts.path)
+            and not any(p in (".", "..") for p in path.split("/"))):
+        return ""
+    if (parts.hostname == "www.skolverket.se" and url in reviewed_addresses()
+            and re.fullmatch(r"/download/[0-9.a-f]+/[0-9]+/ja%CC%88mfo%CC%88relsedok_Kemi\.pdf", path)):
+        return ""
     if (any(p in (".", "..") for p in path.split("/")) or "//" in path or "%" in path
             or re.search(r"[\x00-\x1f\x7f<>@\\?#]", path)
             or (" " in path and url not in reviewed_addresses())):
