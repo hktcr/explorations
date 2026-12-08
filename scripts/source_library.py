@@ -5,7 +5,7 @@ from pathlib import Path
 import json
 import re
 import unicodedata
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
 TAG_ID = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
 DOI_PATH = re.compile(r"/10\.\d{4,9}/[-._;()/:a-z0-9+]+", re.I)
@@ -105,7 +105,13 @@ def public_address(url):
         ssrn = parts.hostname == "papers.ssrn.com" and parts.path == "/sol3/papers.cfm" and re.fullmatch(r"abstract_id=[0-9]+", parts.query)
         podcast = (parts.hostname == "podcasts.apple.com" and re.fullmatch(r"/[a-z]{2}/podcast/[a-z0-9-]+/id[0-9]+", parts.path)
                    and re.fullmatch(r"i=[0-9]+", parts.query))
-        if eric or ssrn or podcast:
+        university_pdf = (parts.hostname == "repositori.urv.cat"
+                          and re.fullmatch(r"/repositori/getDocument/RP%3A[0-9]+", parts.path)
+                          and parts.query == "ds=DocumentPrincipal&mime=application%2Fpdf")
+        video = (parts.hostname == "www.youtube.com" and parts.path == "/watch"
+                 and re.fullmatch(r"v=[A-Za-z0-9_-]{11}", parts.query))
+        catalogue = url in reviewed_addresses() and set(parse_qs(parts.query)) <= {"id", "ID", "uri", "p", "FIS_Nummer", "sv.target", "sokord"}
+        if eric or ssrn or podcast or university_pdf or video or catalogue:
             return ""
         raise ValueError("Ogiltig publik sökparameter")
     path = unquote(parts.path)

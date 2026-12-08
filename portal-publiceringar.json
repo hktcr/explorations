@@ -213,7 +213,9 @@
       {
         "href": "djur-kloning/index.html",
         "kind": "updated",
-        "revision": "d523721a720798e8f6063d417d7612df3cef1904103c5a7e833754c37ce703bf"
+        "revision": "d523721a720798e8f6063d417d7612df3cef1904103c5a7e833754c37ce703bf",
+        "at": "2026-12-08T10:09:47+00:00",
+        "commit": "9c58879e55f59637d8500c6348d1195caf5f33d6"
       }
     ],
     "briefing": [
