@@ -62,7 +62,7 @@ def strict_fields(value, keys):
 def public_label(value, limit):
     if (not isinstance(value, str) or not 1 <= len(value) <= limit or value != value.strip()
             or any(unicodedata.category(ch).startswith("C") for ch in value)
-            or re.search(r"https?:|file:|www\.|[<>@\\]", value, re.I)):
+            or re.search(r"https?:|file:|www\.|[<>\\]|@(?!#\$%)", value, re.I)):
         raise ValueError("Ogiltig publik bibliografisk text")
     return value
 
@@ -93,7 +93,29 @@ def reviewed_addresses():
     return frozenset(read_manifest(path))
 
 
+def reviewed_special_address(url):
+    if not isinstance(url, str) or url not in reviewed_addresses():
+        return False
+    parts = urlsplit(url)
+    if parts.scheme != "https" or parts.netloc != parts.hostname:
+        return False
+    if parts.hostname == "web.archive.org":
+        return bool(re.fullmatch(r"/web/[0-9]{14}(?:id_)?/https?://[a-z0-9.:-]+/[^<>@\\]*", parts.path))
+    if parts.hostname == "www.facebook.com":
+        return parts.path in ("/permalink.php", "/photo.php", "/watch/",
+                              "/ajplusenglish/videos/649208451887332/", "/greatbigstory/videos/1804907779811647/")
+    if parts.hostname == "darwin-online.org.uk":
+        return parts.path == "/content/record" and bool(re.fullmatch(r"itemID=F[0-9.]+", parts.query))
+    if parts.hostname == "flippatklassrum.se":
+        return parts.path == "/" and bool(re.fullmatch(r"page_id=[0-9]+", parts.query))
+    if parts.fragment and re.fullmatch(r"page=[1-9][0-9]{0,3}", parts.fragment):
+        return public_address(url.split("#", 1)[0]) == ""
+    return False
+
+
 def public_address(url):
+    if reviewed_special_address(url):
+        return ""
     if (not isinstance(url, str) or not 1 <= len(url) <= 1600
             or re.search(r"[\s<>@\\#]", url)):
         raise ValueError("Ogiltig eller icke-kanonisk publik källadress")

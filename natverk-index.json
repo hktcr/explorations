@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "3d63001944154fb2",
+  "contentHash": "8fececf56fafe8e3",
   "artiklar": [
     {
       "slug": "the-long-life-of-the-olm",
@@ -601,14 +601,14 @@
       "excerpt": "Molecular kinetics and culinary physics.",
       "datum": "July 27, 2026",
       "lastid": "≈ 18 min read",
-      "ord": 1308,
+      "ord": 1276,
       "avsnitt": 10,
       "nyckelord": [
         "egg",
         "protein",
         "white",
-        "thermal",
         "temperature",
+        "thermal",
         "yolk"
       ]
     },

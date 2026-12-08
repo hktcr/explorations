@@ -8,7 +8,7 @@ import re
 import unicodedata
 from urllib.parse import parse_qsl, unquote, urlencode, urlsplit, urlunsplit, quote
 
-from source_library import merge_cited_summaries, merge_library, read_manifest
+from source_library import merge_cited_summaries, merge_library, read_manifest, reviewed_special_address
 from build_chronicle_index import Read
 from build_landing_search import Node, Tree, extract
 
@@ -47,6 +47,7 @@ def identified_doi(url, citation):
 
 def identity(citation,url,doi):
     if doi: return "doi:"+doi
+    if url and "#page=" in url and reviewed_special_address(url):return "url:"+url
     p=urlsplit(url)
     if url and (p.path.strip("/") or p.query) and p.hostname not in {"doi.org","dx.doi.org"}:
         query=urlencode([(k,v) for k,v in parse_qsl(p.query,keep_blank_values=True) if not (k.startswith("utm_") or k in {"fbclid","gclid"})])
