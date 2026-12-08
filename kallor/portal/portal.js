@@ -33,13 +33,18 @@
         if (row.evidence) {
           const basis = document.createElement('p');
           basis.textContent = 'Läsunderlag: ' + row.evidence + '.';
+          const evidenceURL = row.evidenceUrl && sourceSearch.externalURL({url:row.evidenceUrl});
+          if (evidenceURL && evidenceURL !== row.url) {
+            basis.append(' ');
+            link(basis, 'Läs underlaget (' + new URL(evidenceURL).hostname + ')', evidenceURL);
+          }
           block.append(basis);
         }
       }
       const records = new Map(row.uses.map(([id, path]) => [id, path]));
       if (row.citation) {
         const ref = document.createElement('p');
-        ref.textContent = 'APA: ' + row.citation + (row.doi ? ' ' : '');
+        ref.textContent = 'Referens: ' + row.citation + (row.doi ? ' ' : '');
         if (row.doi && /^10\.\d{4,9}\/[-._;()/:a-z0-9+]+$/i.test(row.doi)) {
           const doiURL = new URL('https://doi.org/' + row.doi);
           link(ref, doiURL.href, doiURL.href);

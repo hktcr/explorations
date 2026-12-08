@@ -267,7 +267,7 @@ def build_projection(root, version):
             sources[-1]["tags"] = data["tags"]
         if data.get("summary"):
             sources[-1]["summary"] = data["summary"]
-        for field in ("citation", "evidence"):
+        for field in ("citation", "evidence", "evidenceUrl"):
             if data.get(field):
                 sources[-1][field] = data[field]
         if data.get("notes"):

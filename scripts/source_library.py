@@ -139,10 +139,10 @@ def merge_library(groups, library, taxonomy, identity):
     seen = set()
     for rec in library["sources"]:
         required = {"title", "url", "tags"}
-        optional = {"summary", "citation", "evidence"}
+        optional = {"summary", "citation", "evidence", "evidenceUrl"}
         if not isinstance(rec, dict) or not required <= rec.keys() or set(rec) - required - optional:
             raise ValueError("Oväntade eller saknade fält i källbiblioteket")
-        if "evidence" in rec and "summary" not in rec:
+        if ("evidence" in rec or "evidenceUrl" in rec) and "summary" not in rec:
             raise ValueError("Läsunderlag utan sammanfattning")
         title = public_label(rec["title"], 600)
         url = rec["url"]
@@ -161,6 +161,9 @@ def merge_library(groups, library, taxonomy, identity):
         group["urls"].add(url)
         if "summary" in rec:
             group["summary"] = public_label(rec["summary"], 600)
+        if "evidenceUrl" in rec:
+            public_address(rec["evidenceUrl"])
+            group["evidenceUrl"] = rec["evidenceUrl"]
         for field, limit in (("citation", 600), ("evidence", 160)):
             if field in rec:
                 group[field] = public_label(rec[field], limit)
@@ -175,6 +178,9 @@ def merge_cited_summaries(groups, records):
     for source_id, record in records.items():
         if source_id not in cited or "summary" in cited[source_id]:
             raise ValueError("Källan saknar citering eller har redan sammanfattning")
-        strict_fields(record, {"summary", "evidence"})
+        strict_fields(record, {"summary", "evidence", "evidenceUrl"} if "evidenceUrl" in record else {"summary", "evidence"})
+        if "evidenceUrl" in record:
+            public_address(record["evidenceUrl"])
+            cited[source_id]["evidenceUrl"] = record["evidenceUrl"]
         cited[source_id]["summary"] = public_label(record["summary"], 600)
         cited[source_id]["evidence"] = public_label(record["evidence"], 160)
