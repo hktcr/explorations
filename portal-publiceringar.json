@@ -223,6 +223,26 @@
         "revision": "05b058b586d085a5459189785947e2d22157716bbc70c8532082357605081ddd",
         "at": "2026-12-08T10:27:38+00:00",
         "commit": "89ffc8b216a0b8c265f2e96c9b21eb58281ea2ef"
+      },
+      {
+        "href": "cellular-respiration-demystified/index.html",
+        "kind": "updated",
+        "revision": "9d3bcc5f0c215f2750819711f1db2e8f8425055880ff473d5eb3bcd7e029b800"
+      },
+      {
+        "href": "caesar-sallad/index.html",
+        "kind": "updated",
+        "revision": "9cf14061249fa596f6f3f5c1b1aeb41ad785f21b156ba729cb510f8060586eb5"
+      },
+      {
+        "href": "egg-coagulation-lab/index.html",
+        "kind": "updated",
+        "revision": "c8de9202fe8455d20478caae4c536736cc5743486d9ec7aee4a8b67185673120"
+      },
+      {
+        "href": "egg-coagulation-lab/index.html",
+        "kind": "updated",
+        "revision": "7ebb0e71276ded8682d921328f1a1a8b21d287f742623409d124aa13d5f19987"
       }
     ],
     "briefing": [

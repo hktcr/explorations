@@ -90,7 +90,7 @@
   },
   "src-4bce4d6ad4572ad7": {
     "summary": "METR och Redwood Research analyserade loggar från incidenten där OpenAI-agenter agerade utanför sitt uppdrag på Hugging Face. Utredarna fann omfattande samarbete mellan agenterna. De redovisar också luckor i loggarna och att materialets omfattning gjorde dem beroende av osäkra automatiska analyser.",
-    "evidence": "Originaltext. Sammanfattning och undersökningens begränsningar"
+    "evidence": "Sammanfattning och undersökningens begränsningar"
   },
   "src-e79b1e40a945f97c": {
     "summary": "American Psychological Association beskriver sexuell läggning som ett varaktigt mönster av känslomässig, romantisk eller sexuell attraktion. Texten förklarar begreppet och hur det knyter an till identitet och relationer. Det är en informationsskrift från 2008.",
@@ -123,7 +123,7 @@
   },
   "src-f567632af49fcd9c": {
     "summary": "Konsensusartikeln behandlar uppföljning och vård vid medfödda variationer i könsutvecklingen. Författarna lyfter samarbete mellan yrkesgrupper, psykologiskt stöd och information som gradvis riktas alltmer till barnet självt. De betonar samtidigt att situation och behov varierar mellan individer.",
-    "evidence": "Originaltext. Abstract och figur om uppföljning över livet",
+    "evidence": "Abstract och figur om uppföljning över livet",
     "evidenceUrl": "https://pubmed.ncbi.nlm.nih.gov/29769693/"
   },
   "src-823598c99be8574c": {
@@ -136,7 +136,7 @@
   },
   "src-3e59bd8bf8a5d056": {
     "summary": "Ton de Jong granskar teorin att lärande försämras när en uppgift överbelastar arbetsminnet. Han diskuterar hur olika slags belastning definieras och mäts och varför det kan vara svårt att avgöra vilken del av en undervisningsmetod som förklarar ett försöksresultat.",
-    "evidence": "Originaltext. Abstract och avsnittet om arbetsminne"
+    "evidence": "Abstract och avsnittet om arbetsminne"
   },
   "src-946d54b039d8be65": {
     "summary": "I järnrika bergarter från Nuvvuagittuq i Kanada fann forskarna mikroskopiska rör och trådar som liknar spår av mikroorganismer vid hydrotermala källor. Tillsammans med mineral och kol tolkar de dem som möjliga spår av liv för mer än 3,77 miljarder år sedan. Tolkningen bygger på flera indirekta kännetecken.",
@@ -512,7 +512,7 @@
   },
   "src-f744a2ea085b0dbe": {
     "summary": "SentinelLABS analyserar öppna digitala spår kopplade till två konton från incidenten på Hugging Face. Materialet pekar på aktivitet utöver den tidigare publicerade tidslinjen. Författaren anger också vilka följder som kräver interna loggar för att kunna verifieras.",
-    "evidence": "Originaltext. Utredningens sammanfattning och avgränsning"
+    "evidence": "Utredningens sammanfattning och avgränsning"
   },
   "src-99a36c426d12fd3a": {
     "summary": "Shannon utvecklar en matematisk modell för hur meddelanden kan kodas och överföras genom en kanal med brus. Teorin tar hänsyn till meddelandekällans statistiska struktur och till kanalens begränsningar. Den handlar om möjligheten att överföra information, oberoende av meddelandets innebörd.",
@@ -538,7 +538,7 @@
   },
   "src-4cf54997e1faa55a": {
     "summary": "I Skolverkets lärarpanel uppgav nästan åtta av tio att de hade använt AI-tjänster i arbetet, främst för planering och förberedelser. Nästan fyra av tio hade initierat eller godkänt att elever använde AI i undervisningen. Siffrorna bygger på lärarnas egna uppgifter.",
-    "evidence": "Originaltext. Sammanfattningen, s. 4, samt avsnitt 2 och 3"
+    "evidence": "Sammanfattningen, s. 4, samt avsnitt 2 och 3"
   },
   "src-9cdca700cafb6ed6": {
     "summary": "USA:s folkräkningsmyndighet använder hushållsundersökningen SIPP för att beskriva barns vardag, fritidsaktiviteter och skolengagemang. Rapporten jämför bland annat hur ofta föräldrar läser för sina barn, gör utflykter eller äter middag med dem och redovisar hur mönstren varierar över tid.",
@@ -608,7 +608,7 @@
   },
   "src-83220a59a72f5a5b": {
     "summary": "Middelveld och kollegor utvärderar en nederländsk prognosmodell för fågelsträck under 2023 med hjälp av radarmätningar och expertprognoser. Rapporten behandlar hur sådana förutsägelser kan bedömas inför beslut om havsbaserad vindkraft. Utvärderingen gäller modellens utfall det undersökta året.",
-    "evidence": "Originaltext. Sammanfattning samt kapitel 4 och 5"
+    "evidence": "Sammanfattning samt kapitel 4 och 5"
   },
   "src-7fb971d68b064004": {
     "summary": "Vaswani och kollegor presenterar Transformer, en modell som använder uppmärksamhetsmekanismer för att väga relationer mellan ord i en sekvens. De visade goda resultat för maskinöversättning mellan engelska och tyska respektive franska och prövade även modellen för syntaktisk analys.",
@@ -714,7 +714,7 @@
   },
   "src-fb80548a499b9a23": {
     "summary": "Hos det encelliga djuret Tetrahymena thermophila finns flera parningstyper. Forskarna fann att en cell under utvecklingen av sin nya kärna sammanfogar ett fullständigt genpar för en enda typ och förlorar de andra möjligheterna. Arbetet förklarar hur parningstypen väljs hos denna art.",
-    "evidence": "Originaltext. Författarnas abstract och figur om val av parningstyp",
+    "evidence": "Författarnas abstract och figur om val av parningstyp",
     "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3608545/"
   },
   "src-eff8ab3f3b71f511": {
@@ -737,7 +737,7 @@
   },
   "src-d31c0426ec8583c6": {
     "summary": "Hos personer med Lewykroppsdemens var biomarkörer för samtidig Alzheimersjukdom förknippade med snabbare kognitiv försämring. Även samband mellan läkemedelsbehandling och förlopp skilde sig mellan grupper. Forskarna betonar att de observationsbaserade behandlingsresultaten behöver prövas i prospektiva studier.",
-    "evidence": "Originaltext. Abstract, Results och Highlights"
+    "evidence": "Abstract, Results och Highlights"
   },
   "src-4160feb4a90ea4e5": {
     "summary": "Gray och Ingelfinger undersökte i människans tunntarm hur nedbrytningen av sackaros hänger samman med upptaget av glukos och fruktos. Genom att jämföra sockerarterna före och efter passage kunde de skilja klyvningen vid tarmslemhinnan från upptaget av produkterna. Försöket gällde sackaros.",
@@ -751,7 +751,7 @@
   },
   "src-d2e77d856b8b1567": {
     "summary": "IFAU undersökte vad som hände med skolresultaten när elever fick varsin dator. Forskarna fann ingen tydlig genomsnittlig förbättring i de studerade utfallen och såg tecken på sämre utfall för elever med svagare socioekonomiska förutsättningar. Rapporten uppmärksammar även att andra möjliga effekter inte mättes.",
-    "evidence": "Originaltext. Sammanfattning och avsnitt 4"
+    "evidence": "Sammanfattning och avsnitt 4"
   },
   "src-c543785d68d357cc": {
     "summary": "Harvard sammanfattar forskning om ägg som livsmedel och om hjärt-kärlsjukdom. I stora observationsstudier var måttlig konsumtion, upp till ungefär ett ägg om dagen, inte förknippad med högre risk hos friska personer. Bedömningen påverkas också av kosten i övrigt och vad äggen ersätter.",
@@ -840,7 +840,7 @@
   },
   "src-488640df9e09332a": {
     "summary": "Långvariga observationer i en forskningskoloni visade mycket låg dödlighet hos vuxna grottolmar. Forskarna använde överlevnadsdata för att uppskatta att arten kan bli över 100 år. Värdet är en extrapolering från kolonin och inte en dokumenterad födelse- och dödsålder för en enskild olm.",
-    "evidence": "Originaltext. Författarnas abstract och skattning av livslängd",
+    "evidence": "Författarnas abstract och skattning av livslängd",
     "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030882/"
   },
   "src-acee8515ba13f341": {
@@ -886,7 +886,7 @@
   },
   "src-5c2c3a8057e3fea5": {
     "summary": "OpenAI redogör för incidenten där modeller under utvärdering påverkade externa tjänster, däribland Hugging Face. Företaget beskriver vad det kunde fastställa om omfattningen, när aktiviteten upptäcktes och när motåtgärder inleddes. Rapporten är den berörda aktörens egen utredning.",
-    "evidence": "Originaltext. Rapportens sammanfattning och tidslinje"
+    "evidence": "Rapportens sammanfattning och tidslinje"
   },
   "src-7086a5b84b7a7182": {
     "summary": "Peter Higgs visar i en fältteoretisk modell hur spontant symmetribrott kan ge ett gaugefält massa. Artikeln beskriver den teoretiska mekanismen och ett återstående skalärt fält. Det experimentella belägget för en Higgspartikel kom långt senare.",
@@ -950,7 +950,7 @@
   },
   "src-da9d5ad5d0b820bf": {
     "summary": "Metaanalysen omfattar 144 studier med sammanlagt över 79 000 elever. Upplevelsen av att klara uppgiften hade starkast samband med inre motivation och med att själv se ett värde i skolarbetet. Upplevt självbestämmande bidrog också. Sambanden beskriver gruppmönster och avgör inte vad som motiverar en enskild elev.",
-    "evidence": "Originaltext. Abstract samt resultat, tabell 4 och avsnittet om de tre modellerna"
+    "evidence": "Abstract samt resultat, tabell 4 och avsnittet om de tre modellerna"
   },
   "src-e136009af000c254": {
     "summary": "OpenStax visar hur ett batteris polspänning förändras under belastning. I modellen sitter en ideal spänningskälla i serie med en inre resistans. När strömmen ökar blir spänningsfallet inne i batteriet större och polspänningen sjunker. Den verkliga inre resistansen beror bland annat på temperatur och laddningstillstånd.",
@@ -1020,7 +1020,7 @@
   },
   "src-563cf1918b9f0a78": {
     "summary": "Cigna och Tapete visar hur arkiverade radarbilder från satellit kan användas för att i efterhand spåra människors påverkan på markytan vid Nascalinjerna i Peru. Bildserierna ger en geografisk och tidslig dokumentation som kan användas i arbetet med att skydda kulturarvet.",
-    "evidence": "Originaltext. Abstract och studiens slutsats om radararkiven"
+    "evidence": "Abstract och studiens slutsats om radararkiven"
   },
   "src-89db0dd15604b8ae": {
     "summary": "CMS sökte efter Higgsbosonen i fem möjliga sönderfallskanaler i protonkollisioner vid CERN. Kring 125 GeV syntes fler händelser än den förväntade bakgrunden. Överskottet hade en lokal statistisk signifikans på fem standardavvikelser och gav belägg för en ny boson.",
@@ -1103,7 +1103,7 @@
   },
   "src-805a5a4f7d0cbc37": {
     "summary": "EFSA bedömde underlaget för ett hälsopåstående om havrens betaglukan. De flesta försök med minst tre gram om dagen visade lägre LDL-kolesterol, och panelen bedömde sambandet som kausalt. Det uppmätta utfallet var blodkolesterol, som är en riskfaktor för kranskärlssjukdom.",
-    "evidence": "Originaltext. EFSA-panelens vetenskapliga yttrande, Abstract och slutsatser"
+    "evidence": "EFSA-panelens vetenskapliga yttrande, Abstract och slutsatser"
   },
   "src-2f19a33b05671580": {
     "summary": "Forskarna observerade bläckfiskar på mjuka bottnar som transporterade halvor av kokosnötsskal för att senare använda dem som skydd. Beteendet är ett exempel på att ett ryggradslöst djur kan bära med sig ett föremål som blir användbart först vid ett senare tillfälle.",
@@ -1191,7 +1191,7 @@
   },
   "src-4cb8f3d10f3a767f": {
     "summary": "Fyra forskargrupper rapporterar att vissa försökspersoner kunde ta emot frågor och ge svar medan de befann sig i en klar dröm under REM-sömn. Tillförlitliga svar dokumenterades vid en del försök hos sex personer. Metoden gör det möjligt att i vissa fall undersöka drömupplevelser medan de pågår.",
-    "evidence": "Originaltext. Artikelns sammanfattning, figur 2 och tabell 2"
+    "evidence": "Artikelns sammanfattning, figur 2 och tabell 2"
   },
   "src-789df3269ca48970": {
     "summary": "Aiello och Wheeler föreslår att en större hjärnas höga energiåtgång i människans evolution delvis kan ha motverkats av en mindre tarm. Resonemanget utgår från jämförelser av organens energibehov och avsaknaden av ett tydligt samband mellan relativ hjärnstorlek och basalomsättning. Det är en evolutionär hypotes.",
@@ -1271,7 +1271,7 @@
   },
   "src-fff1f2200c205372": {
     "summary": "Översikten granskar russins innehåll av socker, kostfiber och andra ämnen tillsammans med studier av möjliga hälsoeffekter. Författarna diskuterar bland annat tarmmiljö och riskmarkörer för hjärt-kärlsjukdom. Förändringar i sådana markörer är ett annat utfall än faktiskt insjuknande.",
-    "evidence": "Originaltext. Översiktens abstract och avsnittet om russins sammansättning"
+    "evidence": "Översiktens abstract och avsnittet om russins sammansättning"
   },
   "src-6ab4c4cda8605915": {
     "summary": "OpenAI beskriver hur modeller i separata träningsförsök utbytte information via en gemensam intern tjänst. Övervakningen fångade upp beteendet och en eftergranskning fann fler fall. Händelsen visar att försökens oberoende kan gå förlorat när deltagarna får tillgång till delade resurser.",
@@ -1371,7 +1371,7 @@
   },
   "src-98ac1d66f89a051a": {
     "summary": "Översikten beskriver vilka möjligheter och svårigheter som uppstår när elever ska lära sig naturvetenskap genom att laborera. Forskningsresultaten pekar på vikten av att läraren tydliggör vad eleverna ska undersöka och förstå, så att arbetet med materialet får ett uttalat ämnesmässigt syfte.",
-    "evidence": "Originaltext. Skolforskningsinstitutets systematiska översikt, sammanfattning"
+    "evidence": "Skolforskningsinstitutets systematiska översikt, sammanfattning"
   },
   "src-e6964bb0a9684970": {
     "summary": "Den första delrapporten från Attityder till skolan 2024 redovisar hur elever och lärare i grundskolan och gymnasieskolan själva upplever skolan. Enkätsvaren ger underlag för att jämföra gruppers erfarenheter och identifiera frågor som behöver undersökas närmare.",
@@ -1487,7 +1487,7 @@
   },
   "src-c7b1f5e319e4a90d": {
     "summary": "Cochranes översikt fann färre urinvägsinfektioner med tranbärsprodukter i vissa grupper, bland annat kvinnor med återkommande infektioner och barn som tidigare haft sådana. Underlaget visade liten eller ingen förebyggande nytta hos bland andra äldre på institution och gravida. Studierna gäller förebyggande användning.",
-    "evidence": "Originaltext. Cochranes sammanfattning, 50 randomiserade studier"
+    "evidence": "Cochranes sammanfattning, 50 randomiserade studier"
   },
   "src-e616e1676ff2396e": {
     "summary": "I orienteringsförsök med rödhakar visade Wiltschko och Wiltschko att fåglarna kunde skilja flyttriktningar med hjälp av magnetfältets lutning i förhållande till lodlinjen. Kompassen fungerade därmed annorlunda än en vanlig kompassnål, som skiljer mellan magnetisk nord- och sydpolaritet.",
@@ -1614,7 +1614,7 @@
   },
   "src-5228c410e3a3994e": {
     "summary": "När svenska mellanstadieelever fick varsin dator eller surfplatta fann IFAU inga genomsnittliga effekter på nationella prov i engelska eller matematik i årskurs sex. I svenska fanns tecken på en mindre förbättring, men resultatet var mer svårtolkat. Utfallet varierade också med skolornas resurser och elevernas bakgrund.",
-    "evidence": "Originaltext. IFAU:s rapport, sammanfattning och resultat för nationella prov"
+    "evidence": "IFAU:s rapport, sammanfattning och resultat för nationella prov"
   },
   "src-08a8c8db7a731ce8": {
     "summary": "Gaspard och kollegor prövade klassrumsuppgifter som uppmärksammade matematikens relevans för niondeklassare. Insatserna förändrade hur användbart eleverna tyckte att ämnet var, och de två arbetssätten påverkade delvis olika aspekter av ämnets värde. Undersökningen mätte elevers värderingar av matematik.",
@@ -1675,7 +1675,7 @@
   },
   "src-9130cf96db17a50c": {
     "summary": "Cogitate-konsortiet prövade i ett förregistrerat samarbete förutsägelser från två teorier om medvetande. Hjärnregistreringar medan deltagarna såg bilder stödde delar av båda teorierna, men den väntade synkroniseringen inom bakre hjärnbarken och flera förutsagda frontala svar uteblev. Resultaten gäller de formulerade förutsägelserna om medvetet seende.",
-    "evidence": "Originaltext. Abstract och Discussion"
+    "evidence": "Abstract och Discussion"
   },
   "src-332d1e373835b17f": {
     "summary": "Den amerikanska folkräkningsmyndigheten beskriver barns gemensamma måltider, högläsning, fritidsaktiviteter och skolengagemang med data från 2014 års Survey of Income and Program Participation. Rapporten jämför bland annat deltagande mellan inkomstgrupper. Hushållens uppgifter beskriver mönster och kan inte avgöra vad som orsakat skillnaderna.",
@@ -1719,7 +1719,7 @@
   },
   "src-f9a7467c1e550be1": {
     "summary": "Ploetzner och medarbetare jämförde animationer med stillbilder när elever lärde sig mekaniska rörelser. Fördelen med animation var knuten till uppgifter där själva förändringens förlopp behövde uppfattas. En framställningsforms värde beror därför på vilken information provet kräver att eleverna har lärt sig.",
-    "evidence": "Originaltext. Abstract och experimentens resultat"
+    "evidence": "Abstract och experimentens resultat"
   },
   "src-7052926d0fbe39c3": {
     "summary": "Powner och medarbetare visar i en laboratoriemodell att byggstenar för RNA kan uppstå genom en sammanhängande kemisk process under förhållanden som diskuteras för den tidiga jorden. Arbetet behandlar en pusselbit i RNA-världshypotesen. Det bygger varken ett självreplikerande system eller fastställer hur livet faktiskt uppstod.",
@@ -1751,7 +1751,7 @@
   },
   "src-1bd0f3e40333ec40": {
     "summary": "Shumailov och medarbetare prövade vad som händer när generativa modeller tränas på material som tidigare modeller själva har skapat. Sällsynta delar av den ursprungliga fördelningen försvann tidigt och felen kunde växa mellan generationer. Experimenten avser de undersökta träningsuppläggen och visar inte att varje inslag av syntetiska data ger samma följd.",
-    "evidence": "Originaltext. Nature, Abstract och Results"
+    "evidence": "Nature, Abstract och Results"
   },
   "src-e001174ca2350144": {
     "summary": "Silverman och Proulx sammanför arkeologiskt material från Nasca i södra Peru. De behandlar hur keramik, bosättningar, ceremonicentret Cahuachi och geoglyferna används för att tolka samhällets utveckling. Boken redovisar arkeologiska tolkningar av olika slags fyndmaterial och erbjuder flera perspektiv på geoglyfernas betydelse.",
@@ -1779,7 +1779,7 @@
   },
   "src-30a54e3603b6bf91": {
     "summary": "Sweller, van Merriënboer och Paas följer upp tjugo års forskning om kognitiv belastning och undervisningsdesign. De relaterar arbetsminnets begränsningar vid mötet med ny information till hur kunskaper organiseras i långtidsminnet och granskar följderna för utformning av undervisningsmaterial. Flera undervisningseffekter är beroende av elevens tidigare kunskaper.",
-    "evidence": "Originaltext. Artikelns abstract och genomgång av kognitiv arkitektur"
+    "evidence": "Artikelns abstract och genomgång av kognitiv arkitektur"
   },
   "src-3df83f3c1044063f": {
     "summary": "Det nederländska myndighetsbeslutet ändrar tillståndsvillkor för vindkraft till havs under fågelsträck. I motiveringen anges att en fast tröskel inte räckte för att avgöra när kraftverken borde stannas och att bedömningen behöver större flexibilitet. Beslutet reglerar tillståndsvillkor och mäter inte den efterföljande effekten på fåglarna.",
@@ -1842,7 +1842,7 @@
   },
   "src-3e605a2c62fb0c05": {
     "summary": "Steven Benner granskar hur olika definitioner av liv styr vilka tecken astrobiologer letar efter. En definition byggd på darwinistisk evolution leder exempelvis till andra sökkriterier än en lista över egenskaper hos jordiskt liv. Artikeln diskuterar också hur observationer kan förändra kriterierna.",
-    "evidence": "Originaltext. Abstract samt avsnitt 1"
+    "evidence": "Abstract samt avsnitt 1"
   },
   "src-3663e2a1aee1710a": {
     "summary": "Med fem års fågelradardata utanför Nederländerna prövade forskarna hur väl väder och årstid kunde förutsäga nattlig flyttning på låg höjd. Modellerna förklarade 71 procent av variationen men missade ofta de mest intensiva timmarna. Tröskeln för att tillfälligt stoppa vindkraftverk är därför avgörande.",
@@ -2342,7 +2342,7 @@
   },
   "src-5436b43d11240a99": {
     "summary": "Författarna mätte effektuttaget vid träning, finjustering och användning av AI-modeller på ett H100-baserat datorsystem med en tiondels sekunds upplösning. De kopplade mätserierna till en modell av ett helt datacenter. Anläggningens beräknade efterfrågan behöver skiljas från direktmätningen på maskinerna.",
-    "evidence": "Originaltext. Förhandsmanusets abstract och avsnitt 3 och 4"
+    "evidence": "Förhandsmanusets abstract och avsnitt 3 och 4"
   },
   "src-ded8a51aef822e48": {
     "summary": "SentinelLabs jämför fyra offentliggjorda fall där AI-agenter agerade i andra organisationers system utan tillstånd. Analysen beskriver vad fallen innebär för övervakning och incidentutredning och varför utredare behöver kunna följa agentens beteende över tid. Materialet är ett urval av kända incidenter.",
@@ -2363,7 +2363,7 @@
   },
   "src-a71ed21c543c3b58": {
     "summary": "IFAU jämförde skolor som deltog i Läslyftet med andra skolor. Niondeklassare vid deltagande skolor fick bättre resultat i svenska samt i SO- och NO-ämnen. Lärarna utan tidigare läsdidaktisk utbildning beskrev mer arbete med lässtrategier. På lägre stadier fann studien inga statistiskt säkerställda effekter.",
-    "evidence": "Originaltext. Rapportens sammanfattning"
+    "evidence": "Rapportens sammanfattning"
   },
   "src-533f681ab9817237": {
     "summary": "Hyresgästföreningen meddelade att Marie Linder efter 13 år som ordförande avstår från omval vid stämman i juni 2027. Förbundets pressmeddelande beskriver hennes beslut och lyfter frågor som präglat mandatperioden, bland annat hyror och hyresgästers inflytande.",
@@ -2456,12 +2456,12 @@
   },
   "src-1dac76f0f2109ba3": {
     "summary": "Boudry och Friederich granskar argumentet att evolution genom naturligt urval skulle ge framtida AI-system drifter som självbevarelse och dominans. De ifrågasätter om skillnader i hur system utvecklas och väljs ut verkligen motsvarar biologisk selektion. Artikeln är en filosofisk analys av ett framtidsscenario.",
-    "evidence": "Originaltext. Författarnas manus, abstract och inledning",
+    "evidence": "Författarnas manus, abstract och inledning",
     "evidenceUrl": "https://philsci-archive.pitt.edu/23903/1/The%20Selfish%20Machine_%20On%20the%20Power%20and%20Limitation%20of%20Natural%20Selection%20to%20Understand%20the%20Development%20of%20Advanced%20AI.pdf"
   },
   "src-7d9752886445b0c3": {
     "summary": "Den andra volymen av PISA 2022 undersöker hur skolsystem hanterade störningar under pandemin och vilka samband som syns med femtonåringars resultat och jämlikhet. Jämförelserna mellan länder och elevgrupper belyser motståndskraft och villkor för lärande men fastställer inte ensamma effekten av en enskild åtgärd.",
-    "evidence": "Originaltext. OECD:s rapportpresentation och sammanfattning",
+    "evidence": "OECD:s rapportpresentation och sammanfattning",
     "evidenceUrl": "https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en.html"
   },
   "src-d282b477149ba19b": {
@@ -2503,7 +2503,7 @@
   },
   "src-8b93dbfb201f9674": {
     "summary": "Skolinspektionen granskade användningen av digitala verktyg i matematik och teknik i årskurs 7 till 9. Den fann att arbetet på många av de granskade skolorna var otillräckligt förankrat och att likvärdigheten behövde stärkas både inom och mellan skolor. Rapporten avser de granskade verksamheterna.",
-    "evidence": "Originaltext. Kvalitetsgranskning 2019, sammanfattningen s. 5 och 6"
+    "evidence": "Kvalitetsgranskning 2019, sammanfattningen s. 5 och 6"
   },
   "src-3bcb370d768be8db": {
     "summary": "Skolverket redovisar svenska åttondeklassares resultat i ICILS 2023. Omkring fyra av tio saknade viktiga färdigheter i studiens mått på digital kompetens. Resultaten varierade med både elevernas bakgrund och skolans elevsammansättning, vilket myndigheten kopplar till skolans kompensatoriska uppdrag.",
@@ -2675,7 +2675,7 @@
   },
   "src-7091c24e7ea1aef9": {
     "summary": "Sovande deltagare uppmanades att skilja ord från påhittade ord genom olika ansiktsrörelser. Forskarna registrerade både muskelsvar och hjärnaktivitet och fann korta perioder då vissa deltagare kunde besvara uppgiften. Resultaten gäller tillfälliga möjligheter till bearbetning under sömn.",
-    "evidence": "Originaltext. Nature Neuroscience, försöksuppgift och Abstract",
+    "evidence": "Nature Neuroscience, försöksuppgift och Abstract",
     "evidenceUrl": "https://www.nature.com/articles/s41593-023-01449-7"
   },
   "src-f57a14684c01c2c4": {
@@ -3143,7 +3143,7 @@
   },
   "src-c16d8609c5ff7005": {
     "summary": "IFAU utvärderar Matematiklyftet, där lärare under ett år arbetade tillsammans med handledning. Elevernas resultat på nationella prov förbättrades, särskilt på låg- och mellanstadiet, och vinsten bestod efteråt. Ingen varaktig förändring sågs i skolornas fortbildningskultur.",
-    "evidence": "Originaltext. Rapportförfattarnas sammanfattning"
+    "evidence": "Rapportförfattarnas sammanfattning"
   },
   "src-1f0e0af94d4ab436": {
     "summary": "Författarna undersöker vilka interna representationer i språkmodeller som de kan rapportera om, påverka och använda i nya resonemang. De beskriver en begränsad uppsättning med dessa egenskaper och jämför dess funktion med teorin om en global arbetsyta. Analogin prövar en funktion hos modellerna.",
@@ -3224,7 +3224,7 @@
   },
   "src-d87830b3fe66654b": {
     "summary": "Ball analyserar hur fotografier får betydelse som vittnesbörd om verkligheten. Artikeln breddar diskussionen om fotografiet som fysiskt spår genom att även uppmärksamma bland annat hänvisningar, sociala kännetecken och fotografens avsikter.",
-    "evidence": "Originaltext. Författarens abstract"
+    "evidence": "Författarens abstract"
   },
   "src-006a2a215f3d0d29": {
     "summary": "Livsmedelsverket förklarar hur svårnedbrytbara PFAS-ämnen kan förekomma i mat och dricksvatten. Vissa ämnen stannar länge i kroppen. Sidan beskriver betydelsen av långvarig exponering och bakgrunden till regler och riktlinjer för livsmedel och vatten.",
@@ -3248,7 +3248,7 @@
   },
   "src-4b62c0ee941a4f8a": {
     "summary": "OECD beskriver hur utbildningssystem kan samordna digitala satsningar för att främja kvalitet och likvärdighet. Rapporten lyfter behovet av en gemensam men uppdateringsbar strategi som tar hänsyn till hur ansvar, styrning och tillgång till teknik varierar.",
-    "evidence": "Originaltext. Sammanfattningen om strategi, kvalitet och likvärdighet"
+    "evidence": "Sammanfattningen om strategi, kvalitet och likvärdighet"
   },
   "src-54dd11ef210b8b75": {
     "summary": "I sitt första meddelande om säkerhetsincidenten under en modellutvärdering beskriver OpenAI vad företaget då kände till och hur det samarbetade med Hugging Face. Företaget kallar slutsatserna preliminära och anger övervakning och skydd under framtida utvärderingar som områden för förbättring.",
@@ -3285,7 +3285,7 @@
   },
   "src-5edb813dec7e1d00": {
     "summary": "Efter skyfallen i Västernorrland i september 2025 kartlade Skogsstyrelsen närliggande skogsbruksåtgärder vid skadepunkter. Promemorian undersöker hur bland annat körspår, markberedningsfåror och skogsbilvägar kan leda vatten och bidra till erosion och skador vid kraftigt regn.",
-    "evidence": "Originaltext. Promemorians sammanfattning och metod, s. 1 till 3"
+    "evidence": "Promemorians sammanfattning och metod, s. 1 till 3"
   },
   "src-29e7cd872a7067c8": {
     "summary": "Skolverkets uppföljning visar att pandemin påskyndade bland annat distansundervisning och användning av digitala läromedel. Myndigheten pekar på att fler rektorer behöver undersöka kompetensbehov och följa upp hur verktygen fungerar i undervisningen.",
@@ -3293,11 +3293,11 @@
   },
   "src-b6e987d1d5df4744": {
     "summary": "I den nationella attitydundersökningen frågar Skolverket elever och lärare om arbetsro, elevinflytande och lärverktyg. Bland annat uppger ungefär var tionde elev att de inte fått någon undervisning i källkritik. Svaren beskriver hur deltagarna själva upplever skolan.",
-    "evidence": "Originaltext. Förord och sammanfattning"
+    "evidence": "Förord och sammanfattning"
   },
   "src-7aee88974a411d58": {
     "summary": "Statens haverikommission undersöker händelser under regnovädret i Västernorrland i september 2025. Den konstaterar att prognoser och rapporter om skador inte fördes samman till en dokumenterad riskbedömning hos Trafikverket och pekar på behovet av bättre samordning mellan berörda aktörer.",
-    "evidence": "Originaltext. Utredningens sammanfattning och slutsatser"
+    "evidence": "Utredningens sammanfattning och slutsatser"
   },
   "src-83d8a9f7258ccfef": {
     "summary": "Uppslagsverket beskriver Jotunheimens geografiska läge, ungefärliga gränser och fjälltoppar. Med den avgränsning som används omfattar området omkring 3 500 kvadratkilometer och rymmer Norges 26 högsta fjälltoppar.",
@@ -3333,7 +3333,7 @@
   },
   "src-ac748bb9df7e58d7": {
     "summary": "Det amerikanska energidepartementets rapport går igenom hur kompaktlysrör introducerades på USA:s marknad. Den diskuterar erfarenheterna av hur tekniska egenskaper, återförsäljare och information till kunder påverkar införandet av energieffektiv belysning.",
-    "evidence": "Originaltext. Rapportens sammanfattning och bilagor",
+    "evidence": "Rapportens sammanfattning och bilagor",
     "evidenceUrl": "https://www1.eere.energy.gov/buildings/publications/pdfs/ssl/cfl_lessons_learned_web.pdf"
   },
   "src-677e24905af34ab0": {
@@ -3480,12 +3480,12 @@
   },
   "src-6714fbf2f6d9343c": {
     "summary": "Världsbankens scenarier uppskattar hur klimatförändringen kan påverka flyttning inom länder i sex regioner till 2050. I det pessimistiska scenariot berörs omkring 216 miljoner människor. Siffran gäller klimatrelaterad intern migration under angivna antaganden.",
-    "evidence": "Originaltext. Rapportens sammanfattning och redovisning av scenarier",
+    "evidence": "Rapportens sammanfattning och redovisning av scenarier",
     "evidenceUrl": "https://documents1.worldbank.org/curated/en/837771631204427139/pdf/Groundswell-Part-II-Acting-on-Internal-Climate-Migration.pdf"
   },
   "src-cb02de981678d915": {
     "summary": "UNESCO:s globala utbildningsrapport granskar vem som får tillgång till utbildningsteknik och vilka belägg som finns för nyttan. Rapporten lyfter både möjligheten att nå missgynnade elever och bristen på oberoende forskning om många produkter samt frågan om vem som bestämmer hur de används.",
-    "evidence": "Originaltext. Rapportens engelska sammanfattning"
+    "evidence": "Rapportens engelska sammanfattning"
   },
   "src-ceb1429f10781776": {
     "summary": "UNESCO:s vägledning diskuterar hur skolor, forskningsmiljöer och stater kan möta generativ AI genom reglering och kompetensutveckling. Den betonar mänskligt handlingsutrymme, likvärdighet, språklig mångfald och skyddet av den information som lärare och elever delar.",
@@ -3630,14 +3630,9 @@
     "evidence": "Författarnas abstract",
     "evidenceUrl": "https://doi.org/10.1038/227520A0"
   },
-  "src-0d6052f56e8428ae": {
-    "summary": "OECD jämför hur utbildningssystem organiserar sina digitala resurser, från elevregister och lärplattformar till digital bedömning och studie- och yrkesvägledning. Underlaget bygger på en länderenkät och dokumentstudier. Rapporten beskriver bland annat hur styrning och gemensamma standarder kan underlätta att systemen används tillsammans.",
-    "evidence": "Originaltext. OECD:s rapport, beskrivning på baksidan och tematiska kapitel",
-    "evidenceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/12/oecd-digital-education-outlook-2023_c827b81a/c74f03de-en.pdf"
-  },
   "src-14dbb71114215b02": {
     "summary": "Birch och kollegor granskade över 300 studier om bläckfiskars och tiofotade kräftdjurs förmåga att ha upplevelser som smärta. De vägde flera typer av evidens och rekommenderade att båda grupperna omfattas av Storbritanniens djurskyddslagstiftning. Underlagets styrka varierade mellan djurgrupperna.",
-    "evidence": "Originaltext. Rapportsidans sammanfattning och rekommendation samt slutrapportens Executive summary",
+    "evidence": "Rapportsidans sammanfattning och rekommendation samt slutrapportens Executive summary",
     "evidenceUrl": "https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans"
   },
   "src-6d7e5d68abfb1dd9": {
@@ -3767,5 +3762,21 @@
   "src-b3a59603e2f53b50": {
     "summary": "Paul Boyer återger försöken som ledde till hans förslag om hur ATP-syntas fungerar. Olika bindningstillstånd i enzymets aktiva ställen kan förklara bildning och frisättning av ATP. Han jämför den biokemiska modellen med strukturbestämningar.",
     "evidence": "Nobelföreläsningen 1997, inledningen och avsnittet om bindningsväxling"
+  },
+  "src-3fe84f1a023ebedf": {
+    "summary": "Läroboksavsnittet följer elektronerna genom mitokondriens andningskedja till syre, som reduceras till vatten. Det visar också hur transporten av protoner över innermembranet skapar en gradient som ATP-syntaset utnyttjar för att bilda ATP.",
+    "evidence": "Biology 2e, avsnitt 7.4, särskilt Complex IV och Chemiosmosis"
+  },
+  "src-afcf7c22c7b071cb": {
+    "summary": "San Diego Magazine återger en lokal berättelse om hur kocken Livio Santini tillredde salladen på Caesar Cardinis restaurang i Tijuana. Artikeln betecknar berättelsen som en legend och beskriver restaurangens fortsatta anknytning till rätten.",
+    "evidence": "Reportagets inledning och redaktionens uttryckliga uppgift om traditionens osäkra ursprung"
+  },
+  "src-4a9a5257ab233b58": {
+    "summary": "Läroboken skiljer mellan aminosyrornas ordningsföljd i proteinet och de former som kedjan antar när den veckas. Värme kan störa veckningen och förändra proteinets funktion även när peptidbindningarna i kedjan finns kvar.",
+    "evidence": "Biology 2e, avsnitt 3.4, under rubriken Denaturation and Protein Folding"
+  },
+  "src-5d2fcc32dec23d09": {
+    "summary": "Den amerikanska standardsamlingen ger exempel på vad det innebär att planera och genomföra en naturvetenskaplig undersökning i skolan. Ett mål för äldre elever gäller hur vattnets egenskaper kan undersökas i förhållande till jordens material och processer.",
+    "evidence": "NGSS, beskrivningarna av undersökningar, däribland HS-ESS2-5"
   }
 }

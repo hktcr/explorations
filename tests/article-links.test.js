@@ -4,17 +4,18 @@ const { spawnSync } = require('node:child_process');
 const path = require('node:path');
 const cwd = path.join(__dirname, '..');
 
-test('alla publicerade fragment och ID kontrolleras; endast dokumenterad EXP8-skuld tolereras', () => {
+test('alla publicerade fragment och ID kontrolleras mot kända mål', () => {
   const result = spawnSync('python3', ['scripts/audit_article_links.py', '--check-baseline'], {cwd, encoding: 'utf8'});
   assert.equal(result.status, 0, result.stdout + result.stderr);
-  assert.match(result.stdout, /WARNING: two known EXP8 source targets remain unresolved/);
+  assert.match(result.stdout, /All local article fragments resolve/);
 });
 
-test('strikt länkkontroll fortsätter vara röd tills EXP8-källorna faktiskt återställts', () => {
+test('strikt länkkontroll hittar båda återställda källorna', () => {
   const result = spawnSync('python3', ['scripts/audit_article_links.py'], {cwd, encoding: 'utf8'});
-  assert.equal(result.status, 1);
-  assert.match(result.stdout, /"target": "src-14"/);
-  assert.match(result.stdout, /"target": "src-15"/);
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+  const audit = JSON.parse(result.stdout);
+  assert.deepEqual(audit.missingFragments, []);
+  assert.deepEqual(audit.duplicateIds, []);
 });
 
 test('fragmentkontrollen upptäcker nya fel, dubbletter och avkodar URL-fragment', () => {

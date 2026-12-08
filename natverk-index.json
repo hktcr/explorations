@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "03f20c4af1456bc2",
+  "contentHash": "3d63001944154fb2",
   "artiklar": [
     {
       "slug": "the-long-life-of-the-olm",
@@ -582,7 +582,7 @@
       "excerpt": "The history of Caesar salad.",
       "datum": "July 27, 2026",
       "lastid": "≈ 10 min read",
-      "ord": 855,
+      "ord": 833,
       "avsnitt": 7,
       "nyckelord": [
         "caesar",
@@ -601,15 +601,15 @@
       "excerpt": "Molecular kinetics and culinary physics.",
       "datum": "July 27, 2026",
       "lastid": "≈ 18 min read",
-      "ord": 1335,
+      "ord": 1308,
       "avsnitt": 10,
       "nyckelord": [
         "egg",
-        "white",
         "protein",
+        "white",
         "thermal",
         "temperature",
-        "water"
+        "yolk"
       ]
     },
     {

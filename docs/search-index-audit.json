@@ -511,8 +511,8 @@
       "slug": "egg-coagulation-lab",
       "bodyBlocks": 35,
       "headings": 10,
-      "referenceTitleLines": 13,
-      "authoredReferenceTitleLines": 13,
+      "referenceTitleLines": 15,
+      "authoredReferenceTitleLines": 15,
       "enrichedReferenceTitles": [],
       "unresolvedTitles": []
     },
@@ -581,8 +581,8 @@
     }
   ],
   "totalArticles": 39,
-  "totalReferenceTitleLines": 724,
-  "totalAuthoredReferenceTitleLines": 718,
+  "totalReferenceTitleLines": 726,
+  "totalAuthoredReferenceTitleLines": 720,
   "totalEnrichedReferenceTitleRows": 6,
   "externalRequests": 0,
   "externalRequestsScope": "Offline index generation only; prior metadata lookups are attributed in reference-title-enrichment.json."

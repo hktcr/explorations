@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Check local fragments and duplicate IDs; report known source debt explicitly.
-
-Default mode fails on every issue. --check-baseline permits only the two documented
-pre-existing EXP8 missing targets, not a claim that its bibliography is repaired.
-"""
+"""Check local fragments and duplicate IDs against the published articles."""
 import argparse
 from collections import Counter
 from html.parser import HTMLParser
@@ -12,10 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-KNOWN_MISSING = [
-    {"path": "egg-coagulation-lab/index.html", "target": "src-14"},
-    {"path": "egg-coagulation-lab/index.html", "target": "src-15"},
-]
+KNOWN_MISSING = []
 
 
 class Links(HTMLParser):
@@ -69,7 +62,7 @@ if __name__ == "__main__":
     print(json.dumps(result, indent=2, ensure_ascii=False))
     if args.check_baseline:
         if result["missingFragments"] == KNOWN_MISSING and not result["duplicateIds"]:
-            print("WARNING: two known EXP8 source targets remain unresolved; no new fragment/ID defects.")
+            print("All local article fragments resolve, with no duplicate IDs.")
         else:
             raise SystemExit("Fragment debt changed: review the findings and update the documented baseline explicitly.")
     elif result["missingFragments"] or result["duplicateIds"]:

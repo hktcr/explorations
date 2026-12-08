@@ -79,7 +79,7 @@ test('all five unlinked book/thesis title lines and both Caesar titles are index
  ['digital-biome','src-8','An Introduction to Cybernetics'],
  ['digital-biome','src-11','Technopoly: The Surrender of Culture to Technology'],
  ['krebs-cycle','src-1','Power, Sex, Suicide: Mitochondria and the Meaning of Life'],
- ['caesar-sallad','src-1','The Disputable History of the Caesar Salad'],
+ ['caesar-sallad','src-1','The Caesar Salad Turns 92'],
  ['caesar-sallad','src-2','Caesar Cardini & The Origin of the Caesar Salad']])assert.ok(data.articles.find(a=>a.slug===slug).references.find(r=>r.anchor===anchor)?.title.includes(title),slug+' '+anchor);
 });
 test('generic PDF fallback excludes unclassed annotation paragraphs and source quotations',()=>{
