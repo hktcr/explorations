@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "8fececf56fafe8e3",
+  "contentHash": "54908eea55750c76",
   "artiklar": [
     {
       "slug": "the-long-life-of-the-olm",
@@ -487,15 +487,15 @@
       "excerpt": "How generative AI is reshaping human learning.",
       "datum": "July 29, 2026",
       "lastid": "≈ 22 min read",
-      "ord": 1674,
+      "ord": 1510,
       "avsnitt": 7,
       "nyckelord": [
         "students",
         "cognitive",
-        "student",
-        "human",
         "learning",
-        "generative"
+        "practice",
+        "student",
+        "group"
       ]
     },
     {
@@ -677,15 +677,15 @@
       "excerpt": "How radar revealed Arctic migration.",
       "datum": "July 24, 2026",
       "lastid": "≈ 8 min read",
-      "ord": 1489,
+      "ord": 1480,
       "avsnitt": 9,
       "nyckelord": [
         "radar",
         "birds",
         "but",
-        "over",
         "air",
-        "meters"
+        "meters",
+        "bird"
       ]
     },
     {

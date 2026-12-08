@@ -106,6 +106,8 @@ def reviewed_special_address(url):
                               "/ajplusenglish/videos/649208451887332/", "/greatbigstory/videos/1804907779811647/")
     if parts.hostname == "darwin-online.org.uk":
         return parts.path == "/content/record" and bool(re.fullmatch(r"itemID=F[0-9.]+", parts.query))
+    if parts.hostname == "ardea.nou.nu":
+        return parts.path == "/ardea_show_abstract.php" and bool(re.fullmatch(r"lang=uk&nr=[0-9]+", parts.query))
     if parts.hostname == "flippatklassrum.se":
         return parts.path == "/" and bool(re.fullmatch(r"page_id=[0-9]+", parts.query))
     if parts.fragment and re.fullmatch(r"page=[1-9][0-9]{0,3}", parts.fragment):

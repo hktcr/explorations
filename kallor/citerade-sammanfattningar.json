@@ -2775,8 +2775,8 @@
     "evidenceUrl": "https://doi.org/10.1207/S1532690XCI0804_2"
   },
   "src-1620b3091c0185fd": {
-    "summary": "I en metaanalys av 33 randomiserade studier var läsförståelsen i genomsnitt något bättre på papper än på skärm. Skillnaden syntes för sakprosa men var nära noll för berättande texter. Lästiden skilde sig inte tillförlitligt mellan medierna.",
-    "evidence": "Författarnas abstract"
+    "summary": "Clinton sammanställer kontrollerade jämförelser av läsning på papper och skärm. Översikten undersöker läsförståelse, lästid och hur väl läsare bedömer sin egen prestation. En genomsnittlig fördel för papper i förståelsetest behöver läsas tillsammans med skillnader mellan texter och studiesituationer.",
+    "evidence": "PDF, artikelns abstract och jämförelsen av läsmedium"
   },
   "src-5f5b1ea60891dcd9": {
     "summary": "Försök med fisken Menidia menidia visar att såväl arvsanlag som temperatur under en viss period av larvutvecklingen kan påverka avkommans könsfördelning. Kullar från olika honor skilde sig åt i hur starkt de reagerade på temperaturen.",
@@ -3751,6 +3751,19 @@
     "evidence": "Talks at Googles egen programbeskrivning den 30 juli 2026, på inspelningens sida",
     "evidenceUrl": "https://www.youtube.com/watch?v=43FZtdF2RcY"
   },
+  "src-0879056361e5e46f": {
+    "summary": "Cecilia Nilsson använde spårningsradar i Abisko och Lund våren och hösten 2008. I 1 382 registreringar av ensamma nattflyttande tättingar var farten genom luften högre på våren vid båda platserna. På hösten flög fåglarna i genomsnitt 1 115 meter över radarn i Abisko och 855 meter i Lund. Den skillnaden var statistiskt signifikant. På våren var motsvarande höjder 1 256 och 1 209 meter, och den parvisa jämförelsen visade ingen statistiskt säkerställd skillnad. Fåglarnas kursriktningar var mer spridda i Abisko under båda årstiderna.",
+    "evidence": "Originalets titelsida, s. 7 och 8, figur 6 på s. 10 samt tabellerna 4 och 5 på s. 11 och 12"
+  },
+  "src-68a88c30faee46ee": {
+    "summary": "Johan Reinhard undersöker om linjerna och figurerna vid Nazca i Peru användes i ritualer som skulle säkra tillgången till vatten för människor och grödor. Han jämför historiska vittnesmål om heliga berg och källor kring Nazca med dokumenterade ceremonier i andra delar av Anderna, där raka stigar ledde till platser för regnoffer. Eftersom floderna vid Nazca fick sitt vatten från bergen i öster ser han ett samband mellan landskapet, vattenförsörjningen och ritualerna. Han framhåller att senare bruk av liknande stigar inte avgör vad en viss äldre linje användes till.",
+    "evidence": "Originalkapitlet i Recent Studies in Pre-Columbian Archaeology, del II, s. 363 till 414. Abstract på s. 363, uppgifter om vattenförsörjning på s. 364,",
+    "evidenceUrl": "https://www.johanreinhard.net/publications/the-andes"
+  },
+  "src-6f07bc28eaa04212": {
+    "summary": "Flygmeddelandet D0646/26 anger att Bryssels områdeskontroll skulle vara stängd på grund av en arbetskonflikt den 23 november 2026 från kl. 06.00 till 20.00 UTC, alltså kl. 07.00 till 21.00 lokal tid. Nödfrekvenserna skulle fortfarande avlyssnas. Meddelandet innehåller ingen uppgift om hur många flyg som ställdes in.",
+    "evidence": "Det arkiverade originalmeddelandet D0646/26, fälten From, Till och Text, 124 byte. En redaktionell kontroll den 23 november 2026 bekräftade att kopian var"
+  },
   "src-6fe0eb5660ab7b1f": {
     "summary": "Gregory Davis undersöker hur bladlöss kan växla mellan könlig och könlös fortplantning och föda levande ungar under den könlösa fasen. Han delar upp den evolutionära frågan i flera utvecklingsförändringar, bland dem hur äggcellen bildas och celldelningen modifieras.",
     "evidence": "Författarens abstract i PubMed"
@@ -3778,5 +3791,9 @@
   "src-5d2fcc32dec23d09": {
     "summary": "Den amerikanska standardsamlingen ger exempel på vad det innebär att planera och genomföra en naturvetenskaplig undersökning i skolan. Ett mål för äldre elever gäller hur vattnets egenskaper kan undersökas i förhållande till jordens material och processer.",
     "evidence": "NGSS, beskrivningarna av undersökningar, däribland HS-ESS2-5"
+  },
+  "src-1d70b17bfaad83db": {
+    "summary": "I tre australiska skolor följde Selwyn, Pangrazio och Cumbo hur personalen registrerade, tolkade och använde digitala uppgifter om elevnärvaro. Studien visar vilket administrativt arbete uppgifterna förutsätter och vilka lokala avvägningar som påverkar vad statistiken till slut säger.",
+    "evidence": "Originalartikelns abstract i Research in Education"
   }
 }
