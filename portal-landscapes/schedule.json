@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-07",
-      "place": "Hovs hallar, Bjärehalvön",
-      "portraitNightX": 41,
-      "night": "portal-landscapes/2026-12-07-hovs-hallar-natt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-formorker.webp",
-          "x": 41
-        },
-        {
-          "from": 465,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-gryning.webp",
-          "x": 40
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-morgon.webp",
-          "x": 42
-        },
-        {
-          "from": 630,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-formiddag.webp",
-          "x": 41
-        },
-        {
-          "from": 735,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-middagsljus.webp",
-          "x": 43
-        },
-        {
-          "from": 930,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-skymning.webp",
-          "x": 41
-        },
-        {
-          "from": 1005,
-          "path": "portal-landscapes/2026-12-07-hovs-hallar-kvall.webp",
-          "x": 41
-        }
-      ]
-    },
-    {
       "day": "2026-12-08",
       "place": "Buttermere, Lake District",
       "portraitNightX": 44,
@@ -85,6 +42,49 @@
           "from": 1080,
           "path": "portal-landscapes/2026-12-08-buttermere-kvall.webp",
           "x": 45
+        }
+      ]
+    },
+    {
+      "day": "2026-12-09",
+      "place": "Derrigimlagh, Connemara",
+      "portraitNightX": 45,
+      "night": "portal-landscapes/2026-12-09-derrigimlagh-natt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-formorker.webp",
+          "x": 46
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-gryning.webp",
+          "x": 45
+        },
+        {
+          "from": 585,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-morgon.webp",
+          "x": 48
+        },
+        {
+          "from": 690,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-formiddag.webp",
+          "x": 49
+        },
+        {
+          "from": 810,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-middagsljus.webp",
+          "x": 51
+        },
+        {
+          "from": 1035,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-skymning.webp",
+          "x": 48
+        },
+        {
+          "from": 1110,
+          "path": "portal-landscapes/2026-12-09-derrigimlagh-kvall.webp",
+          "x": 48
         }
       ]
     }
