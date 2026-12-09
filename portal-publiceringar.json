@@ -94,6 +94,7 @@
     ],
     "gransessa": [
       "gransessa/aldern-inuti-ett-oga.html",
+      "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html"
@@ -385,6 +386,10 @@
         "kind": "published",
         "at": "2026-12-08T03:11:25+00:00",
         "commit": "086f46eb1cc83ff1b4ab514607c0a327310abb3d"
+      },
+      {
+        "href": "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
+        "kind": "published"
       }
     ]
   }
