@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-08",
-      "place": "Buttermere, Lake District",
-      "portraitNightX": 44,
-      "night": "portal-landscapes/2026-12-08-buttermere-natt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-08-buttermere-formorker.webp",
-          "x": 50
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-08-buttermere-gryning.webp",
-          "x": 44
-        },
-        {
-          "from": 570,
-          "path": "portal-landscapes/2026-12-08-buttermere-morgon.webp",
-          "x": 45
-        },
-        {
-          "from": 675,
-          "path": "portal-landscapes/2026-12-08-buttermere-formiddag.webp",
-          "x": 45
-        },
-        {
-          "from": 795,
-          "path": "portal-landscapes/2026-12-08-buttermere-middagsljus.webp",
-          "x": 61
-        },
-        {
-          "from": 1005,
-          "path": "portal-landscapes/2026-12-08-buttermere-skymning.webp",
-          "x": 50
-        },
-        {
-          "from": 1080,
-          "path": "portal-landscapes/2026-12-08-buttermere-kvall.webp",
-          "x": 45
-        }
-      ]
-    },
-    {
       "day": "2026-12-09",
       "place": "Derrigimlagh, Connemara",
       "portraitNightX": 45,
@@ -85,6 +42,49 @@
           "from": 1110,
           "path": "portal-landscapes/2026-12-09-derrigimlagh-kvall.webp",
           "x": 48
+        }
+      ]
+    },
+    {
+      "day": "2026-12-10",
+      "place": "Leirvatnet, Jotunheimen",
+      "portraitNightX": 58,
+      "night": "portal-landscapes/2026-12-10-leirvatnet-natt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-formorker.webp",
+          "x": 60
+        },
+        {
+          "from": 525,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-gryning.webp",
+          "x": 62
+        },
+        {
+          "from": 570,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-morgon.webp",
+          "x": 62
+        },
+        {
+          "from": 660,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-formiddag.webp",
+          "x": 62
+        },
+        {
+          "from": 735,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-middagsljus.webp",
+          "x": 62
+        },
+        {
+          "from": 915,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-skymning.webp",
+          "x": 61
+        },
+        {
+          "from": 990,
+          "path": "portal-landscapes/2026-12-10-leirvatnet-kvall.webp",
+          "x": 58
         }
       ]
     }
