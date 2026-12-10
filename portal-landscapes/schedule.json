@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-09",
-      "place": "Derrigimlagh, Connemara",
-      "portraitNightX": 45,
-      "night": "portal-landscapes/2026-12-09-derrigimlagh-natt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-formorker.webp",
-          "x": 46
-        },
-        {
-          "from": 540,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-gryning.webp",
-          "x": 45
-        },
-        {
-          "from": 585,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-morgon.webp",
-          "x": 48
-        },
-        {
-          "from": 690,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-formiddag.webp",
-          "x": 49
-        },
-        {
-          "from": 810,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-middagsljus.webp",
-          "x": 51
-        },
-        {
-          "from": 1035,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-skymning.webp",
-          "x": 48
-        },
-        {
-          "from": 1110,
-          "path": "portal-landscapes/2026-12-09-derrigimlagh-kvall.webp",
-          "x": 48
-        }
-      ]
-    },
-    {
       "day": "2026-12-10",
       "place": "Leirvatnet, Jotunheimen",
       "portraitNightX": 58,
@@ -85,6 +42,49 @@
           "from": 990,
           "path": "portal-landscapes/2026-12-10-leirvatnet-kvall.webp",
           "x": 58
+        }
+      ]
+    },
+    {
+      "day": "2026-12-11",
+      "place": "Ransvik, Kullaberg",
+      "portraitNightX": 34,
+      "night": "portal-landscapes/2026-12-11-ransvik-natt-utsnitt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-11-ransvik-formorker-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 465,
+          "path": "portal-landscapes/2026-12-11-ransvik-gryning-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 510,
+          "path": "portal-landscapes/2026-12-11-ransvik-morgon-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 615,
+          "path": "portal-landscapes/2026-12-11-ransvik-formiddag-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 720,
+          "path": "portal-landscapes/2026-12-11-ransvik-middagsljus-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 930,
+          "path": "portal-landscapes/2026-12-11-ransvik-skymning-utsnitt.webp",
+          "x": 45
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-11-ransvik-kvall-utsnitt.webp",
+          "x": 45
         }
       ]
     }
