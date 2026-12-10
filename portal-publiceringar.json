@@ -94,6 +94,7 @@
     ],
     "gransessa": [
       "gransessa/aldern-inuti-ett-oga.html",
+      "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
@@ -392,6 +393,10 @@
         "kind": "published",
         "at": "2026-12-09T03:10:35+00:00",
         "commit": "710aff6bc549e5187c59fb670b3bccaa2673e331"
+      },
+      {
+        "href": "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
+        "kind": "published"
       }
     ]
   }
