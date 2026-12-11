@@ -98,7 +98,8 @@
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
-      "gransessa/nar-ett-gammalt-orrspel-tystnar.html"
+      "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
+      "gransessa/nar-isen-ligger-i-oordning.html"
     ]
   },
   "events": {
@@ -399,6 +400,10 @@
         "kind": "published",
         "at": "2026-12-10T03:14:46+00:00",
         "commit": "34696b0dbc16715085d5174f310e2ffa122882b3"
+      },
+      {
+        "href": "gransessa/nar-isen-ligger-i-oordning.html",
+        "kind": "published"
       }
     ]
   }
