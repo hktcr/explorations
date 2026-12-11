@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-10",
-      "place": "Leirvatnet, Jotunheimen",
-      "portraitNightX": 58,
-      "night": "portal-landscapes/2026-12-10-leirvatnet-natt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-formorker.webp",
-          "x": 60
-        },
-        {
-          "from": 525,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-gryning.webp",
-          "x": 62
-        },
-        {
-          "from": 570,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-morgon.webp",
-          "x": 62
-        },
-        {
-          "from": 660,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-formiddag.webp",
-          "x": 62
-        },
-        {
-          "from": 735,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-middagsljus.webp",
-          "x": 62
-        },
-        {
-          "from": 915,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-skymning.webp",
-          "x": 61
-        },
-        {
-          "from": 990,
-          "path": "portal-landscapes/2026-12-10-leirvatnet-kvall.webp",
-          "x": 58
-        }
-      ]
-    },
-    {
       "day": "2026-12-11",
       "place": "Ransvik, Kullaberg",
       "portraitNightX": 34,
@@ -85,6 +42,49 @@
           "from": 1005,
           "path": "portal-landscapes/2026-12-11-ransvik-kvall-utsnitt.webp",
           "x": 45
+        }
+      ]
+    },
+    {
+      "day": "2026-12-12",
+      "place": "Rogie Falls, Scottish Highlands",
+      "portraitNightX": 50,
+      "night": "portal-landscapes/2026-12-12-rogiefalls-natt.webp",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-formorker.webp",
+          "x": 50
+        },
+        {
+          "from": 480,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-foregryning.webp",
+          "x": 50
+        },
+        {
+          "from": 555,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-gryning.webp",
+          "x": 50
+        },
+        {
+          "from": 600,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-morgon.webp",
+          "x": 50
+        },
+        {
+          "from": 780,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-middagsljus.webp",
+          "x": 50
+        },
+        {
+          "from": 990,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-skymning.webp",
+          "x": 50
+        },
+        {
+          "from": 1080,
+          "path": "portal-landscapes/2026-12-12-rogiefalls-kvall.webp",
+          "x": 50
         }
       ]
     }
