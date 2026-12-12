@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-11",
-      "place": "Ransvik, Kullaberg",
-      "portraitNightX": 34,
-      "night": "portal-landscapes/2026-12-11-ransvik-natt-utsnitt.webp",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-11-ransvik-formorker-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 465,
-          "path": "portal-landscapes/2026-12-11-ransvik-gryning-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-11-ransvik-morgon-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 615,
-          "path": "portal-landscapes/2026-12-11-ransvik-formiddag-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 720,
-          "path": "portal-landscapes/2026-12-11-ransvik-middagsljus-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 930,
-          "path": "portal-landscapes/2026-12-11-ransvik-skymning-utsnitt.webp",
-          "x": 45
-        },
-        {
-          "from": 1005,
-          "path": "portal-landscapes/2026-12-11-ransvik-kvall-utsnitt.webp",
-          "x": 45
-        }
-      ]
-    },
-    {
       "day": "2026-12-12",
       "place": "Rogie Falls, Scottish Highlands",
       "portraitNightX": 50,
@@ -87,6 +44,49 @@
           "x": 50
         }
       ]
+    },
+    {
+      "day": "2026-12-13",
+      "place": "Gjende vid Gjendesheim, Jotunheimen",
+      "portraitNightX": 54,
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-formorker.webp",
+          "x": 54
+        },
+        {
+          "from": 525,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-gryning.webp",
+          "x": 54
+        },
+        {
+          "from": 570,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-morgon.webp",
+          "x": 54
+        },
+        {
+          "from": 645,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-formiddag.webp",
+          "x": 54
+        },
+        {
+          "from": 735,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-middagsljus.webp",
+          "x": 54
+        },
+        {
+          "from": 900,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-skymning.webp",
+          "x": 54
+        },
+        {
+          "from": 990,
+          "path": "portal-landscapes/2026-12-13-gjendesheim-kvall.webp",
+          "x": 54
+        }
+      ],
+      "night": "portal-landscapes/2026-12-13-gjendesheim-natt.webp"
     }
   ]
 }
