@@ -94,6 +94,7 @@
     ],
     "gransessa": [
       "gransessa/aldern-inuti-ett-oga.html",
+      "gransessa/bollen-pa-vagen-till-maten.html",
       "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
@@ -406,6 +407,10 @@
         "kind": "published",
         "at": "2026-12-11T03:12:04+00:00",
         "commit": "bf34ef5f7d9ef33b657f65b2d5f18e216342bac8"
+      },
+      {
+        "href": "gransessa/bollen-pa-vagen-till-maten.html",
+        "kind": "published"
       }
     ]
   }
