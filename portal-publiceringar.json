@@ -95,6 +95,7 @@
     "gransessa": [
       "gransessa/aldern-inuti-ett-oga.html",
       "gransessa/bollen-pa-vagen-till-maten.html",
+      "gransessa/dar-varmen-kommer-ur-berget.html",
       "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
@@ -413,6 +414,10 @@
         "kind": "published",
         "at": "2026-12-12T03:09:13+00:00",
         "commit": "46f116a0597c80209cb4d5a49f42828ab48b997b"
+      },
+      {
+        "href": "gransessa/dar-varmen-kommer-ur-berget.html",
+        "kind": "published"
       }
     ]
   }
