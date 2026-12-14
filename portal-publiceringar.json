@@ -97,6 +97,7 @@
       "gransessa/bollen-pa-vagen-till-maten.html",
       "gransessa/dar-varmen-kommer-ur-berget.html",
       "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
+      "gransessa/det-roda-som-snon-gommer.html",
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
@@ -420,6 +421,10 @@
         "kind": "published",
         "at": "2026-12-13T03:06:35+00:00",
         "commit": "a3ebba858ed1a798dda6221518c63183ca3be4ed"
+      },
+      {
+        "href": "gransessa/det-roda-som-snon-gommer.html",
+        "kind": "published"
       }
     ]
   }
