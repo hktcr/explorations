@@ -91,6 +91,10 @@
       "vetenskaplig-briefing/serie-och-parallell/index.html",
       "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
       "vetenskaplig-briefing/tema-ai-forbud-2026-w51/index.html",
+      "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
     "gransessa": [
@@ -373,6 +377,22 @@
         "kind": "published",
         "at": "2026-12-15T07:10:02+00:00",
         "commit": "3aca7af4efac6755512d8a3884daf28822075bd8"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
+        "kind": "published"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
+        "kind": "published"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
+        "kind": "published"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
