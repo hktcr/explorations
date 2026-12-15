@@ -46,6 +46,8 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <link rel="stylesheet" href="chronicle-discovery.css?v=20261122-chronicles-1">
 <link rel="stylesheet" href="portal-recent.css?v=4">
 <script src="portal-recent.js?v=7" defer></script>
+<link rel="stylesheet" href="nyhetsrapporter/news.css">
+<script type="module" src="nyhetsrapporter/news.mjs"></script>
 <link rel="stylesheet" href="temarapporter/themes.css?v=2">
 <script src="temarapporter/themes.js?v=3" defer></script>
 <style>/* Keep the older categories and archive in the source, off the portal view. */
@@ -86,6 +88,7 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <p id="todayPublicationsEmpty">Inget nytt publicerat idag.</p><ul></ul><p id="todayPublicationsDelayed" role="status" hidden>Publiceringslistan kunde inte uppdateras. Visar senast tillgängliga uppgifter.</p>
 </section>
 </details>
+<a id="portalNews" href="nyhetsrapporter/"><span>Nyhetsrapporter</span><span id="newsUnread" aria-live="polite" hidden>Ny rapport</span></a>
 </div>
 <details class="portal-search-help"><summary aria-label="Sökhjälp och statussymboler" title="Sökhjälp och statussymboler"><span aria-hidden="true">▾</span></summary>
 <div class="portal-search-guide"><p id="searchHelp" class="search-note">Sök i essäer, briefingar, temarapporter, Redaktionen och källregistret. För källor kan du söka på bland annat titel, författare, ämne eller DOI.<br>Använd ”citattecken” för en exakt fras.</p>

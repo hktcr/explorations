@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "latest": {
+    "id": "EX-NYHET-20261215-KVALL-R2",
+    "path": "utgavor/ex-nyhet-20261215-kvall-r2/",
+    "title": "Kväll den 15 december 2026",
+    "state": "published",
+    "publishedAt": "2026-12-15T20:53:40Z"
+  },
+  "editions": [
+    {
+      "id": "EX-NYHET-20261215-KVALL-R2",
+      "path": "utgavor/ex-nyhet-20261215-kvall-r2/",
+      "title": "Kväll den 15 december 2026",
+      "state": "published",
+      "publishedAt": "2026-12-15T20:53:40Z"
+    },
+    {
+      "id": "EX-NYHET-20261215-LUNCH-R1",
+      "path": "utgavor/ex-nyhet-20261215-lunch-r1/",
+      "title": "Lunch den 15 december 2026",
+      "state": "published",
+      "publishedAt": "2026-12-15T20:53:40Z"
+    },
+    {
+      "id": "EX-NYHET-20261215-MORGON-R2",
+      "path": "utgavor/ex-nyhet-20261215-morgon-r2/",
+      "title": "Morgon den 15 december 2026",
+      "state": "published",
+      "publishedAt": "2026-12-15T20:53:40Z"
+    }
+  ]
+}
