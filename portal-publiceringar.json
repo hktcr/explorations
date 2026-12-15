@@ -98,6 +98,7 @@
       "gransessa/dar-varmen-kommer-ur-berget.html",
       "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
       "gransessa/det-roda-som-snon-gommer.html",
+      "gransessa/det-som-leran-mindes.html",
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
@@ -427,6 +428,10 @@
         "kind": "published",
         "at": "2026-12-14T03:02:36+00:00",
         "commit": "c1430e222ce36f31c5505ca92748f119bae53d36"
+      },
+      {
+        "href": "gransessa/det-som-leran-mindes.html",
+        "kind": "published"
       }
     ]
   }
