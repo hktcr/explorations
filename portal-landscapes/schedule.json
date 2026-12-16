@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-15",
-      "place": "Kopparhatten, Söderåsen",
-      "portraitNightX": 56,
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-formorker.webp",
-          "x": 56
-        },
-        {
-          "from": 465,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-gryning.webp",
-          "x": 56
-        },
-        {
-          "from": 510,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-morgon.webp",
-          "x": 56
-        },
-        {
-          "from": 615,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-formiddag.webp",
-          "x": 56
-        },
-        {
-          "from": 720,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-middagsljus.webp",
-          "x": 56
-        },
-        {
-          "from": 930,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-skymning.webp",
-          "x": 56
-        },
-        {
-          "from": 1005,
-          "path": "portal-landscapes/2026-12-15-kopparhatten-kvall.webp",
-          "x": 56
-        }
-      ],
-      "night": "portal-landscapes/2026-12-15-kopparhatten-natt.webp"
-    },
-    {
       "day": "2026-12-16",
       "place": "Bygdin, Jotunheimen",
       "portraitNightX": 53,
@@ -87,6 +44,49 @@
         }
       ],
       "night": "portal-landscapes/2026-12-16-bygdin-natt.webp"
+    },
+    {
+      "day": "2026-12-17",
+      "place": "Derryclare, Connemara",
+      "portraitNightX": 48,
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-17-derryclare-formorker.webp",
+          "x": 48
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-17-derryclare-gryning.webp",
+          "x": 48
+        },
+        {
+          "from": 585,
+          "path": "portal-landscapes/2026-12-17-derryclare-morgon.webp",
+          "x": 48
+        },
+        {
+          "from": 675,
+          "path": "portal-landscapes/2026-12-17-derryclare-formiddag.webp",
+          "x": 48
+        },
+        {
+          "from": 810,
+          "path": "portal-landscapes/2026-12-17-derryclare-middagsljus.webp",
+          "x": 48
+        },
+        {
+          "from": 1035,
+          "path": "portal-landscapes/2026-12-17-derryclare-skymning.webp",
+          "x": 48
+        },
+        {
+          "from": 1110,
+          "path": "portal-landscapes/2026-12-17-derryclare-kvall.webp",
+          "x": 48
+        }
+      ],
+      "night": "portal-landscapes/2026-12-17-derryclare-natt.webp"
     }
   ]
 }
