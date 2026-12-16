@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 from build_chronicle_index import Read, STOCKHOLM
+import build_news
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = 'portal-publiceringar.json'
@@ -73,7 +74,7 @@ def source_catalog(root):
             if not (root / path).is_file() or path in boundaries or not item['title'].strip():
                 raise ValueError('Ogiltig registrering av gränsessä')
             boundaries[path] = dict(title=item['title'], href=path, slot='', format='Gränsessä', number=number)
-    return {'redaktionen': editorial, 'essa': essays, 'briefing': briefings, 'gransessa': boundaries}
+    return {'redaktionen': editorial, 'essa': essays, 'briefing': briefings, 'gransessa': boundaries, 'nyheter': build_news.catalog(root)}
 
 
 def timestamp(value):
@@ -97,6 +98,9 @@ def synchronise(state, catalog):
         state['events'].setdefault(section, [])
         new = sorted(set(items) - known, key=lambda path: (items[path]['slot'], items[path].get('number', 0), path))
         for path in new:
+            # Migration entries belong to the archive, not the release queue.
+            if items[path].get('archiveAt'):
+                continue
             state['events'][section].append({'href': path, 'kind': 'published'})
         state['known'][section] = sorted(known | set(items))
 
@@ -142,11 +146,16 @@ def recent_records(state, catalog):
         for order, event in enumerate(state['events'][section]):
             if event['href'] in items:
                 history.setdefault(event['href'], {})[event['kind']] = (order, event.get('at', ''))
+        for path, item in items.items():
+            if item.get('archiveAt') and path not in history:
+                rows.append(dict(href=path.removesuffix('index.html'),title=item['title'],
+                    format=item['format'],order=-1,published='',updated='',
+                    archivedAt=item['archiveAt'],metadata='Arkiv · '+display_date(item['archiveAt'])))
         for path, events in history.items():
             pub_order, published = events.get('published', (-1, ''))
             _, updated = events.get('updated', (-1, ''))
             item = items[path]
-            href = path.removesuffix('index.html') if section == 'briefing' else path
+            href = path.removesuffix('index.html') if section in ('briefing','nyheter') else path
             meta = []
             for kind, label in [('published', 'Publicerad'), ('updated', 'Sakuppdaterad')]:
                 if kind not in events:
@@ -195,6 +204,7 @@ def project(root, update=None, receipt=None):
         if 'at' in event and (timestamp(event['at']) != timestamp(normalized) or event['commit'] != commit):
             raise ValueError('En kvitterad händelse får inte ersättas')
         event.update(at=normalized, commit=commit)
+    build_news.build(root, state)
     page = root / 'index.html'
     before = page.read_text(encoding='utf-8')
     if before.count(START) != 1 or before.count(END) != 1:

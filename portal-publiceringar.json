@@ -110,6 +110,12 @@
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
       "gransessa/nar-isen-ligger-i-oordning.html",
       "gransessa/sekunderna-som-blev-over.html"
+    ],
+    "nyheter": [
+      "nyhetsrapporter/utgavor/ex-nyhet-20261215-kvall-r2/index.html",
+      "nyhetsrapporter/utgavor/ex-nyhet-20261215-lunch-r1/index.html",
+      "nyhetsrapporter/utgavor/ex-nyhet-20261215-morgon-r2/index.html",
+      "nyhetsrapporter/utgavor/ex-nyhet-20261216-morgon-r2/index.html"
     ]
   },
   "events": {
@@ -476,6 +482,12 @@
         "kind": "published",
         "at": "2026-12-16T03:05:07+00:00",
         "commit": "d8b79b889855326b7b354046dfaa58a8bb06abbc"
+      }
+    ],
+    "nyheter": [
+      {
+        "href": "nyhetsrapporter/utgavor/ex-nyhet-20261216-morgon-r2/index.html",
+        "kind": "published"
       }
     ]
   }

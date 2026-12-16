@@ -5,6 +5,7 @@ from html import escape
 
 from build_landing_search import Tree, published_briefings
 from portal_latest import display_date, timestamp
+from build_news import load_news
 
 
 SECTIONS = {"Essäer": "essaer", "Vetenskapliga briefingar": "briefingar", "Gränsessäer": "gransessaer", "Timmen": "timmen", "Halvtimmen": "halvtimmen", "Reportage": "reportage", "Tidigare kapitel": "tidigare-kapitel", "Noveller": "noveller"}
@@ -77,6 +78,17 @@ def project(root):
             topics['gransessa/' + row['slug'] + '.html'] = row['tags']
         groups.append(('Gränsessäer', [(r['title'], 'gransessa/' + r['slug'] + '.html') for r in boundaries]))
     dates = receipted_dates(data('portal-publiceringar.json'))
+    news = load_news(root)
+    if news:
+        rows = []
+        for entry in news:
+            href = entry['href'].removesuffix('index.html')
+            topics[href] = [a['category'] for a in entry['articles']]
+            essay_keywords[href] = ' '.join(' '.join([a['title'], *a['paragraphs']]) for a in entry['articles'])
+            rows.append((entry['title']+' · '+entry['articles'][0]['title'], href))
+            if entry.get('archiveAt'):
+                dates.setdefault(entry['href'], {})['published'] = timestamp(entry['archiveAt'])
+        groups.append(('Nyhetsrapporter', rows))
     formats, items, all_topics = [], [], {}
     for i, (label, entries) in enumerate(groups):
         if not entries:

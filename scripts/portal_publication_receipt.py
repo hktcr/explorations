@@ -92,7 +92,7 @@ if __name__ == '__main__':
     args = parser.parse_args().args
     if len(args) == 1:
         verify_release(args[0])
-    elif len(args) == 3 and args[0] in ('redaktionen', 'essa', 'briefing', 'gransessa'):
+    elif len(args) == 3 and args[0] in ('redaktionen', 'essa', 'briefing', 'gransessa', 'nyheter'):
         verify_and_project(*args)
     else:
         parser.error('Ange COMMIT eller SECTION PUBLIC_PATH COMMIT')

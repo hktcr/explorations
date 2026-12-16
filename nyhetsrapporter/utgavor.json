@@ -1,0 +1,241 @@
+[
+  {
+    "id": "EX-NYHET-20261216-MORGON-R2",
+    "checkedAt": "2026-12-16T11:04:00+01:00",
+    "articles": [
+      {
+        "id": "fiske",
+        "category": "Hav och fiske",
+        "title": "EU enas om oförändrad kvot för rödspätta i Kattegatt",
+        "paragraphs": [
+          "Hur mycket rödspätta får fiskare ta upp i Kattegatt nästa år? När EU:s ministermöte började den 14 december var frågan öppen. I natt kom beskedet. Ministrarna enades om samma fångstgräns för 2027 som för 2026.",
+          "Det formella beslutet om förordningarna återstår. Vad en oförändrad kvot betyder för beståndet går heller inte att läsa ut av beslutet. Då behöver man bland annat veta hur mycket fisk som faktiskt fångas och hur många unga fiskar som tillkommer.",
+          "EU:s ministerråd publicerade beskedet den 16 december kl. 03.07."
+        ],
+        "sources": [
+          [
+            "EU:s ministerråd om uppgörelsen",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/"
+          ],
+          [
+            "Mötets utfall",
+            "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/"
+          ]
+        ]
+      },
+      {
+        "id": "g20",
+        "category": "AI och samhälle",
+        "title": "Vad betyder ”Super Intelligence” i Doraldeklarationen?",
+        "paragraphs": [
+          "Svaret finns i en fotnot. Där förklaras att vissa länder kallar samma sak artificiell intelligens. Ordvalet i deklarationen säger alltså inget om huruvida AI har nått en ny teknisk nivå.",
+          "De ledare som ställde sig bakom deklarationen efter G20-mötet i Miami den 14 och 15 december vill främja säker och tillförlitlig användning av AI i offentlig sektor. Brasilien ställde sig inte bakom deklarationen.",
+          "För skolan lämnar texten en viktig fråga öppen. Vilka sätt att använda AI hjälper faktiskt elever att lära sig?"
+        ],
+        "sources": [
+          [
+            "Doraldeklarationen och fotnot 1",
+            "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+          ],
+          [
+            "Europeiska rådet om mötet",
+            "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+          ]
+        ]
+      },
+      {
+        "id": "metop",
+        "category": "Väder och rymd",
+        "title": "Vädersatelliten MetOp-SG-B1 har fått sin skyddskåpa",
+        "paragraphs": [
+          "När nästa europeiska vädersatellit lämnar jorden ska den skyddas mot luftströmmen av en kåpa. Nu har teknikerna på rymdbasen i Franska Guyana satt kåpan på plats runt satelliten.",
+          "Uppskjutningen med Ariane 6 är planerad till fredag den 18 december kl. 01.36 svensk tid. B1 ska komplettera satelliten A1. Tillsammans ska de ge meteorologer data om bland annat moln, temperatur, nederbörd och vind.",
+          "Nästa steg är att kontrollera om uppskjutningen sker enligt plan och om satelliten når sin bana."
+        ],
+        "sources": [
+          [
+            "ESA om förberedelserna",
+            "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-almost-sealed-from-view"
+          ],
+          [
+            "ESA om uppskjutningen",
+            "https://www.esa.int/nb/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+          ]
+        ]
+      },
+      {
+        "id": "esa",
+        "category": "Rymdfart",
+        "title": "ESA avsätter 100 miljoner euro för att undersöka egna astronauttransporter",
+        "paragraphs": [
+          "Vad skulle krävas för att Europa ska kunna ta astronauter till låg omloppsbana runt jorden och hem igen? ESA:s medlemsländer beslutade den 15 december att omfördela 100 miljoner euro till förstudier och teknikutveckling.",
+          "Arbetet ska ge en bild av kostnader, teknik och risker. De större besluten om programmet och finansieringen väntas vid ministermötet 2028."
+        ],
+        "sources": [
+          [
+            "ESA om beslutet i Rom",
+            "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+          ]
+        ]
+      },
+      {
+        "id": "utslapp",
+        "category": "Klimat",
+        "title": "EU:s miljöministrar kunde inte enas om utsläppshandeln",
+        "paragraphs": [
+          "Hur ska utsläppen minska samtidigt som industrin får besked om villkoren för långsiktiga investeringar? Den avvägningen diskuterade EU:s miljöministrar när de förhandlade om ändringar i utsläppshandeln.",
+          "Förhandlingarna avslutades natten till den 12 december utan en gemensam förhandlingsposition, rapporterade Regeringskansliet den 15 december. Den befintliga handeln fortsätter.",
+          "EU:s övergripande klimatmål är att nettoutsläppen av växthusgaser ska vara 90 procent lägre 2040 än 1990. Hur utsläppshandeln ska bidra till det målet är fortfarande föremål för förhandling."
+        ],
+        "sources": [
+          [
+            "Regeringskansliets redovisning",
+            "https://www.regeringen.se/artiklar/2026/12/miljoradet-lyckades-inte-enas-om-eus-utslappshandel/"
+          ],
+          [
+            "EU:s miljöråd",
+            "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EX-NYHET-20261215-KVALL-R2",
+    "archiveAt": "2026-12-15T20:55:22Z",
+    "revisedOn": "2026-12-16",
+    "articles": [
+      {
+        "id": "bibliotek",
+        "category": "Skola",
+        "title": "Skolbibliotek kan ha personal och ändå vara underbemannade",
+        "paragraphs": [
+          "Andelen svenska skolbibliotek med någon bemanning steg från 76 procent 2024 till 89 procent 2025, enligt Skolverket. Hur långt räcker den bemanningen?",
+          "Skolinspektionen granskade 40 skolor. På sex av dem saknade eleverna helt tillgång till ett skolbibliotek. På de övriga 34 kunde inspektörerna bedöma bemanningen. På 14 av dessa fanns personal, men bemanningen räckte inte för att biblioteket skulle kunna fullgöra sin uppgift.",
+          "Totalt fann inspektörerna brister vid 37 av de 40 skolorna när de också räknade in tillgång till bibliotek och huvudmannens biblioteksplan. Tillsynen visar hur det såg ut på de granskade skolorna. Den kan inte ge en andel för hela landet."
+        ],
+        "sources": [
+          [
+            "Skolverket, s. 19 och 20",
+            "https://www.skolverket.se/download/18.3b221b771a23594ea4326fec/1797237053733/pdf13482.pdf#page=19"
+          ],
+          [
+            "Skolinspektionen, delredovisning",
+            "https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/regeringsrapporter/redovisning-av-regeringsuppdrag/2026/skolbibliotek/elevers-tillgang-till-bemannade-skolbibliotek---delredovisning.pdf#page=5"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EX-NYHET-20261215-LUNCH-R1",
+    "archiveAt": "2026-12-15T20:55:22Z",
+    "revisedOn": "2026-12-16",
+    "articles": [
+      {
+        "id": "ozon",
+        "category": "Atmosfär",
+        "title": "Hur kan ett så stort ozonhål vara så grunt?",
+        "paragraphs": [
+          "Ozonhålet över Antarktis täckte som mest 27,44 miljoner kvadratkilometer i år. Bara två gånger sedan 1979 har Copernicus registrerat en större maxyta. Ändå låg den lägsta uppmätta mängden ozon i luftpelaren inom det vanliga spannet.",
+          "Ytan visar hur stort område som har mindre ozon än ett bestämt gränsvärde. Djupet beskriver hur långt under gränsen ozonmängden sjunker. Många platser kan ligga strax under gränsen samtidigt. Då blir hålet stort på kartan även om det är förhållandevis grunt.",
+          "Hålet slöts den 5 december. Världsmeteorologiska organisationen sammanfattade säsongen den 14 december."
+        ],
+        "sources": [
+          [
+            "WMO:s sammanfattning",
+            "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes"
+          ],
+          [
+            "Copernicus mätserier och figurer",
+            "https://atmosphere.copernicus.eu/largest-ozone-hole-recent-years-closes-abruptly"
+          ]
+        ]
+      },
+      {
+        "id": "ai",
+        "category": "Skolpolitik",
+        "title": "Regeringen lyfter läsning och räkning i sitt svar om AI i skolan",
+        "paragraphs": [
+          "Regeringen ser läsning, skrivning och räkning som förutsättningar för att elever ska kunna utveckla sin AI-kompetens. Det framgår av regeringens bedömning av EU-kommissionens utbildningspaket.",
+          "Kommissionen presenterade paketet den 5 november. Det som tillkom den 14 december var Sveriges bedömning. Promemorian innebär i sig inga nya krav på undervisningen.",
+          "En fråga för kollegiet är hur man kan se om en elev har förstått en text som ett AI-verktyg har sammanfattat."
+        ],
+        "sources": [
+          [
+            "Faktapromemorian 2026/27:FPM26",
+            "https://www.regeringen.se/faktapromemoria/2026/12/202627fpm26/"
+          ]
+        ]
+      },
+      {
+        "id": "el",
+        "category": "Skåne",
+        "title": "Energiministern aviserar besök i Skåne om elpriserna",
+        "paragraphs": [
+          "Energiminister Carl-Oskar Bohlin ska träffa företag och lokala beslutsfattare i Skåne den 16 december. Regeringen aviserade besöket dagen före.",
+          "För den som undrar om elräkningen för december påverkas är det månadens genomsnittspris i elområdet som avgör om högkostnadsskyddet utlöses. Ett par dyra dygn avgör alltså inte saken.",
+          "Nästa fråga är om mötena leder till ett konkret förslag eller beslut."
+        ],
+        "sources": [
+          [
+            "Beskedet om besöket",
+            "https://www.regeringen.se/pressmeddelanden/2026/12/hoga-elpriser-i-fokus-nar-energiminister-carl-oskar-bohlin-reser-till-skane/"
+          ],
+          [
+            "Villkor för högkostnadsskyddet",
+            "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "EX-NYHET-20261215-MORGON-R2",
+    "archiveAt": "2026-12-15T20:55:22Z",
+    "revisedOn": "2026-12-16",
+    "articles": [
+      {
+        "id": "bennu",
+        "category": "Rymdkemi",
+        "title": "Forskare hittade fosfatkedjor i prover från asteroiden Bennu",
+        "paragraphs": [
+          "I prover från asteroiden Bennu har forskare hittat kedjor med upp till sju fosfatenheter. Bland fynden fanns också kedjor med tre enheter.",
+          "Tre fosfatgrupper ingår också i ATP, en molekyl som celler använder för att överföra energi. En del av den kemi som är central för livet här på jorden går alltså att hitta i material från en asteroid.",
+          "Studien visar varken att det fanns färdigt ATP på Bennu eller att det funnits liv där. Hur den här kemin kan ha bidragit till livets uppkomst är fortfarande en öppen fråga.",
+          "Studien publicerades den 11 december. Den japanska rymdforskningsorganisationen ISAS beskrev resultaten den 14 december."
+        ],
+        "sources": [
+          [
+            "Studien i Nature Astronomy",
+            "https://www.nature.com/articles/s41550-026-03037-8"
+          ],
+          [
+            "ISAS/JAXA:s redogörelse",
+            "https://www.isas.jaxa.jp/en/topics/004710.html"
+          ]
+        ]
+      },
+      {
+        "id": "luft",
+        "category": "Luftkvalitet",
+        "title": "SMHI visar hur luften kan skilja sig mellan kvarter",
+        "paragraphs": [
+          "Hur mycket kvävedioxid kan det bli vid en trafikerad väg i morgon? Sedan den 14 december visar SMHI en ny tvådygnsprognos för 25 svenska orter.",
+          "Varje ruta på kartan motsvarar 100 gånger 100 meter. Värdet i rutan kommer från en modell. För att ta reda på hur väl prognosen stämmer på en viss plats behöver man jämföra den med mätningar där.",
+          "Det är kvävedioxid som visas med den här detaljrikedomen. Prognosen uppdateras varje dag."
+        ],
+        "sources": [
+          [
+            "SMHI:s besked",
+            "https://www.smhi.se/nyheter/nyheter/2026-12-14-nationella-luftkvalitetsprognoser-pa-smhis-luftwebb"
+          ],
+          [
+            "Så är prognoserna uppbyggda",
+            "https://www.smhi.se/data/luftkvalitet/nationella-luftkvalitetsprognoser"
+          ]
+        ]
+      }
+    ]
+  }
+]
