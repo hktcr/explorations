@@ -108,7 +108,8 @@
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
-      "gransessa/nar-isen-ligger-i-oordning.html"
+      "gransessa/nar-isen-ligger-i-oordning.html",
+      "gransessa/sekunderna-som-blev-over.html"
     ]
   },
   "events": {
@@ -469,6 +470,10 @@
         "kind": "published",
         "at": "2026-12-15T03:12:17+00:00",
         "commit": "51dd80f56d8ebc2a5fb17eba21b0947bf2de5ae2"
+      },
+      {
+        "href": "gransessa/sekunderna-som-blev-over.html",
+        "kind": "published"
       }
     ]
   }
