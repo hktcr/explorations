@@ -1,9 +1,9 @@
-#portalNews { gap:.45rem; }
-#newsUnread[hidden] {display:none!important}
-#portalNews.news-unread { outline:2px solid #735022; outline-offset:2px; }
-#newsUnread { color:#3e280d; background:#ffdf9a; border-radius:.25rem; padding:.04rem .35rem; font-size:.78em; font-weight:700; }
-@keyframes news-soft-pulse {0%,100% {outline-color:#735022} 50% {outline-color:#c38d44}}
-@media (prefers-reduced-motion:no-preference) { #portalNews.news-unread {animation:news-soft-pulse 1.8s ease-in-out infinite} }
+#portalNews{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;gap:.38rem;margin:0;padding:0 .6rem;border:1px solid currentColor;border-radius:7px;background:var(--card);color:var(--accent);text-decoration:none;font:600 .88rem var(--ui)}
+#portalNews:hover{text-decoration:underline;text-underline-offset:.2em}
+#portalNews:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#portalNews.news-unread{background:#fff6d9;color:#583808;border-color:#b48634}
+#newsUnread{display:grid;place-items:center;box-sizing:border-box;min-width:1.35rem;min-height:1.35rem;border-radius:100px;padding:0 .24rem;background:#ffdf91;color:#482b04;font-size:.77rem;font-variant-numeric:tabular-nums}
+#newsUnread[hidden]{display:none!important}
 body.news-page {margin:0;background:#fff;color:#2d2723;font-family:Georgia,serif;line-height:1.55}
 .news-page main {width:min(44rem, calc(100% - 2.5rem));margin:clamp(2rem,7vw,5rem) auto}
 .news-page main h1 {font-size:clamp(2rem,5vw,3.8rem);line-height:1.12;margin:.6em 0;color:#523419}
