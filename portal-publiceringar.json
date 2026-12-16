@@ -487,7 +487,9 @@
     "nyheter": [
       {
         "href": "nyhetsrapporter/utgavor/ex-nyhet-20261216-morgon-r2/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-16T10:15:36+00:00",
+        "commit": "89e8accc16b472a0242e2949551578c3608d7f71"
       }
     ]
   }

@@ -1,13 +1,20 @@
 {
   "version": 1,
   "latest": {
-    "id": "EX-NYHET-20261215-KVALL-R2",
-    "path": "utgavor/ex-nyhet-20261215-kvall-r2/",
-    "title": "Kväll den 15 december 2026",
+    "id": "EX-NYHET-20261216-MORGON-R2",
+    "path": "utgavor/ex-nyhet-20261216-morgon-r2/",
+    "title": "Morgon den 16 december 2026",
     "state": "published",
-    "publishedAt": "2026-12-15T20:55:22Z"
+    "publishedAt": "2026-12-16T10:15:36+00:00"
   },
   "editions": [
+    {
+      "id": "EX-NYHET-20261216-MORGON-R2",
+      "path": "utgavor/ex-nyhet-20261216-morgon-r2/",
+      "title": "Morgon den 16 december 2026",
+      "state": "published",
+      "publishedAt": "2026-12-16T10:15:36+00:00"
+    },
     {
       "id": "EX-NYHET-20261215-KVALL-R2",
       "path": "utgavor/ex-nyhet-20261215-kvall-r2/",

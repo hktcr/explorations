@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const sha = b => createHash('sha256').update(b).digest('hex');
 test('Pages release verification',{skip:!process.env.GITHUB_ACTIONS},async()=>{
-  const urls=['nyhetsrapporter/index.html',...run('git',['ls-files','nyhetsrapporter/utgavor/*/index.html'],{encoding:'utf8'}).trim().split('\n'),'portal-senaste.json','nyhetsrapporter/manifest.json','innehall/index.html','nyhetsrapporter/news.css'];
+  const urls=['nyhetsrapporter/index.html',...run('git',['ls-files','nyhetsrapporter/utgavor/*/index.html'],{encoding:'utf8'}).trim().split('\n'),'portal-senaste.json','nyhetsrapporter/manifest.json','innehall/index.html','nyhetsrapporter/news.css','nyhetsrapporter/news.mjs','portal-recent.js','index.html','portal-publiceringar.json'];
   for (const path of urls) {
     const res=await fetch('https://hktcr.github.io/explorations/'+path,{signal:AbortSignal.timeout(15000),cache:'no-store'});
     const got=sha(new Uint8Array(await res.arrayBuffer()));
@@ -15,9 +15,11 @@ test('Pages release verification',{skip:!process.env.GITHUB_ACTIONS},async()=>{
     assert.equal(res.status,200);
     assert.equal(got,sha(read(path)));
   }
-  const cwd=mkdtempSync(join(tmpdir(),'news-receipt-'));
-  run('tar',['-xf','-','-C',cwd],{input:run('git',['archive','HEAD'],{maxBuffer:250000000})});
-  const report=run('python3',['scripts/portal_publication_receipt.py','89e8accc16b472a0242e2949551578c3608d7f71'],{cwd,encoding:'utf8'});
-  console.log('PAGES_RECEIPT',report.trim());
-  assert.ok(report.includes('pages_success_utc'));
+  const latest=JSON.parse(read('nyhetsrapporter/manifest.json')).latest;
+  const news=JSON.parse(read('portal-senaste.json')).titles.filter(t=>t.format==='Nyhetsrapport');
+  const current=news.filter(n=>n.published||n.updated);
+  assert.equal(current.length,1);
+  assert.equal('nyhetsrapporter/'+latest.path,current[0].href);
+  assert.equal(Date.parse(latest.publishedAt),Date.parse(current[0].published));
+  console.log('PAGES_RECEIPT',latest.id, latest.publishedAt, news.length, current.length);
 });
