@@ -1,5 +1,25 @@
 # Nyhetsrapporter i Explorations
 
+## Varje ny utgåva har två delar
+
+Detta gäller morgon, lunch och kväll från och med nästa utgåva. Låt tidigare utgåvor behålla sin form.
+
+### Nyheter i korthet
+
+Börja med en kort lista. Sikta på tre till fem skilda nyheter, färre när nyhetsläget motiverar det. Ge varje nyhet en egen sakrubrik och ett enda kort stycke på en eller två meningar. Berätta vad som har hänt och varför det spelar roll. Länka direkt till det relevanta underlaget vid varje notis med ett begripligt källnamn. Läsaren ska kunna nöja sig med överblicken.
+
+### Ett utforskande reportage
+
+Välj den fråga där en fördjupning ger läsaren mest. Om den finns i listan ska notisen ge beskedet och reportaget undersöka något som beskedet lämnar öppet. Exempelvis kan notisen ange fångstkvoten för rödspätta i Kattegatt. Reportaget kan följa hur forskare försöker få reda på hur mycket fisk som faktiskt finns i havet.
+
+Använd Explorations arbetssätt för vetenskapsberättande. Låt en ämneskunnig berättare och en kritisk läsare pröva frågan och berättelsens röda tråd före slutgranskningen. Börja i en belagd detalj, en iakttagelse eller en gåta. Inga påhittade scener, citat eller intervjuer. Följ frågan genom originalmaterialet. Visa hur kunskapen kom till, förklara mekanismen på begriplig svenska och pröva den starkaste alternativa tolkningen mot oberoende belägg. Låt konsekvenserna bli konkreta. Återvänd till öppningen med ett svar och precisera vad som ännu är osäkert och vilken observation som skulle kunna ändra bilden.
+
+Ge reportaget ordentligt utrymme i flera sammanhängande stycken. Låt frågan styra längden. Undvik ett utbyggt referat av notiserna. Byt ämne om underlaget är för tunt. Kontrollera påståenden mot originalen och länka till dem vid reportaget. Följ samma krav på två oberoende godkännanden som nedan.
+
+### Så visas delarna
+
+Använd ordningen i articles. Lägg varje notis som en egen post med category "Nyheter i korthet" och ett stycke i paragraphs. Lägg exakt ett reportage sist med category "Reportage", egen rubrik, eget beständigt id, flera stycken och egna sources. Behåll ämnesord i rubrikerna. Använd byggarens befintliga innehållslista, direktlänkar och källänkar. Kontrollera i läsvyn att det går att skumma notiserna, öppna varje källa och hoppa direkt till reportaget. Godkänn ingen ny utgåva som saknar någon del.
+
 ## Före urvalet
 
 Läs senaste utgåvans öppna frågor. Kontrollera vad som faktiskt hänt sedan dess i originalkällorna. Följ ett väntat besked till utfall och länka till den nya källan. Ange vad som återstår att besluta eller mäta. Ge tillräcklig bakgrund för att en ny läsare ska kunna följa med. En tidigare privat text får aldrig beskrivas som publicerad.
