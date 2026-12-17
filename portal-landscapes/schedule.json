@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-16",
-      "place": "Bygdin, Jotunheimen",
-      "portraitNightX": 53,
-      "frames": [
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-formorker.webp",
-          "x": 53,
-          "from": 240
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-gryning.webp",
-          "x": 53,
-          "from": 510
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-morgon.webp",
-          "x": 53,
-          "from": 570
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-formiddag.webp",
-          "x": 53,
-          "from": 645
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-middagsljus.webp",
-          "x": 53,
-          "from": 735
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-skymning.webp",
-          "x": 53,
-          "from": 900
-        },
-        {
-          "path": "portal-landscapes/2026-12-16-bygdin-kvall.webp",
-          "x": 53,
-          "from": 975
-        }
-      ],
-      "night": "portal-landscapes/2026-12-16-bygdin-natt.webp"
-    },
-    {
       "day": "2026-12-17",
       "place": "Derryclare, Connemara",
       "portraitNightX": 48,
@@ -87,6 +44,49 @@
         }
       ],
       "night": "portal-landscapes/2026-12-17-derryclare-natt.webp"
+    },
+    {
+      "day": "2026-12-18",
+      "place": "Hållö, Bohuslän",
+      "portraitNightX": 55,
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-18-hallo-formorker.webp",
+          "x": 55
+        },
+        {
+          "from": 495,
+          "path": "portal-landscapes/2026-12-18-hallo-gryning.webp",
+          "x": 55
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-18-hallo-morgon.webp",
+          "x": 55
+        },
+        {
+          "from": 645,
+          "path": "portal-landscapes/2026-12-18-hallo-formiddag.webp",
+          "x": 55
+        },
+        {
+          "from": 735,
+          "path": "portal-landscapes/2026-12-18-hallo-middagsljus.webp",
+          "x": 55
+        },
+        {
+          "from": 915,
+          "path": "portal-landscapes/2026-12-18-hallo-skymning.webp",
+          "x": 55
+        },
+        {
+          "from": 1020,
+          "path": "portal-landscapes/2026-12-18-hallo-kvall.webp",
+          "x": 55
+        }
+      ],
+      "night": "portal-landscapes/2026-12-18-hallo-natt.webp"
     }
   ]
 }
