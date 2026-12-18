@@ -493,7 +493,9 @@
       },
       {
         "href": "gransessa/tonen-som-forsvann-i-trafiken.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-18T03:15:12+00:00",
+        "commit": "6cfb05e0318b5b4609f5c1e232fdae17416d5cdb"
       }
     ],
     "nyheter": [
