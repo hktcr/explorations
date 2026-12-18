@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-17",
-      "place": "Derryclare, Connemara",
-      "portraitNightX": 48,
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-17-derryclare-formorker.webp",
-          "x": 48
-        },
-        {
-          "from": 540,
-          "path": "portal-landscapes/2026-12-17-derryclare-gryning.webp",
-          "x": 48
-        },
-        {
-          "from": 585,
-          "path": "portal-landscapes/2026-12-17-derryclare-morgon.webp",
-          "x": 48
-        },
-        {
-          "from": 675,
-          "path": "portal-landscapes/2026-12-17-derryclare-formiddag.webp",
-          "x": 48
-        },
-        {
-          "from": 810,
-          "path": "portal-landscapes/2026-12-17-derryclare-middagsljus.webp",
-          "x": 48
-        },
-        {
-          "from": 1035,
-          "path": "portal-landscapes/2026-12-17-derryclare-skymning.webp",
-          "x": 48
-        },
-        {
-          "from": 1110,
-          "path": "portal-landscapes/2026-12-17-derryclare-kvall.webp",
-          "x": 48
-        }
-      ],
-      "night": "portal-landscapes/2026-12-17-derryclare-natt.webp"
-    },
-    {
       "day": "2026-12-18",
       "place": "Hållö, Bohuslän",
       "portraitNightX": 55,
@@ -87,6 +44,49 @@
         }
       ],
       "night": "portal-landscapes/2026-12-18-hallo-natt.webp"
+    },
+    {
+      "day": "2026-12-19",
+      "place": "Glen Torridon, Scottish Highlands",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-19-torridon-formorker.webp",
+          "x": 43
+        },
+        {
+          "from": 555,
+          "path": "portal-landscapes/2026-12-19-torridon-gryning.webp",
+          "x": 43
+        },
+        {
+          "from": 600,
+          "path": "portal-landscapes/2026-12-19-torridon-morgon.webp",
+          "x": 43
+        },
+        {
+          "from": 675,
+          "path": "portal-landscapes/2026-12-19-torridon-formiddag.webp",
+          "x": 43
+        },
+        {
+          "from": 795,
+          "path": "portal-landscapes/2026-12-19-torridon-middagsljus.webp",
+          "x": 43
+        },
+        {
+          "from": 990,
+          "path": "portal-landscapes/2026-12-19-torridon-skymning.webp",
+          "x": 43
+        },
+        {
+          "from": 1065,
+          "path": "portal-landscapes/2026-12-19-torridon-kvall.webp",
+          "x": 43
+        }
+      ],
+      "night": "portal-landscapes/2026-12-19-torridon-natt.webp",
+      "portraitNightX": 43
     }
   ]
 }
