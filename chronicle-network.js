@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded",() => {
   const sync=()=>{
     const open=location.hash==="#kronikor";panel.hidden=!open;essay.hidden=open;reset.hidden=open;
     document.getElementById('natverkStatus').hidden=open;
-    contrast.textContent=open?"Essäer":"Redaktionen";contrast.href=open?"#essaer":"#kronikor";
+    contrast.style.display=open?"":"none";contrast.textContent=open?"Essäer":"Redaktionen · arkiv";contrast.href=open?"#essaer":"#kronikor";
     if(open){
       if(savedTerms)savedTerms.sync();
       query.value=(new URL(location.href).searchParams.get("cq")||"").slice(0,240);
