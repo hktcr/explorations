@@ -9,10 +9,11 @@ const sim=[{id:'a',rows:openMeteo({hourly:{time:ids,temperature_2m:[0,1,2],wind_
 test('median and exact UTC timestamp, distinguish dry zero, unavailable and overlapping windows',()=>{const r=combine(sim,t);assert.equal(r.used.size,3); assert.deepEqual(r.rows[0].temp,{mid:4,min:0,max:10,n:3});assert.deepEqual(r.rows[0].rain,{mid:2,min:0,max:4,n:3});assert.equal(r.rows[1].rain.n,1);assert.equal(r.rows[1].temp.n,2);});
 test('nonusable results do not inflate provider count, no filling missing values or impossible data',()=>{const r=combine([{id:'b',rows:new Map()},{id:'x',rows:openMeteo({hourly:{time:[ids[0]],temperature_2m:[null],wind_speed_10m:[-1],precipitation:[0]}})}],t);assert.deepEqual([...r.used],['x']);assert.equal(r.rows[0].rain.mid,0);assert.equal(r.rows[0].wind,null);assert.equal(r.rows[0].temp,null);});
 test('uses three distinct HTTPS services and m/s',()=>{assert.equal(new Set(providers.map(p=>new URL(p.build('56.140','12.950')).origin)).size,3);assert.equal(new URL(providers[0].build(56,12)).searchParams.get('wind_speed_unit'),'ms');});
-test('portal puts search above tools and both routes use identical landscape script',()=>{
+test('portal starts with search and the direct weather route shares the landscape control',()=>{
  const root=new JSDOM(fs.readFileSync('index.html','utf8')),page=new JSDOM(fs.readFileSync('vader/index.html','utf8'));
  assert.equal(root.window.document.querySelector('.portal-search-line').firstElementChild.id,'searchForm');
- assert.equal(root.window.document.querySelector('.portal-tool-row #portalWeather').getAttribute('href'),'vader/');
+ assert.ok(page.window.document.querySelector('#placeForm'));
+ assert.equal(root.window.document.querySelector('a[href="vader/"]'),null);
  const script=doc=>[...doc.querySelectorAll('script[src]')].find(x=>x.getAttribute('src').includes('portal-landscape.js')).getAttribute('src');
  assert.equal(script(root.window.document),'portal-landscape.js?v=weather-4');assert.equal(script(page.window.document),'../portal-landscape.js?v=weather-4');
  assert.equal(page.window.document.querySelector('#portalLandscape').getAttribute('data-landscape-root'),'../');

@@ -8,7 +8,13 @@
   const status = document.getElementById('recentCheck');
   const interval = 15 * 60 * 1000;
   const clock = new Intl.DateTimeFormat('sv-SE', { timeZone:'Europe/Stockholm', dateStyle:'long', timeStyle:'medium' });
-  const byPath = new Map(Array.from(list.children, row => [row.querySelector('a').getAttribute('href'), row]));
+  const editorialFormats = new Set(['Essä','Vetenskaplig briefing','Gränsessä']);
+  const archivedFormats = new Set(['Timmen','Halvtimmen','Reportage','Nyhetsrapport']);
+  const byPath = new Map();
+  for (const row of Array.from(list.children)) {
+    if (editorialFormats.has(row.dataset.format)) byPath.set(row.querySelector('a').getAttribute('href'), row);
+    else row.remove();
+  }
   const count = document.getElementById('recentCount');
   const todayShelf = document.getElementById('todayPublications');
   const stockholmDate = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Stockholm', year:'numeric', month:'2-digit', day:'2-digit'});
@@ -76,7 +82,7 @@
     for (const item of data.titles) {
       if (!item || typeof item.href !== 'string' || !/^(?:[a-zA-Z0-9_-]+\/)+(?:[a-zA-Z0-9_-]+\.html)?$/.test(item.href) ||
           paths.has(item.href) || !Number.isInteger(item.order) ||
-          !['Essä','Vetenskaplig briefing','Gränsessä'].includes(item.format) ||
+          !(editorialFormats.has(item.format) || archivedFormats.has(item.format)) ||
           typeof item.title !== 'string' || !item.title.trim() || typeof item.metadata !== 'string' ||
           ![item.published,item.updated].every(t => t === '' || (typeof t === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/.test(t) && Number.isFinite(Date.parse(t))))) throw Error('Ogiltig titel');
       paths.add(item.href);
@@ -87,7 +93,10 @@
         lead.at !== briefing[lead.kind] || typeof lead.dateLabel !== 'string' || Boolean(lead.at) !== Boolean(lead.dateLabel))) {
       throw Error('Ogiltigt tidskvitto för briefing');
     }
+    const editorialPaths = new Set();
     for (const item of data.titles) {
+      if (!editorialFormats.has(item.format)) continue;
+      editorialPaths.add(item.href);
       let row = byPath.get(item.href);
       if (!row) {
         row = document.createElement('li');
@@ -104,7 +113,7 @@
       if (meta.textContent !== label) meta.textContent = label;
     }
     for (const [path,row] of byPath) {
-      if (paths.has(path)) continue;
+      if (editorialPaths.has(path)) continue;
       if (row.contains(document.activeElement)) document.getElementById('recentHeading').focus({preventScroll:true});
       row.remove(); byPath.delete(path);
     }

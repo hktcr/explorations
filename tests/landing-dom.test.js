@@ -35,7 +35,7 @@ test('main search opens a briefing in its own group and links to the matching pa
   assert.doesNotMatch(results.textContent,/Ingen träff|undefined/);
  }finally{h.close();}
 });
-test('the portal finds a phrase inside a published temarapport and links to its passage',async()=>{
+test('the portal finds the full text of a thematic briefing without reviving the themes archive',async()=>{
  const h=await harness();
  const reportPath='vetenskaplig-briefing/tema-ai-energi-2026-w49/';
  try{
@@ -44,15 +44,18 @@ test('the portal finds a phrase inside a published temarapport and links to its 
   const report=()=>results.querySelector(`h3 a[href="${reportPath}"]`)?.closest('.search-result');
   assert.ok(report());
   await h.type('”en tiondels sekund”');
-  assert.equal(report().querySelector('.result-type').textContent,'Temarapport');
+  assert.equal(report().querySelector('.result-type').textContent,'Vetenskaplig briefing');
   assert.equal(report().querySelector('mark').textContent,'en tiondels sekund');
   assert.equal(report().querySelector('.snippet-jump').getAttribute('href'),reportPath+'#energi-och-svarstid');
-  h.el('formatFilters').querySelector('[data-format="Temarapporter"]').click();
-  assert.equal(report(),undefined);
+  assert.equal(h.el('formatFilters').querySelector('[data-format="Temarapporter"]'),null);
+  const filter=h.el('formatFilters').querySelector('[data-format="Vetenskapliga briefingar"]');
+  assert.ok(filter);filter.click();
+  assert.equal(report(),undefined);filter.click();
   await h.type('"en sekund tiondels"');
   assert.equal(report(),undefined);
-  await h.type('"AI förbjuds i skolan"');
-  assert.ok(results.querySelector('h3 a[href="temarapporter/#ai-forbud"]'));
+  await h.type('"begränsa tillgång"');
+  assert.equal(results.querySelector('h3 a[href="temarapporter/#ai-forbud"]'),null);
+  assert.ok(results.querySelector('h3 a[href="vetenskaplig-briefing/tema-ai-forbud-2026-w51/"]'));
  }finally{h.close();}
 });
 test('an older essay-only search index retains its full text while retry can recover briefings',async()=>{
@@ -64,7 +67,7 @@ test('an older essay-only search index retains its full text while retry can rec
   await h.type('"recalibrating global data center"');
   assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/ai-environmental-impact/);
   assert.match(h.el('natverkStatus').textContent,/Sökuppgifter för Vetenskaplig briefing saknas/);
-  assert.match(h.el('natverkStatus').textContent,/Temarapporternas fulltext är tillfälligt otillgänglig/);
+  assert.doesNotMatch(h.el('natverkStatus').textContent,/Temarapporternas fulltext/);
   assert.equal(h.el('retrySearch').hidden,false);
   current={...data,briefings:[]};
   h.click('retrySearch');await tick();await tick();
@@ -121,7 +124,7 @@ test('result text uses declared essay language, Swedish UI and unknown bibliogra
 test('metadata-enriched title search is labelled as metadata, not verified scientific support',async()=>{
  const h=await harness();try{await h.type('"Radiocarbon dates of two musk ox vertebrae"');assert.match(h.el('traffar').textContent,/Källtitel från bibliografiska metadata/);assert.match(h.el('traffar').querySelector('.search-result h3 a').href,/muskoxen-norway/);assert.ok(!h.el('traffar').textContent.includes('Verified'));assert.equal(h.el('traffar').querySelector('.snippet-evidence').getAttribute('lang'),'');}finally{h.close();}
 });
-test('only the search guidance and legend fold, with all three latest links and the search field kept outside',async()=>{
+test('only the search guidance and legend fold, with both retained latest links and the search field kept outside',async()=>{
  const h=await harness();
  try {
   const d=h.w.document, help=d.querySelector('details.portal-search-help');
@@ -134,10 +137,10 @@ test('only the search guidance and legend fold, with all three latest links and 
    assert.ok(!help.contains(row));
    assert.ok(row.querySelector('a[href]'));
   }
-  assert.deepEqual([...d.querySelectorAll('.portal-latest dt')].map(n=>n.textContent),['Senast från Redaktionen','Senaste essän','Senaste briefingen']);
+  assert.deepEqual([...d.querySelectorAll('.portal-latest dt')].map(n=>n.textContent),['Senaste essän','Senaste briefingen']);
   help.querySelector('summary').click();assert.equal(help.open,true);
   help.querySelector('summary').click();assert.equal(help.open,false);
-  assert.equal(d.querySelector('.landing-actions a[href="timkronikan/"]').textContent,'Redaktionen');
+  assert.equal(d.querySelector('.landing-actions a[href="timkronikan/"]'),null);
   assert.equal(d.querySelector('.landing-actions a[href="vetenskaplig-briefing/"]').textContent,'Vetenskaplig briefing');
  } finally {h.close();}
 });

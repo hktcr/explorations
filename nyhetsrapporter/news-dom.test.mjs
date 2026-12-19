@@ -5,8 +5,11 @@ import {JSDOM} from 'jsdom';
 const edition={id:'EX-NYHET-20261209-MORGON-R1',title:'Provutgåva',state:'published',path:'utgavor/ex-nyhet-20261209-morgon-r1/',publishedAt:'2026-01-01T04:05:00Z'};
 const js=readFileSync('nyhetsrapporter/news.mjs','utf8').replace('./news-state.mjs',new URL('./news-state.mjs',import.meta.url).href).replace('import.meta.url',JSON.stringify('https://example.test/explorations/nyhetsrapporter/news.mjs'));
 const pause=()=>new Promise(r=>setTimeout(r,15));
-test('portal indicator and reading confirmation with published, not draft, data',async()=>{
- const html=readFileSync('index.html','utf8');
+test('legacy news indicator keeps its publication and reading rules without reconnecting the homepage',async()=>{
+ const home=new JSDOM(readFileSync('index.html','utf8'));
+ assert.equal(home.window.document.querySelector('#portalNews,#newsUnread,script[src*="nyhetsrapporter/news.mjs"]'),null);
+ home.window.close();
+ const html='<a id="portalNews" href="nyhetsrapporter/">Nyhetsrapporter<span id="newsUnread" hidden>Ny</span></a>';
  const dom=new JSDOM(html,{url:'https://example.test/explorations/'});
  const hooks={}; const backing=new Map();
  globalThis.document=dom.window.document;

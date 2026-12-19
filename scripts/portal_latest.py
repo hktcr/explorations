@@ -111,7 +111,7 @@ def latest(state, section, items):
 
 def rows(state, catalog):
     lines = []
-    for section, label in [('redaktionen', 'Senast från Redaktionen'), ('essa', 'Senaste essän'), ('briefing', 'Senaste briefingen')]:
+    for section, label in [('essa', 'Senaste essän'), ('briefing', 'Senaste briefingen')]:
         event = latest(state, section, catalog[section])
         if event is None:
             continue
@@ -227,7 +227,9 @@ def project(root, update=None, receipt=None):
         payload = json.dumps({'version': 1, 'titles': records, 'latestBriefing': briefing}, ensure_ascii=False, separators=(',', ':')) + '\n'
         if not feed.exists() or feed.read_text(encoding='utf-8') != payload:
             feed.write_text(payload, encoding='utf-8')
-        html = prefix + start + '\n' + recent_rows(records) + '\n' + end + suffix
+        # The shared feed also serves direct archive readers; the homepage never lists their entries.
+        public_formats = {'Essä', 'Vetenskaplig briefing', 'Gränsessä'}
+        html = prefix + start + '\n' + recent_rows(r for r in records if r['format'] in public_formats) + '\n' + end + suffix
     encoded = json.dumps(state, ensure_ascii=False, indent=2) + '\n'
     if encoded != state_file.read_text(encoding='utf-8'):
         state_file.write_text(encoded, encoding='utf-8')

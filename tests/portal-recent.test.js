@@ -16,9 +16,9 @@ test('rolling publications, verified refresh at each quarter-hour, focus and las
     Object.defineProperty(w.document,'hidden',{get:()=>hidden});
     const poll=()=>{const [id,t]=[...tasks].find(([,v])=>v.fn.name==='check');tasks.delete(id);return t.fn();};
     w.fetch=(_url,opts)=>{assert.equal(opts.cache,'no-cache');calls++;return new Promise(resolve=>{fulfill=resolve;});};
-    const make=(path,age,format='Timmen')=>({href:path+'/index.html',format,title:path,order:1,published:new Date(now-age).toISOString(),updated:'',metadata:'Publicerad'});
+    const make=(path,age,format='Vetenskaplig briefing')=>({href:path+'/index.html',format,title:path,order:1,published:new Date(now-age).toISOString(),updated:'',metadata:'Publicerad'});
     const day=86400000;
-    const records=[make('just-in',day-1),make('boundary',day),make('outside',day+1),make('old-essay',day*3,'Essä'),make('future',-day),{...make('revised',day*5),updated:new Date(now-1000).toISOString()}];
+    const records=[make('just-in',day-1),make('boundary',day),make('outside',day+1),make('legacy-news',1000,'Nyhetsrapport'),make('legacy-chronicle',1000,'Timmen'),make('old-essay',day*3,'Essä'),make('future',-day),{...make('revised',day*5),updated:new Date(now-1000).toISOString()}];
     const data=()=>({ok:true,json:async()=>({version:1,titles:records})});
     w.eval(fs.readFileSync('portal-recent.js','utf8'));
     const first=poll();w.dispatchEvent(new w.Event('pageshow'));
@@ -26,6 +26,8 @@ test('rolling publications, verified refresh at each quarter-hour, focus and las
     fulfill(data());await first;
     const doc=w.document, rows=()=>[...doc.querySelectorAll('#recentEditions li:not([hidden])')];
     assert.deepEqual(rows().map(r=>r.querySelector('a').textContent),['revised','just-in','old-essay']);
+    assert.equal(doc.querySelector('#recentEditions a[href*="legacy-"]'),null);
+    assert.equal(doc.querySelector('#todayPublications a[href*="legacy-"]'),null);
     assert.deepEqual(rows().filter(r=>r.classList.contains('recent-publication')).map(r=>r.firstChild.textContent),['just-in']);
     assert.equal([...tasks.values()].find(t=>t.fn.name==='check').delay, 900000);
     const text=doc.getElementById('recentCheck').textContent;
@@ -45,7 +47,7 @@ test('rolling publications, verified refresh at each quarter-hour, focus and las
   } finally {w.close();}
 });
 
-test('a verified refresh updates the third row on the same permanent article link', async () => {
+test('a verified refresh updates the retained briefing row on the same permanent article link', async () => {
   const dom = new JSDOM(fs.readFileSync('index.html','utf8'), {runScripts:'outside-only',pretendToBeVisual:true});
   const w = dom.window, doc = w.document;
   try {
@@ -55,16 +57,16 @@ test('a verified refresh updates the third row on the same permanent article lin
     const row = doc.querySelector('dl.portal-latest > [data-latest="briefing"]');
     const link = row.querySelector('dd a');
     link.focus();
-    post.updated = lead.at = '2026-11-25T03:10:00Z';
+    post.updated = lead.at = '2026-12-19T03:10:00Z';
     lead.kind = 'updated';
-    lead.dateLabel = '25 november 2026 kl. 04.10';
+    lead.dateLabel = '19 december 2026 kl. 04.10';
     w.fetch = async () => ({ok:true,json:async()=>data});
     w.eval(fs.readFileSync('portal-recent.js','utf8'));
-    await new Promise(resolve=>w.setTimeout(resolve,30));
-    assert.equal(row.querySelector('small').textContent, 'Uppdaterad 25 november 2026 kl. 04.10');
+    for (let i=0;i<20 && row.querySelector('time')?.dateTime!==lead.at;i++) await new Promise(resolve=>w.setTimeout(resolve,20));
+    assert.equal(row.querySelector('small').textContent, 'Uppdaterad 19 december 2026 kl. 04.10');
     assert.equal(row.querySelector('time').dateTime, lead.at);
     assert.equal(doc.activeElement,link);
-    assert.equal(doc.querySelectorAll('dl.portal-latest > div').length,3);
+    assert.equal(doc.querySelectorAll('dl.portal-latest > div').length,2);
   } finally { w.close(); }
 });
 
@@ -89,9 +91,8 @@ test('the homepage lists only today’s new publications, as titles in Swedish c
     assert.deepEqual(titles(),['Andra i dag','Första i dag']);
     const toggle=doc.getElementById('portalToday');
     assert.equal(toggle.open,false);
-    const themes=doc.getElementById('portalThemes');
-    assert.equal(doc.querySelector('#portalWeather').nextElementSibling,themes);
-    assert.equal(themes.nextElementSibling,toggle);
+    assert.equal(doc.querySelector('#portalSources').nextElementSibling,toggle);
+    assert.equal(doc.getElementById('portalThemes'),null);
     assert.equal(doc.getElementById('todayCount').textContent,'2');
     const button=doc.getElementById('portalTodayButton');
     button.click(); assert.equal(toggle.open,true);

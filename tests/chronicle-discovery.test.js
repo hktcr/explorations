@@ -39,7 +39,7 @@ test("mismatched host, anchor or index count fail closed",async()=>{
   try{await assert.rejects(w.ExplorationsChronicles.load());}finally{w.close();}
  }
 });
-test("landing preserves search results and displays separate chronicle group",async()=>{
+test("landing preserves essay search without making the direct chronicle archive discoverable there",async()=>{
  const w=setup(read("index.html"),"https://example.test/explorations/?q=partierna","", "landing.js");
  const input=w.document.getElementById("searchInput");w.fetch=async url=>({ok:true,json:async()=>url.startsWith("landing-search-index")?JSON.parse(read("landing-search-index.json")):corpus()});
  try{
@@ -48,9 +48,9 @@ test("landing preserves search results and displays separate chronicle group",as
   input.dispatchEvent(new w.Event("input",{bubbles:true}));
   await wait(240);
   const titles=[...w.document.querySelectorAll(".xr-search-group")].map(e=>e.textContent);
-  assert.ok(titles.includes("Redaktionen"));
+  assert.ok(!titles.includes("Redaktionen"));
   assert.ok(titles.includes("Essäer"));
-  assert.ok(w.document.querySelector(".xr-chronicle-hit a"));
+  assert.equal(w.document.querySelector(".xr-chronicle-hit a"),null);
  }finally{w.close();}
 });
 test("node network only renders collection branches and exposes topic filter without inferred links", async () => {

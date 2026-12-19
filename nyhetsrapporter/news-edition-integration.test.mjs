@@ -20,10 +20,10 @@ test('exact lunch edition: unreviewed stays unread-neutral; correct path marks o
   const draft=await setup(realFile,'nyhetsrapporter/'+edition.path,saved,fixture);
   assert.equal(draft.doc.querySelector('main').dataset.newsId,id);assert.equal(draft.doc.querySelectorAll('article').length,3);assert.equal(saved.get(key),undefined);draft.close();
   fixture.latest=edition;
-  const portal=await setup('index.html','',saved,fixture);assert.equal(portal.doc.querySelector('#newsUnread').hidden,false);portal.close();
+  const portal=await setup('index.html','',saved,fixture);assert.equal(portal.doc.querySelector('#newsUnread,#portalNews'),null);assert.equal(saved.get(key),undefined);portal.close();
   const wrong=await setup(realFile,'nyhetsrapporter/utgavor/annan/',saved,fixture);assert.equal(saved.get(key),undefined);wrong.close();
   const real=await setup(realFile,'nyhetsrapporter/'+edition.path+'index.html',saved,fixture);assert.equal(saved.get(key),id);real.close();
-  const after=await setup('index.html','',saved,fixture);assert.equal(after.doc.querySelector('#newsUnread').hidden,true);after.close();
+  const after=await setup('index.html','',saved,fixture);assert.equal(after.doc.querySelector('#newsUnread,#portalNews'),null);assert.equal(saved.get(key),id);after.close();
   const archive=await setup('nyhetsrapporter/index.html','nyhetsrapporter/',saved,fixture);assert.equal(archive.doc.querySelector('#newsLatest a').href,root+'nyhetsrapporter/'+edition.path);
   fixture.latest=null;await archive.callbacks.pageshow();assert.equal(archive.doc.querySelector('#newsLatest a'),null);assert.match(archive.doc.querySelector('#newsLatest').textContent,/Ingen utgåva/);archive.close();
  }finally{globalThis.setInterval=timer}

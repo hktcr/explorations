@@ -90,6 +90,7 @@ def project(root):
                 dates.setdefault(entry['href'], {})['published'] = timestamp(entry['archiveAt'])
         groups.append(('Nyhetsrapporter', rows))
     formats, items, all_topics = [], [], {}
+    editorial_sections = {'essaer', 'briefingar', 'gransessaer'}
     for i, (label, entries) in enumerate(groups):
         if not entries:
             continue
@@ -117,7 +118,9 @@ def project(root):
             order = int(pub.timestamp()) if pub else None
             topic_attr = escape(json.dumps(terms, ensure_ascii=False), quote=True)
             keywords = escape(essay_keywords.get(href, ''), quote=True)
-            item = (f'<li data-keywords="{keywords}" data-format="g{i}" data-topics="{topic_attr}"><a href="../{escape(href)}">'
+            # Keep archive records accessible by their existing scoped URLs, but do not expose them before JS filters the unscoped catalogue.
+            hidden = '' if section in editorial_sections else ' hidden'
+            item = (f'<li data-keywords="{keywords}" data-format="g{i}" data-topics="{topic_attr}"{hidden}><a href="../{escape(href)}">'
                     f'{escape(title)}</a><small>{" · ".join(details)}</small></li>')
             items.append((order, title, item))
     items.sort(key=lambda entry: (entry[0] is None, -(entry[0] or 0), entry[1].casefold()))
