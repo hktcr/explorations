@@ -56,9 +56,9 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
     function addText(parent,text,tag='span',className,language){const n=document.createElement(tag);if(className)n.className=className;if(language!==undefined)n.lang=language;n.textContent=text;parent.appendChild(n);return n;}
     function render(found,briefings,limited,archive,chronicleFound,chronicleLimited,sourceFound){
       const query = input.value.trim();
-      const themeSeries = themeIndex ? engine.search(themeIndex, query) : [];
-      const themeEditions = briefings?.filter(row => themes?.themeForBriefing(row.slug)) || [];
-      const otherBriefings = briefings?.filter(row => !themes?.themeForBriefing(row.slug)) || [];
+      const themeSeries = [];
+      const themeEditions = [];
+      const otherBriefings = briefings || [];
       results.replaceChildren();const visible=found.filter(r=>!isHidden(r.slug));
       if(query!==filterQuery){excluded.clear();filterQuery=query;}
       const publications = sourceFound?.filter(row => sourceSearch.type(row) !== 'Källa') || [];
@@ -85,7 +85,6 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       if(themeCount) status.textContent+=' '+(themeCount===1?'1 träff':themeCount+' träffar')+' i Temarapporter.';
       if(briefings) status.textContent+=' '+(otherBriefings.length===1?'1 träff':otherBriefings.length+' träffar')+' i Vetenskaplig briefing.';
       else if(!limited) status.textContent+=' Sökuppgifter för Vetenskaplig briefing saknas.';
-      if(!briefings) status.textContent+=' Temarapporternas fulltext är tillfälligt otillgänglig.';
       retry.hidden=!limited && !!briefings && !!sourceFound;
       if(sourceFound) status.textContent+=' '+sourceFound.length+' träffar i källregistret.';
       else addText(results,'Källregistret kunde inte hämtas. Försök igen.','p','search-empty');
@@ -203,7 +202,7 @@ syncNetworkLink();mode=next;document.body.dataset.view=next;show(grid,next==='al
       if(!query){setMode(mode==='all'?'all':'home');overview();results.replaceChildren();retry.hidden=true;return;}
       setMode('results');retry.hidden=true;status.textContent='Söker…';
       const [essay,chronicle,source]=await Promise.allSettled([load(),
-        chronicles?chronicles.load():Promise.resolve(null),sourceSearch?.load()]);
+        Promise.resolve(null),sourceSearch?.load()]);
       const limited=essay.status!=='fulfilled',corpus=limited?fallback:essay.value.essays;
       const archive=chronicle.status==='fulfilled'?chronicle.value:null;
       if(token!==generation || input.value.trim()!==query)return;
