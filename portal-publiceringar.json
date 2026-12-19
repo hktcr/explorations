@@ -110,6 +110,7 @@
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
       "gransessa/nar-isen-ligger-i-oordning.html",
       "gransessa/sekunderna-som-blev-over.html",
+      "gransessa/strimman-som-blev-kvar.html",
       "gransessa/tjalen-under-den-tunna-snon.html",
       "gransessa/tonen-som-forsvann-i-trafiken.html"
     ],
@@ -496,6 +497,10 @@
         "kind": "published",
         "at": "2026-12-18T03:15:12+00:00",
         "commit": "6cfb05e0318b5b4609f5c1e232fdae17416d5cdb"
+      },
+      {
+        "href": "gransessa/strimman-som-blev-kvar.html",
+        "kind": "published"
       }
     ],
     "nyheter": [
