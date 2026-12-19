@@ -45,11 +45,8 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <link rel="stylesheet" href="explorations-theme.css?v=20261122-theme-1">
 <link rel="stylesheet" href="chronicle-discovery.css?v=20261122-chronicles-1">
 <link rel="stylesheet" href="portal-recent.css?v=4">
-<script src="portal-recent.js?v=8" defer></script>
-<link rel="stylesheet" href="nyhetsrapporter/news.css?v=20261216b">
-<script type="module" src="nyhetsrapporter/news.mjs?v=20261216b"></script>
+<script src="portal-recent.js?v=20261219-essa" defer></script>
 <link rel="stylesheet" href="temarapporter/themes.css?v=2">
-<script src="temarapporter/themes.js?v=3" defer></script>
 <style>/* Keep the older categories and archive in the source, off the portal view. */
 #mainContent .daily-picture,#mainContent .portal-latest{display:none!important}
 </style>
@@ -74,24 +71,20 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <div class="portal-surface">
 <header class="library-header" id="searchFirst"><h1><a href="./" aria-label="Explorations – till portalen">Explorations</a></h1><p>A growing library of deep dives into fascinating topics</p><span data-xr-theme-slot></span></header>
 
-<div class="search-container" lang="sv"><div class="portal-search-line"><form id="searchForm" role="search"><label for="searchInput" class="visually-hidden">Sök i essäer, briefingar, temarapporter, Redaktionen och källor</label><input type="search" class="search-input" id="searchInput" aria-label="Sök i hela biblioteket" aria-describedby="searchHelp" placeholder="Sök i biblioteket" autocomplete="off" maxlength="240"><button type="button" id="clearSearch" class="search-clear" aria-label="Rensa sökningen" hidden>×</button></form>
+<div class="search-container" lang="sv"><div class="portal-search-line"><form id="searchForm" role="search"><label for="searchInput" class="visually-hidden">Sök i essäer, vetenskapliga briefingar och källor</label><input type="search" class="search-input" id="searchInput" aria-label="Sök i hela biblioteket" aria-describedby="searchHelp" placeholder="Sök i biblioteket" autocomplete="off" maxlength="240"><button type="button" id="clearSearch" class="search-clear" aria-label="Rensa sökningen" hidden>×</button></form>
 <div class="portal-tool-row" role="group" aria-label="Explorations verktyg">
 <a id="portalNetworkSearch" class="portal-network-search" href="natverk/" aria-label="Sök i nodnätverket"><svg viewBox="0 0 44 44" aria-hidden="true" fill="currentColor"><path d="M7 25 16 9 34 14 25 32 7 25 34 14M16 9 25 32 37 36" fill="none" stroke="currentColor"/><circle cx="7" cy="25" r="3"/><circle cx="16" cy="9" r="3.5"/><circle cx="34" cy="14" r="3"/><circle cx="25" cy="32" r="4"/><circle cx="37" cy="36" r="2"/></svg></a>
-<details class="portal-sections"><summary id="portalContents" aria-label="Visa avdelningar" title="Avdelningar"><svg viewBox="0 0 44 44" aria-hidden="true" fill="currentColor"><path d="M17 12h19M17 22h16M17 32h19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="9" cy="12" r="2.5"/><circle cx="9" cy="22" r="2.5"/><circle cx="9" cy="32" r="2.5"/></svg></summary><nav aria-label="Explorations avdelningar"><a href="innehall/">Alla texter</a><a href="innehall/?del=essaer">Essäer</a><a href="innehall/?del=nyhetsrapporter">Nyhetsrapporter</a><a href="innehall/?del=briefingar">Vetenskapliga briefingar</a><a href="innehall/?del=gransessaer">Gränsessäer</a><a href="innehall/?del=timmen">Timmen</a><a href="innehall/?del=halvtimmen">Halvtimmen</a><a href="innehall/?del=reportage">Reportage</a><a href="innehall/?del=tidigare-kapitel">Tidigare kapitel</a><a href="innehall/?del=noveller">Noveller</a><a href="timkronikan/">Redaktionen</a><a href="kallor/portal/">Källportalen</a><a href="lasradarn/" lang="sv">Läsradarn</a>
-</nav></details>
+<details class="portal-sections"><summary id="portalContents" aria-label="Visa avdelningar" title="Avdelningar"><svg viewBox="0 0 44 44" aria-hidden="true" fill="currentColor"><path d="M17 12h19M17 22h16M17 32h19" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="9" cy="12" r="2.5"/><circle cx="9" cy="22" r="2.5"/><circle cx="9" cy="32" r="2.5"/></svg></summary><nav aria-label="Explorations avdelningar"><a href="innehall/?del=essaer">Essäer</a><a href="innehall/?del=gransessaer">Gränsessäer</a><a href="innehall/?del=briefingar">Vetenskapliga briefingar</a><a href="kallor/portal/">Källor</a></nav></details>
 <a id="portalSources" href="kallor/portal/" aria-label="Till källportalen" title="Källportalen"><svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13c-4-3-10-4-16-3v22c6-1 12 0 16 3 4-3 10-4 16-3V10c-6-1-12 0-16 3Zm0 0v22"/><path d="M11 17c2 0 5 .5 7 1.5m8 0c2-1 5-1.5 7-1.5"/></svg></a>
-<a id="portalWeather" href="vader/" title="Jämför väderprognoser"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 18h11a3.5 3.5 0 1 0-.8-6.9A5.2 5.2 0 0 0 7.6 12 3 3 0 1 0 7.5 18Z"/><path d="M6 4v2m-4.1.1 1.4 1.4M1 11h2m6.8-4 1.4-1.4"/></svg><span>Väder</span></a>
-<a id="portalThemes" href="temarapporter/"><span>Temarapporter</span><span id="portalThemeCount" aria-live="polite" aria-label="Uppdaterade temarapporter" hidden></span></a>
 <details id="portalToday" class="portal-today">
 <summary id="portalTodayButton"><span>Nytt för idag</span><span id="todayCount" class="portal-today-badge" aria-live="polite" aria-atomic="true">0</span></summary>
 <section id="todayPublications" aria-label="Nytt för idag">
 <p id="todayPublicationsEmpty">Inget nytt publicerat idag.</p><ul></ul><p id="todayPublicationsDelayed" role="status" hidden>Publiceringslistan kunde inte uppdateras. Visar senast tillgängliga uppgifter.</p>
 </section>
 </details>
-<a id="portalNews" href="nyhetsrapporter/"><span>Nyhetsrapporter</span><span id="newsUnread" aria-live="polite" hidden><span aria-hidden="true">1</span><span class="visually-hidden">Senaste rapporten är oläst</span></span></a>
 </div>
 <details class="portal-search-help"><summary aria-label="Sökhjälp och statussymboler" title="Sökhjälp och statussymboler"><span aria-hidden="true">▾</span></summary>
-<div class="portal-search-guide"><p id="searchHelp" class="search-note">Sök i essäer, briefingar, temarapporter, Redaktionen och källregistret. För källor kan du söka på bland annat titel, författare, ämne eller DOI.<br>Använd ”citattecken” för en exakt fras.</p>
+<div class="portal-search-guide"><p id="searchHelp" class="search-note">Sök i essäer, vetenskapliga briefingar och källregistret. För källor kan du söka på bland annat titel, författare, ämne eller DOI.<br>Använd ”citattecken” för en exakt fras.</p>
 <div id="explorations-status-legend" class="engagement-status-legend xr-library-legend" aria-label="Statussymboler i biblioteket"></div>
 <noscript><p lang="sv">Läst · Publicerad reflektion · Readwise-källa · Privata kommentarer på denna enhet</p></noscript></div>
 </details></div>
@@ -99,31 +92,16 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <p class="daily-picture" lang="sv"><a href="gransessa/" style="color:inherit">Där kartan tar slut</a> · Gränsessä: <a href="gransessa/det-som-leran-mindes.html" style="color:inherit">Det som leran mindes</a></p>
 <dl class="portal-latest" aria-label="Senaste publiceringar">
 <!-- portal-latest:start -->
-<div class="portal-latest-row" data-latest="redaktionen"><dt>Senast från Redaktionen</dt><dd><a href="timkronikan/reportage/2026-12-03-rapport.html">Barnen och internet 2026: vad unga gör på nätet och var vuxna kommer in</a><small>Reportage · Publicerad <time datetime="2026-12-03T10:14:31+00:00">3 december 2026 kl. 11.14</time></small></dd></div>
 <div class="portal-latest-row" data-latest="essa"><dt>Senaste essän</dt><dd><a href="nordkalotten-flyttfaglar-radar/index.html">The Invisible River: How Radar Revealed the High-Flying Nomads of the Arctic</a><small>Tid för sakuppdatering verifieras</small></dd></div>
 <div class="portal-latest-row" data-latest="briefing"><dt>Senaste briefingen</dt><dd><a href="vetenskaplig-briefing/tema-ai-stod-2026-w50/">När får läraren tid tillbaka?</a><small>Publicerad <time datetime="2026-12-15T20:59:42+00:00">15 december 2026 kl. 21.59</time></small></dd></div>
 <!-- portal-latest:end -->
 </dl>
-<div class="landing-actions"><button type="button" id="showAll">Alla essäer</button><button type="button" id="showSearch" hidden>Till sökningen</button><a href="kallor/" lang="sv">Källor</a><a href="timkronikan/" lang="sv">Redaktionen</a><a href="vetenskaplig-briefing/" lang="sv">Vetenskaplig briefing</a></div><div class="filter-row"><button type="button" class="read-filter" id="readFilter" aria-pressed="false">Dölj lästa (0)</button></div></div>
+<div class="landing-actions"><button type="button" id="showAll">Alla essäer</button><button type="button" id="showSearch" hidden>Till sökningen</button><a href="kallor/" lang="sv">Källor</a><a href="vetenskaplig-briefing/" lang="sv">Vetenskaplig briefing</a></div><div class="filter-row"><button type="button" class="read-filter" id="readFilter" aria-pressed="false">Dölj lästa (0)</button></div></div>
 <section class="recent-editions" id="recentEditions" aria-label="Publiceringsöversikt" lang="sv" hidden>
 <details class="recent-archive">
 <summary id="recentHeading">Publiceringsöversikt <span id="recentCount"></span></summary>
 <ul>
 <!-- portal-recent:start -->
-<li data-format="Timmen" data-order="0" data-published="2026-11-23T19:08:57Z" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-23-2000.html">Fem togs upp efter nödlarm i Skagerrak</a><small>Timmen · Publicerad 23 november 2026 kl. 20.08</small></li>
-<li data-format="Reportage" data-order="1" data-published="2026-11-24T03:31:36Z" data-updated=""><a href="timkronikan/reportage/2026-11-24-varlden.html">Tre vägar till krigskassan</a><small>Reportage · Publicerad 24 november 2026 kl. 04.31</small></li>
-<li data-format="Timmen" data-order="2" data-published="2026-11-24T03:41:55Z" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-24-0400.html">Australiska regeringen bekräftar uppgörelse om nätjättarnas ansvar</a><small>Timmen · Publicerad 24 november 2026 kl. 04.41</small></li>
-<li data-format="Timmen" data-order="3" data-published="2026-11-24T05:10:17Z" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-24-0600.html">Norsk majoritet i sikte för flexiblare skolstart</a><small>Timmen · Publicerad 24 november 2026 kl. 06.10</small></li>
-<li data-format="Timmen" data-order="4" data-published="2026-11-24T06:31:49Z" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-24-0700.html">Fler skadade rapporterades efter nattens angrepp mot Zaporizjzja</a><small>Timmen · Publicerad 24 november 2026 kl. 07.31</small></li>
-<li data-format="Halvtimmen" data-order="5" data-published="2026-11-24T07:48:58+00:00" data-updated=""><a href="timkronikan/inlagg/halvtimmen-2026-11-24-0830.html">När skogsvägen blir en vattenväg</a><small>Halvtimmen · Publicerad 24 november 2026 kl. 08.48</small></li>
-<li data-format="Halvtimmen" data-order="6" data-published="2026-11-24T08:10:28+00:00" data-updated=""><a href="timkronikan/inlagg/halvtimmen-2026-11-24-0900.html">Gör kameran månen större eller huset mindre?</a><small>Halvtimmen · Publicerad 24 november 2026 kl. 09.10</small></li>
-<li data-format="Timmen" data-order="7" data-published="2026-11-24T08:21:43+00:00" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-24-0900.html">När automaten tar en uppgift får någon annan en ny</a><small>Timmen · Publicerad 24 november 2026 kl. 09.21</small></li>
-<li data-format="Halvtimmen" data-order="8" data-published="2026-11-24T13:05:59+00:00" data-updated=""><a href="timkronikan/inlagg/halvtimmen-2026-11-24-0930.html">När en fråga når in i drömmen</a><small>Halvtimmen · Publicerad 24 november 2026 kl. 14.05</small></li>
-<li data-format="Timmen" data-order="9" data-published="2026-11-24T13:28:43+00:00" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-24-1000.html">Marie Linder ställer inte upp för omval i Hyresgästföreningen</a><small>Timmen · Publicerad 24 november 2026 kl. 14.28</small></li>
-<li data-format="Halvtimmen" data-order="10" data-published="2026-11-24T13:33:57+00:00" data-updated=""><a href="timkronikan/inlagg/halvtimmen-2026-11-24-1000.html">Tänderna som bevarade en bit av Varnhems barndomar</a><small>Halvtimmen · Publicerad 24 november 2026 kl. 14.33</small></li>
-<li data-format="Reportage" data-order="11" data-published="2026-11-24T13:52:07+00:00" data-updated=""><a href="timkronikan/reportage/2026-11-24-lunch.html">När fåglarna får företräde över Nordsjön</a><small>Reportage · Publicerad 24 november 2026 kl. 14.52</small></li>
-<li data-format="Timmen" data-order="12" data-published="2026-11-28T11:38:02+00:00" data-updated=""><a href="timkronikan/inlagg/inlagg-2026-11-28-1230.html">Varför räcker inte en satellit?</a><small>Timmen · Publicerad 28 november 2026 kl. 12.38</small></li>
-<li data-format="Reportage" data-order="13" data-published="2026-12-03T10:14:31+00:00" data-updated=""><a href="timkronikan/reportage/2026-12-03-rapport.html">Barnen och internet 2026: vad unga gör på nätet och var vuxna kommer in</a><small>Reportage · Publicerad 3 december 2026 kl. 11.14</small></li>
 <li data-format="Essä" data-order="0" data-published="2026-11-24T06:13:00Z" data-updated=""><a href="the-lesson-that-leaves-room-to-think/index.html">The Lesson That Leaves Room to Think</a><small>Essä · Publicerad 24 november 2026 kl. 07.13</small></li>
 <li data-format="Essä" data-order="1" data-published="2026-12-02T21:40:03+00:00" data-updated=""><a href="el-och-magnetism/index.html">Varför vrider sig kompassnålen?</a><small>Essä · Publicerad 2 december 2026 kl. 22.40</small></li>
 <li data-format="Essä" data-order="2" data-published="2026-12-04T13:46:06+00:00" data-updated=""><a href="the-long-life-of-the-olm/index.html">The Long Life of the Olm</a><small>Essä · Publicerad 4 december 2026 kl. 14.46</small></li>
@@ -163,10 +141,6 @@ html:not([data-theme="light"]):root{--bg:#121212;--text:#e0e0e0;--head:#e74c3c;-
 <li data-format="Gränsessä" data-order="12" data-published="2026-12-17T03:10:49+00:00" data-updated=""><a href="gransessa/tjalen-under-den-tunna-snon.html">Tjälen under den tunna snön</a><small>Gränsessä · Publicerad 17 december 2026 kl. 04.10</small></li>
 <li data-format="Gränsessä" data-order="13" data-published="2026-12-18T03:15:12+00:00" data-updated=""><a href="gransessa/tonen-som-forsvann-i-trafiken.html">Tonen som försvann i trafiken</a><small>Gränsessä · Publicerad 18 december 2026 kl. 04.15</small></li>
 <li data-format="Gränsessä" data-order="14" data-published="2026-12-19T03:04:09+00:00" data-updated=""><a href="gransessa/strimman-som-blev-kvar.html">Strimman som blev kvar</a><small>Gränsessä · Publicerad 19 december 2026 kl. 04.04</small></li>
-<li data-format="Nyhetsrapport" data-order="-1" data-published="" data-updated=""><a href="nyhetsrapporter/utgavor/ex-nyhet-20261215-morgon-r2/">Morgon den 15 december 2026 · Forskare hittade fosfatkedjor i prover från asteroiden Bennu</a><small>Nyhetsrapport · Arkiv · 15 december 2026 kl. 21.55</small></li>
-<li data-format="Nyhetsrapport" data-order="-1" data-published="" data-updated=""><a href="nyhetsrapporter/utgavor/ex-nyhet-20261215-lunch-r1/">Lunch den 15 december 2026 · Hur kan ett så stort ozonhål vara så grunt?</a><small>Nyhetsrapport · Arkiv · 15 december 2026 kl. 21.55</small></li>
-<li data-format="Nyhetsrapport" data-order="-1" data-published="" data-updated=""><a href="nyhetsrapporter/utgavor/ex-nyhet-20261215-kvall-r2/">Kväll den 15 december 2026 · Skolbibliotek kan ha personal och ändå vara underbemannade</a><small>Nyhetsrapport · Arkiv · 15 december 2026 kl. 21.55</small></li>
-<li data-format="Nyhetsrapport" data-order="0" data-published="2026-12-16T10:15:36+00:00" data-updated=""><a href="nyhetsrapporter/utgavor/ex-nyhet-20261216-morgon-r2/">Morgon den 16 december 2026 · EU enas om oförändrad kvot för rödspätta i Kattegatt</a><small>Nyhetsrapport · Publicerad 16 december 2026 kl. 11.15</small></li>
 <!-- portal-recent:end -->
 </ul>
 </details>
