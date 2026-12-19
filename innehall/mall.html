@@ -46,6 +46,13 @@ const readEntries = elements => Array.from(elements, element => {
 let entries = readEntries(list.children);
 const urlScope = new URLSearchParams(location.search).get('del');
 const scope = Array.from(form.elements.format.options).find(option => option.value && option.dataset.section === urlScope);
+const editorialFormats = new Set(['g0','g1','g7']);
+if (!scope) {
+  for (const option of Array.from(form.elements.format.options)) {
+    if (option.value && !editorialFormats.has(option.value)) option.remove();
+  }
+  form.elements.format.options[0].textContent = 'Alla publiceringsformat';
+}
 if (scope) {
   form.elements.format.value = scope.value;
   form.elements.format.closest('label').hidden = true;
@@ -88,6 +95,7 @@ function filter() {
   let visible = 0;
   for (const {element, topics, search} of entries) {
     element.hidden = ((scope?.value || form.elements.format.value) && element.dataset.format !== (scope?.value || form.elements.format.value))
+      || (!scope && !editorialFormats.has(element.dataset.format))
       || (form.elements.subject.value && !topics.includes(form.elements.subject.value))
       || (!words.every(word => search.includes(word)) && !scopedMatches?.has(canonical(element.querySelector('a').href)));
     if (!element.hidden) visible++;
