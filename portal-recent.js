@@ -76,7 +76,7 @@
     for (const item of data.titles) {
       if (!item || typeof item.href !== 'string' || !/^(?:[a-zA-Z0-9_-]+\/)+(?:[a-zA-Z0-9_-]+\.html)?$/.test(item.href) ||
           paths.has(item.href) || !Number.isInteger(item.order) ||
-          !['Timmen','Halvtimmen','Reportage','Essä','Vetenskaplig briefing','Gränsessä','Nyhetsrapport'].includes(item.format) ||
+          !['Essä','Vetenskaplig briefing','Gränsessä'].includes(item.format) ||
           typeof item.title !== 'string' || !item.title.trim() || typeof item.metadata !== 'string' ||
           ![item.published,item.updated].every(t => t === '' || (typeof t === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/.test(t) && Number.isFinite(Date.parse(t))))) throw Error('Ogiltig titel');
       paths.add(item.href);
@@ -218,7 +218,6 @@
     const freshCount = visible.filter(item => recent(item.published)).length;
     count.textContent = freshCount ? freshCount + ' senaste dygnet' : 'Senaste per format';
     for (const [selector, formats] of [
-      ['[data-latest="redaktionen"]', ['Timmen', 'Halvtimmen', 'Reportage']],
       ['[data-latest="essa"]', ['Essä']]
     ]) {
       const slot = document.querySelector(selector);
