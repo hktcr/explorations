@@ -416,7 +416,9 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-kontroll-2026-w51/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-20T07:07:13+00:00",
+        "commit": "e359eb5c34378ba394d68e62968296a1caeabf8f"
       }
     ],
     "gransessa": [
