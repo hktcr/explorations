@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-19",
-      "place": "Glen Torridon, Scottish Highlands",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-19-torridon-formorker.webp",
-          "x": 43
-        },
-        {
-          "from": 555,
-          "path": "portal-landscapes/2026-12-19-torridon-gryning.webp",
-          "x": 43
-        },
-        {
-          "from": 600,
-          "path": "portal-landscapes/2026-12-19-torridon-morgon.webp",
-          "x": 43
-        },
-        {
-          "from": 675,
-          "path": "portal-landscapes/2026-12-19-torridon-formiddag.webp",
-          "x": 43
-        },
-        {
-          "from": 795,
-          "path": "portal-landscapes/2026-12-19-torridon-middagsljus.webp",
-          "x": 43
-        },
-        {
-          "from": 990,
-          "path": "portal-landscapes/2026-12-19-torridon-skymning.webp",
-          "x": 43
-        },
-        {
-          "from": 1065,
-          "path": "portal-landscapes/2026-12-19-torridon-kvall.webp",
-          "x": 43
-        }
-      ],
-      "night": "portal-landscapes/2026-12-19-torridon-natt.webp",
-      "portraitNightX": 43
-    },
-    {
       "day": "2026-12-20",
       "place": "Krossbu, Jotunheimen",
       "frames": [
@@ -87,6 +44,49 @@
       ],
       "night": "portal-landscapes/2026-12-20-krossbu-natt.webp",
       "portraitNightX": 51
+    },
+    {
+      "day": "2026-12-21",
+      "place": "Wasdale, Lake District",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-21-wasdale-formorker.webp",
+          "x": 42
+        },
+        {
+          "from": 525,
+          "path": "portal-landscapes/2026-12-21-wasdale-gryning.webp",
+          "x": 42
+        },
+        {
+          "from": 570,
+          "path": "portal-landscapes/2026-12-21-wasdale-morgon.webp",
+          "x": 42
+        },
+        {
+          "from": 660,
+          "path": "portal-landscapes/2026-12-21-wasdale-formiddag.webp",
+          "x": 48
+        },
+        {
+          "from": 795,
+          "path": "portal-landscapes/2026-12-21-wasdale-middagsljus.webp",
+          "x": 42
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-21-wasdale-skymning.webp",
+          "x": 42
+        },
+        {
+          "from": 1140,
+          "path": "portal-landscapes/2026-12-21-wasdale-kvall.webp",
+          "x": 42
+        }
+      ],
+      "night": "portal-landscapes/2026-12-21-wasdale-natt.webp",
+      "portraitNightX": 42
     }
   ]
 }
