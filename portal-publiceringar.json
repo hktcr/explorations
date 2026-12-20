@@ -93,6 +93,7 @@
       "vetenskaplig-briefing/tema-ai-forbud-2026-w51/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-kontroll-2026-w51/index.html",
       "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
@@ -412,6 +413,10 @@
         "kind": "published",
         "at": "2026-12-15T20:59:42+00:00",
         "commit": "859bf1d4ccf3bb07f3959baedd693182a85f9518"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-kontroll-2026-w51/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
