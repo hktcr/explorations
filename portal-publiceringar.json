@@ -507,7 +507,9 @@
       },
       {
         "href": "gransessa/nar-luften-lamnar-isen.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-20T03:11:48+00:00",
+        "commit": "6add785fefde5ad70b4d8cc2f93f3e5791e47570"
       }
     ],
     "nyheter": [
