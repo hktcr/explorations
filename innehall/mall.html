@@ -26,7 +26,7 @@
 <a id="show-all-formats" href="./" hidden>Visa alla delar</a>
 <form id="filters" role="search" aria-label="Sök i innehållsförteckningen" hidden>
   <label class="search-label">Sök titel eller ämne<input id="query" type="search"></label>
-  <label>Format<select id="format"><option value="">Alla delar</option><!-- formats --></select></label>
+  <label>Format<select id="format"><option value="">Alla publiceringsformat</option><!-- formats --></select></label>
   <label>Ämne<select id="subject"><option value="">Alla ämnen</option><!-- topics --></select></label>
   <label>Sortera<select id="sort"><option value="recent">Senast publicerad</option><option value="title">Titel A–Ö</option></select></label>
 </form>
@@ -45,13 +45,14 @@ const readEntries = elements => Array.from(elements, element => {
 });
 let entries = readEntries(list.children);
 const urlScope = new URLSearchParams(location.search).get('del');
-const scope = Array.from(form.elements.format.options).find(option => option.value && option.dataset.section === urlScope);
-const editorialFormats = new Set(['g0','g1','g7']);
+const sectionOption = (options, section) => Array.from(options).find(o => o.value && o.dataset.section === section);
+const scope = sectionOption(form.elements.format.options, urlScope);
+const editorialSections = new Set(['essaer','briefingar','gransessaer']);
+const formatsForView = options => Array.from(options).filter(o => scope || !o.value || editorialSections.has(o.dataset.section));
 if (!scope) {
-  for (const option of Array.from(form.elements.format.options)) {
-    if (option.value && !editorialFormats.has(option.value)) option.remove();
-  }
-  form.elements.format.options[0].textContent = 'Alla publiceringsformat';
+  const formatOptions = Array.from(form.elements.format.options);
+  const allowed = new Set(formatsForView(formatOptions));
+  for (const option of formatOptions) if (!allowed.has(option)) option.remove();
 }
 if (scope) {
   form.elements.format.value = scope.value;
@@ -92,10 +93,13 @@ function updateSearch() {
 }
 function filter() {
   const words = normalize(form.elements.query.value.trim()).split(/\s+/).filter(Boolean);
+  const format = form.elements.format;
+  const scopedFormat = scope && sectionOption(format.options, scope.dataset.section)?.value;
+  const editorialFormats = new Set(formatsForView(format.options).filter(o => o.value).map(o => o.value));
   let visible = 0;
   for (const {element, topics, search} of entries) {
-    element.hidden = ((scope?.value || form.elements.format.value) && element.dataset.format !== (scope?.value || form.elements.format.value))
-      || (!scope && !editorialFormats.has(element.dataset.format))
+    element.hidden = (scope ? element.dataset.format !== scopedFormat
+      : !editorialFormats.has(element.dataset.format) || (format.value && element.dataset.format !== format.value))
       || (form.elements.subject.value && !topics.includes(form.elements.subject.value))
       || (!words.every(word => search.includes(word)) && !scopedMatches?.has(canonical(element.querySelector('a').href)));
     if (!element.hidden) visible++;
@@ -161,8 +165,9 @@ if (typeof window.setTimeout === 'function' && typeof DOMParser === 'function') 
   }
   function applyCatalog(html) {
     const next=new DOMParser().parseFromString(html,'text/html');
-    const rows=next.querySelectorAll('#entries > li'), formats=next.querySelectorAll('#format option'), subjects=next.querySelectorAll('#subject option');
-    if(!rows.length||!formats.length||!subjects.length) throw Error('Ofullständig katalog');
+    const rows=next.querySelectorAll('#entries > li'), rawFormats=next.querySelectorAll('#format option'), subjects=next.querySelectorAll('#subject option');
+    if(!rows.length||!rawFormats.length||!subjects.length) throw Error('Ofullständig katalog');
+    const formats=formatsForView(rawFormats);
     const key=catalogKey(rows,formats,subjects);
     if(key===fingerprint) return;
     const previous=new Map(entries.map(r=>[rowKey(r.element),r.element]));
@@ -170,7 +175,9 @@ if (typeof window.setTimeout === 'function' && typeof DOMParser === 'function') 
     const active=document.activeElement;
     const activeLink=list.contains(active)?active.getAttribute('href'):null;
     const format=form.elements.format, subject=form.elements.subject;
-    copyOptions(format,formats,format.value);
+    // A regenerated catalogue can change its numeric group IDs.
+    const section=scope?.dataset.section ?? format.selectedOptions[0]?.dataset.section;
+    copyOptions(format,formats,sectionOption(formats,section)?.value ?? '');
     copyOptions(subject,subjects,subject.value);
     entries=readEntries(nextRows); alphabetical=sortTitles();
     corpusRequest=null; refreshChronicles=true; scopedTerm=null;
