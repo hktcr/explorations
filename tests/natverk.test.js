@@ -66,7 +66,7 @@ test('responsivitetskontraktet täcker telefon, surfplatta och desktop', () => {
 test('den publicerade grafen har högst fem samband per nod och inga isolerade noder', () => {
   const network = JSON.parse(fs.readFileSync(path.join(root, 'natverk-index.json'), 'utf8'));
   const degree = {}; network.kanter.forEach(edge => { degree[edge.a]=(degree[edge.a]||0)+1; degree[edge.b]=(degree[edge.b]||0)+1; });
-  assert.equal(network.artiklar.length, 40); assert.equal(network.kanter.length, 57);
+  assert.equal(network.artiklar.length, 41); assert.equal(network.kanter.length, 58);
   network.artiklar.forEach(article => assert.ok(degree[article.slug] >= 1 && degree[article.slug] <= 5));
   assert.deepEqual([...new Set(network.kanter.map(edge => edge.status))], ['reviewed']);
 });
@@ -78,7 +78,7 @@ test('granskningsdatum bevaras per samband och äldre samband behåller standard
   const lesson = network.kanter.filter(edge => edge.a === 'the-lesson-that-leaves-room-to-think');
   assert.equal(lesson.length, 2);
   lesson.forEach(edge => assert.equal(edge.reviewedAt, '2026-11-03'));
-  const older = network.kanter.filter(edge => !['the-lesson-that-leaves-room-to-think', 'el-och-magnetism', 'the-long-life-of-the-olm', 'lacken-som-behover-fukt'].includes(edge.a));
+  const older = network.kanter.filter(edge => !['the-lesson-that-leaves-room-to-think', 'el-och-magnetism', 'the-long-life-of-the-olm', 'lacken-som-behover-fukt', 'what-keeps-a-student-working'].includes(edge.a));
   assert.equal(older.length, 51);
   older.forEach(edge => assert.equal(edge.reviewedAt, '2026-11-07'));
   for (const relation of curated.relations) {

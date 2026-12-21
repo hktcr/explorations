@@ -2,8 +2,27 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "ead7f0b6584251db",
+  "contentHash": "b387aa3eaf36c8ff",
   "artiklar": [
+    {
+      "slug": "what-keeps-a-student-working",
+      "id": "EXP#41",
+      "titel": "What Keeps a Student Working?",
+      "amne": "Education Learning Persistence Grit Transfer Uthållighet",
+      "excerpt": "When a pupil stays in the seat, stops drawing, or asks for a hint, the same word can conceal three different observations.",
+      "datum": "21 December 2026",
+      "lastid": "≈ 31 min read",
+      "ord": 3571,
+      "avsnitt": 12,
+      "nyckelord": [
+        "pupil",
+        "about",
+        "pupils",
+        "after",
+        "same",
+        "task"
+      ]
+    },
     {
       "slug": "lacken-som-behover-fukt",
       "id": "EXP#40",
@@ -1680,6 +1699,22 @@
         "temperatur",
         "vatten",
         "tid"
+      ],
+      "reviewer": "gAIa VEP",
+      "vikt": 1
+    },
+    {
+      "a": "what-keeps-a-student-working",
+      "b": "the-lesson-that-leaves-room-to-think",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-21",
+      "type": "method-evidence",
+      "reason": "Lektionsessän skiljer synlig aktivitet från vad eleven faktiskt kan; uthållighetsessän skiljer på att följa en instruktion, återvända efter ett hinder och kunna göra det i en ny uppgift.",
+      "terms": [
+        "uthållighet",
+        "lärande",
+        "elevaktivitet",
+        "överföring"
       ],
       "reviewer": "gAIa VEP",
       "vikt": 1

@@ -79,7 +79,8 @@
       "the-lesson-that-leaves-room-to-think/index.html",
       "the-long-life-of-the-olm/index.html",
       "utomjordisk-kunskap/index.html",
-      "what-is-sex/index.html"
+      "what-is-sex/index.html",
+      "what-keeps-a-student-working/index.html"
     ],
     "briefing": [
       "vetenskaplig-briefing/batteri/index.html",
@@ -301,6 +302,10 @@
         "kind": "published",
         "at": "2026-12-21T19:12:15+00:00",
         "commit": "c71689d9bf68946982e8c5644700926d7ad219be"
+      },
+      {
+        "href": "what-keeps-a-student-working/index.html",
+        "kind": "published"
       }
     ],
     "briefing": [

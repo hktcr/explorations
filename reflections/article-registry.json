@@ -414,6 +414,17 @@
       "metaSelector": ".meta",
       "loadMode": "static",
       "language": "sv"
+    },
+    {
+      "id": "EXP#41",
+      "slug": "what-keeps-a-student-working",
+      "title": "What Keeps a Student Working?",
+      "path": "what-keeps-a-student-working/index.html",
+      "rootSelector": "main article",
+      "toolbarSelector": ".toolbar",
+      "metaSelector": ".meta",
+      "loadMode": "static",
+      "language": "en"
     }
   ]
 }

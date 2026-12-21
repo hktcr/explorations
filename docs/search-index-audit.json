@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "slug": "what-keeps-a-student-working",
+      "bodyBlocks": 59,
+      "headings": 10,
+      "referenceTitleLines": 11,
+      "authoredReferenceTitleLines": 11,
+      "enrichedReferenceTitles": [],
+      "unresolvedTitles": []
+    },
+    {
       "slug": "lacken-som-behover-fukt",
       "bodyBlocks": 14,
       "headings": 4,
@@ -589,9 +598,9 @@
       "unresolvedTitles": []
     }
   ],
-  "totalArticles": 40,
-  "totalReferenceTitleLines": 730,
-  "totalAuthoredReferenceTitleLines": 724,
+  "totalArticles": 41,
+  "totalReferenceTitleLines": 741,
+  "totalAuthoredReferenceTitleLines": 735,
   "totalEnrichedReferenceTitleRows": 6,
   "externalRequests": 0,
   "externalRequestsScope": "Offline index generation only; prior metadata lookups are attributed in reference-title-enrichment.json."
