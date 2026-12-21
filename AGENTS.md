@@ -24,6 +24,20 @@ Publicera hela releasen som en enda atomisk commit mot en verifierat oförändra
 
 Portalens titellista använder verifierade Pages-tider. Den ordinarie indexbyggaren registrerar nya publicerade titlar från formatens kataloger. Markera en avsiktlig sakrevision med `python3 scripts/portal_latest.py --updated SECTION PUBLIC_PATH` före släppet. Använd sedan `python3 scripts/portal_publication_receipt.py COMMIT` i det ordinarie kvittosteget för att verifiera samtliga nya händelser i släppet och publicera den genererade tidsprojektionen enligt samma rutin. En teknisk malländring är ingen sakrevision.
 
+## Bildstil för nya redaktionella illustrationer
+
+Använd [Nordiskt färgsnitt](https://github.com/hktcr/gaia-play/blob/main/vinterkryss-soderasen/STIL.md)
+med strömstaren i Vinterspår som formreferens. Bygg motivet av matta,
+sammanhängande färgfält, tydliga silhuetter och få informativa detaljer.
+Låt organismer fylla olika roller från bild till bild: små miljödetaljer,
+ett motivs berättande blickfång eller en naturlig del av en visad
+livsmiljö. Välj organismer som passar motivet och kontrollera anatomi,
+plats och årstid; namnge inte en osäker art. I icke-biologiska texter kan
+en organism bära en tydlig, avsiktlig bildmetafor. Märk illustrationen som
+gestaltning när den annars kan tas för dokumentation och använd inte
+genererade motiv som datadiagram, fyndbevis eller dokumentära fotografier.
+För portalbakgrunder gäller även [landskapsmanualen](portal-landscapes/README.md).
+
 ## Underhåll av källbiblioteket
 
 **Bibliotekets täckning.** Allt avsiktligt sparat referensmaterial ska, efter deduplicering och verifiering, ha en sökbar post på en yta som respekterar källans åtkomst. Det är inte ett tematiskt urval. Registrering av en ny källa i vilket projekt som helst köar samma källidentitet, inte en separat kopia. Den öppna sajten får aldrig läsa privata index eller lagra privata referenser, fulltexter eller projektkopplingar i det offentliga repot. Håll sådana poster i godkänd privat sökväg eller registrera kvarstående åtkomstlucka utan publik exponering.
