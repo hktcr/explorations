@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "slug": "lacken-som-behover-fukt",
+      "bodyBlocks": 14,
+      "headings": 4,
+      "referenceTitleLines": 4,
+      "authoredReferenceTitleLines": 4,
+      "enrichedReferenceTitles": [],
+      "unresolvedTitles": []
+    },
+    {
       "slug": "the-long-life-of-the-olm",
       "bodyBlocks": 59,
       "headings": 9,
@@ -580,9 +589,9 @@
       "unresolvedTitles": []
     }
   ],
-  "totalArticles": 39,
-  "totalReferenceTitleLines": 726,
-  "totalAuthoredReferenceTitleLines": 720,
+  "totalArticles": 40,
+  "totalReferenceTitleLines": 730,
+  "totalAuthoredReferenceTitleLines": 724,
   "totalEnrichedReferenceTitleRows": 6,
   "externalRequests": 0,
   "externalRequestsScope": "Offline index generation only; prior metadata lookups are attributed in reference-title-enrichment.json."

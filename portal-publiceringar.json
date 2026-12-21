@@ -64,6 +64,7 @@
       "instructional-material-architecture/index.html",
       "jotunheimen/index.html",
       "krebs-cycle/index.html",
+      "lacken-som-behover-fukt/index.html",
       "music-ai/index.html",
       "muskoxen-norway/index.html",
       "nazca-lines/index.html",
@@ -294,6 +295,10 @@
         "href": "nordkalotten-flyttfaglar-radar/index.html",
         "kind": "updated",
         "revision": "5bc89801bc42cffc1a83680630c59b2ae87effddafb8037b5bc85fbeaa38003b"
+      },
+      {
+        "href": "lacken-som-behover-fukt/index.html",
+        "kind": "published"
       }
     ],
     "briefing": [

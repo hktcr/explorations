@@ -2,8 +2,27 @@
   "schemaVersion": 2,
   "releaseId": "20261109-teaching-1",
   "generatorVersion": "2.1.0",
-  "contentHash": "54908eea55750c76",
+  "contentHash": "ead7f0b6584251db",
   "artiklar": [
+    {
+      "slug": "lacken-som-behover-fukt",
+      "id": "EXP#40",
+      "titel": "Lacken som behöver fukt",
+      "amne": "Slöjd Materialkemi Urushi Trä Lack Historia",
+      "excerpt": "Träet ska först torka. Sedan behöver lacken fukt. En täljd kaffekopp visar varför väntan spelar så olika roller.",
+      "datum": "21 december 2026",
+      "lastid": "≈ 7 min läsning",
+      "ord": 757,
+      "avsnitt": 6,
+      "nyckelord": [
+        "han",
+        "koppen",
+        "lacken",
+        "urushi",
+        "just",
+        "lack"
+      ]
+    },
     {
       "slug": "the-long-life-of-the-olm",
       "id": "EXP#39",
@@ -1645,6 +1664,22 @@
         "djurförsök",
         "beteende",
         "ekologi"
+      ],
+      "reviewer": "gAIa VEP",
+      "vikt": 1
+    },
+    {
+      "a": "lacken-som-behover-fukt",
+      "b": "steel-cut-oat-porridge",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-21",
+      "type": "method-evidence",
+      "reason": "Grötessän skiljer uppmätt värmehållning från grötens konsistens, medan urushiessän skiljer träets torkning, lackens härdning och koppens täthet åt.",
+      "terms": [
+        "materialprov",
+        "temperatur",
+        "vatten",
+        "tid"
       ],
       "reviewer": "gAIa VEP",
       "vikt": 1

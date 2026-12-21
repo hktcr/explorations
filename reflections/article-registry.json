@@ -403,6 +403,17 @@
       "metaSelector": ".meta",
       "loadMode": "static",
       "language": "en"
+    },
+    {
+      "id": "EXP#40",
+      "slug": "lacken-som-behover-fukt",
+      "title": "Lacken som behöver fukt",
+      "path": "lacken-som-behover-fukt/index.html",
+      "rootSelector": "main article",
+      "toolbarSelector": ".toolbar",
+      "metaSelector": ".meta",
+      "loadMode": "static",
+      "language": "sv"
     }
   ]
 }
