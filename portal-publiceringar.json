@@ -305,7 +305,9 @@
       },
       {
         "href": "what-keeps-a-student-working/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-21T19:20:55+00:00",
+        "commit": "995983c9ebddc813fe874f97c583826e8a2e932e"
       }
     ],
     "briefing": [
