@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-20",
-      "place": "Krossbu, Jotunheimen",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-20-krossbu-formorker.webp",
-          "x": 51
-        },
-        {
-          "from": 525,
-          "path": "portal-landscapes/2026-12-20-krossbu-gryning.webp",
-          "x": 51
-        },
-        {
-          "from": 585,
-          "path": "portal-landscapes/2026-12-20-krossbu-morgon.webp",
-          "x": 51
-        },
-        {
-          "from": 660,
-          "path": "portal-landscapes/2026-12-20-krossbu-formiddag.webp",
-          "x": 51
-        },
-        {
-          "from": 750,
-          "path": "portal-landscapes/2026-12-20-krossbu-middagsljus.webp",
-          "x": 51
-        },
-        {
-          "from": 900,
-          "path": "portal-landscapes/2026-12-20-krossbu-skymning.webp",
-          "x": 51
-        },
-        {
-          "from": 975,
-          "path": "portal-landscapes/2026-12-20-krossbu-kvall.webp",
-          "x": 51
-        }
-      ],
-      "night": "portal-landscapes/2026-12-20-krossbu-natt.webp",
-      "portraitNightX": 51
-    },
-    {
       "day": "2026-12-21",
       "place": "Wasdale, Lake District",
       "frames": [
@@ -87,6 +44,49 @@
       ],
       "night": "portal-landscapes/2026-12-21-wasdale-natt.webp",
       "portraitNightX": 42
+    },
+    {
+      "day": "2026-12-22",
+      "place": "Glänås, Tåkern",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-22-takern-formorker.webp",
+          "x": 50
+        },
+        {
+          "from": 480,
+          "path": "portal-landscapes/2026-12-22-takern-gryning.webp",
+          "x": 47
+        },
+        {
+          "from": 525,
+          "path": "portal-landscapes/2026-12-22-takern-morgon.webp",
+          "x": 50
+        },
+        {
+          "from": 600,
+          "path": "portal-landscapes/2026-12-22-takern-formiddag.webp",
+          "x": 57
+        },
+        {
+          "from": 720,
+          "path": "portal-landscapes/2026-12-22-takern-middagsljus.webp",
+          "x": 49
+        },
+        {
+          "from": 900,
+          "path": "portal-landscapes/2026-12-22-takern-skymning.webp",
+          "x": 48
+        },
+        {
+          "from": 975,
+          "path": "portal-landscapes/2026-12-22-takern-kvall.webp",
+          "x": 50
+        }
+      ],
+      "night": "portal-landscapes/2026-12-22-takern-natt.webp",
+      "portraitNightX": 50
     }
   ]
 }
