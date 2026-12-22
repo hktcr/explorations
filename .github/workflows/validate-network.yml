@@ -15,6 +15,7 @@ jobs:
       - run: python3 scripts/build_landing_search.py
       - run: git diff --exit-code -- landing-search-index.json docs/search-index-audit.json
       - run: python3 scripts/inject-favicon.py
+      - run: python3 scripts/build_essay_pdfs.py --check
       - run: node scripts/validate-network.cjs
       - run: python3 scripts/audit_article_links.py --check-baseline
       - run: node --test

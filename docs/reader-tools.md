@@ -191,3 +191,23 @@ Avbrott på 1,5 sekunder provar fortsatt säker återhämtning. Detta belägger 
 sårbarhet och dess rättelse; det fastställer inte orsaken till varje upplevd
 rytmisk ojämnhet. Melodins avsiktliga synkoper och pauser finns kvar.
 Schemaläggningsprincip: https://web.dev/articles/audio-scheduling .
+
+## Direkt nedladdning av utskrifts-PDF
+
+En färdig A4 i stående format hämtas via knappen bredvid essäns rubrik.
+Vanlig webbläsarutskrift finns fortfarande i läsverktygen. PDF:en har ett
+ljust tryckformat, sidnummer, text som går att markera, publika illustrationer
+och klickbara källänkar. Webbkontroller, ljud och kommentarer ingår inte.
+Endast sidor som faktiskt finns i essä- eller Gränsessäindexet är källor.
+
+Installera `PyMuPDF==1.26.6`, `lxml` och `Pillow` för byggsteget. Kör sedan:
+
+```sh
+node scripts/inject-reader-settings.cjs
+python3 scripts/build_essay_pdfs.py
+python3 scripts/build_essay_pdfs.py --check
+```
+
+Kontrollera minst den nya/ändrade PDF:ens visuella sidor, att rubrik,
+sluttext, figurer och källor finns kvar, och att knappen laddar ned den på
+Pages. För versionsförändring av renderingsmallen, bygg och kontrollera alla.

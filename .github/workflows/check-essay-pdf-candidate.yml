@@ -1,0 +1,58 @@
+name: Verifiera PDF-knappen i Chrome
+on: [push]
+permissions:
+  contents: read
+jobs:
+  chrome-local:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Desktop, tangentbord, pekskärm och faktisk PDF-fil
+        shell: bash
+        run: |
+          mkdir -p /tmp/essay-pdf-preview && ln -s "$PWD" /tmp/essay-pdf-preview/explorations
+          python3 -m http.server 8944 --bind 127.0.0.1 --directory /tmp/essay-pdf-preview &
+          trap 'kill $!' EXIT
+          node <<'JS'
+          const assert = require("node:assert/strict");
+          const fs = require("node:fs");
+          const { createHash } = require("node:crypto");
+          const { chromium } = require("playwright");
+          const manifest = require("./essay-pdf/manifest.json");
+          (async () => {
+            const browser = await chromium.launch({ channel: "chromium" });
+            for (const width of [390,768,1024,1440]) {
+              const ctx=await browser.newContext({viewport:{width,height:960},hasTouch:width===390,isMobile:width===390,colorScheme:width===390?"dark":"light",reducedMotion:width===390?"reduce":"no-preference",acceptDownloads:true});
+              const page=await ctx.newPage();
+              await page.route("**/*", r => r.request().url().startsWith("http://127.0.0.1:8944/") ? r.continue() : r.abort());
+              for (const [url,key,label] of [
+                ["lacken-som-behover-fukt/","lacken-som-behover-fukt/index.html","Ladda ner PDF"],
+                ["gransessa/nar-ett-gammalt-orrspel-tystnar.html","gransessa/nar-ett-gammalt-orrspel-tystnar.html","Ladda ner PDF"],
+                ["ai-environmental-impact/","ai-environmental-impact/index.html","Download PDF"]
+              ]) {
+                await page.goto("http://127.0.0.1:8944/explorations/"+url);
+                const link=page.getByRole("link",{name:label,exact:true});
+                await link.waitFor();
+                const box=await link.boundingBox();
+                assert.ok(box&&box.height>=43&&box.x>=0&&box.x+box.width<=width,JSON.stringify({url,width,box}));
+                assert.equal(await link.getAttribute("download"),manifest[key].file);
+                const p=page.waitForEvent("download");
+                if(width===390) await link.tap();
+                else if(width===768) { await link.focus(); await page.keyboard.press("Enter"); }
+                else await link.click();
+                const d=await p;
+                assert.equal(d.suggestedFilename(),manifest[key].file);
+                const data=fs.readFileSync(await d.path());
+                assert.equal(createHash("sha256").update(data).digest("hex"),manifest[key].pdf_sha256);
+                console.log("PASS",width,url,data.length);
+              }
+              await ctx.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS

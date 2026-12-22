@@ -53,3 +53,50 @@ test("läsverktygen öppnas som en stängbar helskärmsvy på mobil", () => {
   ]) assert.ok(styles.includes(hook) || runtime.includes(hook), hook);
   assert.match(runtime, /aria-label="Stäng läsverktygen">×<\/button>/);
 });
+
+test("print editions cover both published indexes and use native one-click download links", async () => {
+  const { JSDOM } = require("jsdom");
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, "essay-pdf/manifest.json")));
+  const keys = [...index.matchAll(/<a[^>]*href="([^"]+)"[^>]*class="article-card"/g)].map(m => m[1]);
+  const borders = fs.readFileSync(path.join(root,"gransessa/index.html"),"utf8");
+  keys.push(...[...borders.matchAll(/href="([a-z0-9-]+\.html)"/g)].map(m => "gransessa/"+m[1]));
+  assert.deepEqual(Object.keys(manifest).sort(), [...new Set(keys)].sort());
+  for (const key of keys) {
+    const source = fs.readFileSync(path.join(root, key), "utf8");
+    assert.equal((source.match(/data-reader-settings-asset="runtime"/g) || []).length, 1, key);
+    const binary = fs.readFileSync(path.join(root,"essay-pdf",manifest[key].file));
+    assert.equal(binary.subarray(0,5).toString(), "%PDF-", key);
+  }
+  const domFixture = async (url, lang) => {
+    const fixture = new JSDOM(`<!doctype html><html lang="${lang}"><main><h1>Essay</h1><article><p>${"Actual essay text ".repeat(20)}</p></article></main></html>`, {
+      url: "https://example.test/explorations/"+url,
+      runScripts: "outside-only"
+    });
+    const w=fixture.window;
+    Object.defineProperty(w.document,"currentScript",{ value:{ src:"https://example.test/explorations/reader-settings.js"} });
+    w.fetch = async u => String(u).endsWith("/essay-pdf/manifest.json")
+      ? { ok:true, json:async()=>manifest } : {ok:false};
+    w.eval(runtime);
+    await new Promise(resolve=>setTimeout(resolve,6));
+    return fixture;
+  };
+  for (const [url,lang,key,label] of [
+    ["what-keeps-a-student-working/?version=test", "en", "what-keeps-a-student-working/index.html", "Download PDF"],
+    ["gransessa/nar-ekot-blir-svagare.html", "sv", "gransessa/nar-ekot-blir-svagare.html", "Ladda ner PDF"],
+    ["not-an-essay/index.html", "sv", null, null],
+  ]) {
+    const d = await domFixture(url,lang);
+    try {
+      const link=d.window.document.querySelector(".xr-essay-pdf");
+      if (!key) assert.equal(link,null);
+      else {
+        const name = manifest[key].file;
+        assert.equal(link.tagName, "A");
+        assert.equal(link.download,name);
+        assert.equal(link.href,"https://example.test/explorations/essay-pdf/"+name);
+        assert.equal(link.textContent,label);
+        assert.equal(link.previousElementSibling.tagName,"H1");
+      }
+    } finally { d.window.close(); }
+  }
+});
