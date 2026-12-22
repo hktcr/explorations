@@ -542,7 +542,9 @@
       },
       {
         "href": "gransessa/nar-ekot-blir-svagare.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-22T03:13:06+00:00",
+        "commit": "b6b740a49dfa36c53e4f44a388f2da5e35ce82b9"
       }
     ],
     "nyheter": [
