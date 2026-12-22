@@ -4,14 +4,14 @@ permissions:
   contents: read
 jobs:
   chrome-local:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm install --no-save --ignore-scripts playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
+      - run: google-chrome --version
       - name: Desktop, tangentbord, pekskärm och faktisk PDF-fil
         shell: bash
         run: |
@@ -25,7 +25,7 @@ jobs:
           const { chromium } = require("playwright");
           const manifest = require("./essay-pdf/manifest.json");
           (async () => {
-            const browser = await chromium.launch({ channel: "chromium" });
+            const browser = await chromium.launch({ channel: "chrome" });
             for (const width of [390,768,1024,1440]) {
               const ctx=await browser.newContext({viewport:{width,height:960},hasTouch:width===390,isMobile:width===390,colorScheme:width===390?"dark":"light",reducedMotion:width===390?"reduce":"no-preference",acceptDownloads:true});
               const page=await ctx.newPage();
@@ -33,7 +33,8 @@ jobs:
               for (const [url,key,label] of [
                 ["lacken-som-behover-fukt/","lacken-som-behover-fukt/index.html","Ladda ner PDF"],
                 ["gransessa/nar-ett-gammalt-orrspel-tystnar.html","gransessa/nar-ett-gammalt-orrspel-tystnar.html","Ladda ner PDF"],
-                ["ai-environmental-impact/","ai-environmental-impact/index.html","Download PDF"]
+                ["ai-environmental-impact/","ai-environmental-impact/index.html","Download PDF"],
+                ["before-particles-quantum-fields/","before-particles-quantum-fields/index.html","Download PDF"]
               ]) {
                 await page.goto("http://127.0.0.1:8944/explorations/"+url);
                 const link=page.getByRole("link",{name:label,exact:true});
