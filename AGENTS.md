@@ -26,9 +26,15 @@ Portalens titellista använder verifierade Pages-tider. Den ordinarie indexbygga
 
 ## Bildstil för nya redaktionella illustrationer
 
-Använd [Nordiskt färgsnitt](https://github.com/hktcr/gaia-play/blob/main/vinterkryss-soderasen/STIL.md)
-med strömstaren i Vinterspår som formreferens. Bygg motivet av matta,
-sammanhängande färgfält, tydliga silhuetter och få informativa detaljer.
+Använd [grävlingsbilden i Vinterkrysset 70V](https://hktcr.github.io/gaia-play/vinterkryss-soderasen/assets/r44/70v.webp)
+som styrande visuell stilreferens: naturtrogen, detaljrik nordisk
+naturillustration i gouache, med tydlig målerisk textur, mjuka
+ljusövergångar, anatomiskt trovärdiga former och djup i naturmiljön.
+Den äldre platta strömstarereferensen i STIL.md gäller inte för
+Explorations. Öppna själva 70V-referensbilden före generering och
+jämför varje färdig illustration sida vid sida i full storlek.
+Undvik platt vektorgrafik, fotorealism och syntetisk 3D-glans;
+revidera eller håll inne en illustration som inte uppfyller bildstilen.
 Låt organismer fylla olika roller från bild till bild: små miljödetaljer,
 ett motivs berättande blickfång eller en naturlig del av en visad
 livsmiljö. Välj organismer som passar motivet och kontrollera anatomi,
