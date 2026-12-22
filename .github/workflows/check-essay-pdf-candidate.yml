@@ -15,9 +15,11 @@ jobs:
       - name: Desktop, tangentbord, pekskärm och faktisk PDF-fil
         shell: bash
         run: |
-          mkdir -p /tmp/essay-pdf-preview && ln -s "$PWD" /tmp/essay-pdf-preview/explorations
-          python3 -m http.server 8944 --bind 127.0.0.1 --directory /tmp/essay-pdf-preview &
-          trap 'kill $!' EXIT
+          for i in {1..36}; do
+            if curl -fsS "https://hktcr.github.io/explorations/essay-pdf/manifest.json?release=26841d5" | cmp - essay-pdf/manifest.json; then break; fi
+            sleep 5
+          done
+          curl -fsS "https://hktcr.github.io/explorations/essay-pdf/manifest.json?release=26841d5" | cmp - essay-pdf/manifest.json
           node <<'JS'
           const assert = require("node:assert/strict");
           const fs = require("node:fs");
@@ -25,18 +27,19 @@ jobs:
           const { chromium } = require("playwright");
           const manifest = require("./essay-pdf/manifest.json");
           (async () => {
+            await Promise.all(Object.values(manifest).map(async x=>{ const r=await fetch("https://hktcr.github.io/explorations/essay-pdf/"+x.file+"?release=26841d5"); assert.ok(r.ok&&r.headers.get("content-type").startsWith("application/pdf"), x.file); assert.equal(createHash("sha256").update(Buffer.from(await r.arrayBuffer())).digest("hex"), x.pdf_sha256,x.file); }));
             const browser = await chromium.launch({ channel: "chrome" });
             for (const width of [390,768,1024,1440]) {
               const ctx=await browser.newContext({viewport:{width,height:960},hasTouch:width===390,isMobile:width===390,colorScheme:width===390?"dark":"light",reducedMotion:width===390?"reduce":"no-preference",acceptDownloads:true});
               const page=await ctx.newPage();
-              await page.route("**/*", r => r.request().url().startsWith("http://127.0.0.1:8944/") ? r.continue() : r.abort());
+              await page.route("**/*", r => r.request().url().startsWith("https://hktcr.github.io/") ? r.continue() : r.abort());
               for (const [url,key,label] of [
                 ["lacken-som-behover-fukt/","lacken-som-behover-fukt/index.html","Ladda ner PDF"],
                 ["gransessa/nar-ett-gammalt-orrspel-tystnar.html","gransessa/nar-ett-gammalt-orrspel-tystnar.html","Ladda ner PDF"],
                 ["ai-environmental-impact/","ai-environmental-impact/index.html","Download PDF"],
                 ["before-particles-quantum-fields/","before-particles-quantum-fields/index.html","Download PDF"]
               ]) {
-                await page.goto("http://127.0.0.1:8944/explorations/"+url);
+                await page.goto("https://hktcr.github.io/explorations/"+url);
                 const link=page.locator("a.xr-essay-pdf");
                 await link.waitFor();
                 assert.equal(await link.innerText(),label);
