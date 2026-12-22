@@ -37,8 +37,9 @@ jobs:
                 ["before-particles-quantum-fields/","before-particles-quantum-fields/index.html","Download PDF"]
               ]) {
                 await page.goto("http://127.0.0.1:8944/explorations/"+url);
-                const link=page.getByRole("link",{name:label,exact:true});
+                const link=page.locator("a.xr-essay-pdf");
                 await link.waitFor();
+                assert.equal(await link.innerText(),label);
                 const box=await link.boundingBox();
                 assert.ok(box&&box.height>=43&&box.x>=0&&box.x+box.width<=width,JSON.stringify({url,width,box}));
                 assert.equal(await link.getAttribute("download"),manifest[key].file);
