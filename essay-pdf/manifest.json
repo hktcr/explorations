@@ -1,0 +1,356 @@
+{
+  "adhd-diagnoses/index.html": {
+    "file": "adhd-diagnoses.pdf",
+    "pages": 16,
+    "pdf_sha256": "c576174c4b283b4afb78c93fb6acac5ad1904690789829d17e6c836f8d0b1311",
+    "source_sha256": "937fa31e89b562c69485fdd252de75d41e187150e3a0606476839c46be5e1b52"
+  },
+  "adhd-explained/index.html": {
+    "file": "adhd-explained.pdf",
+    "pages": 10,
+    "pdf_sha256": "ee9163ed70fa37a6e73dbc21d2cc0496611676089d873dd61a77613e7693ee69",
+    "source_sha256": "27e5c941430383d626edbb81eb9f74ea1cf8c57d0a061d3ba96d1923a4398817"
+  },
+  "agg-naring-och-myter/index.html": {
+    "file": "agg-naring-och-myter.pdf",
+    "pages": 10,
+    "pdf_sha256": "b5a94101f547c740196466020068c92401c600b490ceefee2f4171f9bbde1277",
+    "source_sha256": "1ce648186d19797469df6c20c669c274311c9650f93377852ec3613ff217b4ed"
+  },
+  "ai-environmental-impact/index.html": {
+    "file": "ai-environmental-impact.pdf",
+    "pages": 18,
+    "pdf_sha256": "0f5b262c948de84cd7f7f4de2449e9b14cd8621d2cb4f98b6ec477c5faca82e7",
+    "source_sha256": "e13d41683d1be5b52cdd1d5ec8004f261a7ca9affdaf4b9caafe67e30dd26a5b"
+  },
+  "ai-in-education/index.html": {
+    "file": "ai-in-education.pdf",
+    "pages": 7,
+    "pdf_sha256": "2a3088a6a4e4a542ee04c7c50bf4f3048376c1c98dd49af5de38a15bf2d7d6a9",
+    "source_sha256": "45a173eb2d9c1a19be273beff5bb4f017ad17b7757e51c610e5525feb183df85"
+  },
+  "ai-life-consciousness-system/index.html": {
+    "file": "ai-life-consciousness-system.pdf",
+    "pages": 23,
+    "pdf_sha256": "3b18525c5320d43f3a2761481ed7be14fdaf43c6690a8cc2db5d6ade21e66b57",
+    "source_sha256": "44149cd44ad225d002a725dee6d0ff5f6be24c3c272d3383a29d8de71866aa7c"
+  },
+  "assessment-validity-reliability/index.html": {
+    "file": "assessment-validity-reliability.pdf",
+    "pages": 7,
+    "pdf_sha256": "73c0302db5c1feae476498fd61054592d9069aea0d97377dff61af899758c8de",
+    "source_sha256": "22e05e7e4356f1be6b4de34451ecce2a8f2f045d968bce663719585853f4b3c6"
+  },
+  "before-particles-quantum-fields/index.html": {
+    "file": "before-particles-quantum-fields.pdf",
+    "pages": 23,
+    "pdf_sha256": "e84b1d98192614bb9a43e08c4e9d071c2af424091b1c88f96815dcc9155137c2",
+    "source_sha256": "e1c20b4cf7c2034ffc4b6831644df0c428c5b44ff060e11ad6f15cd6d76364b0"
+  },
+  "caesar-sallad/index.html": {
+    "file": "caesar-sallad.pdf",
+    "pages": 4,
+    "pdf_sha256": "7fd450554fb5c35d1d7f01a7f4ab303279993651e3e023f17d856c554a2791a0",
+    "source_sha256": "95e19af8001c0814852731f427e18700810e1752fba38d79b57f7d35ec22bfb1"
+  },
+  "cellular-respiration-demystified/index.html": {
+    "file": "cellular-respiration-demystified.pdf",
+    "pages": 10,
+    "pdf_sha256": "ab0ba7eda08a80a297c6b5283032ac0b2ac444a054816ee0812a416badf84bcd",
+    "source_sha256": "268e9929221f6365598d1c170418db3838354d91d06e415369f437a1f463e4a5"
+  },
+  "climate-borders/index.html": {
+    "file": "climate-borders.pdf",
+    "pages": 19,
+    "pdf_sha256": "01c9de90cc2d874cd92464b9ee22add5f35ce24742d349212522ded21d6398cc",
+    "source_sha256": "1fc1815efa36d7e6e02fa5eba8740323cb740998c90b6f32565a66bb64893caa"
+  },
+  "cranberries/index.html": {
+    "file": "cranberries.pdf",
+    "pages": 6,
+    "pdf_sha256": "c71f8af8cda856f10dc50917293fb2a57509984764487f6e289efa89d378eced",
+    "source_sha256": "d8672c10cdb2bd10cba2e0f4735c07f7e4bf9b876bf36df33df2a75d81b7ee60"
+  },
+  "dark-matter-dark-energy/index.html": {
+    "file": "dark-matter-dark-energy.pdf",
+    "pages": 8,
+    "pdf_sha256": "c13b0111175be6dbeb2a3e11f6b3b68c1de6bc82841f5b12f480a5727ce92038",
+    "source_sha256": "f4b0bf927f10c896b3a97402895604b2005e416253b66b49035d702386fe6375"
+  },
+  "digestion/index.html": {
+    "file": "digestion.pdf",
+    "pages": 21,
+    "pdf_sha256": "cbda3bc89366788e7f0fc174754ada0bf0d279576fcd41562c6ae5582760ce5e",
+    "source_sha256": "1ef93847d73bf808a28dfe56c21fd8a474a89a4476221152b09e1e4ea64155a9"
+  },
+  "digital-biome/index.html": {
+    "file": "digital-biome.pdf",
+    "pages": 9,
+    "pdf_sha256": "0e712895ea750a601f28a34e6c215b3dc887fe003201462afd0f0798c4bbabf8",
+    "source_sha256": "3eaad06ca0fcefc9c14be94b38fa9f38d090318d49a95cda0d25afbf098d9947"
+  },
+  "disengaged-teen/index.html": {
+    "file": "disengaged-teen.pdf",
+    "pages": 18,
+    "pdf_sha256": "c482e91fa5c846e269afe17057ff387a01c4c0c222f3b235816a007c80ae201e",
+    "source_sha256": "7e503763bbb1e690be88f928f2b10dd3668f51d50fb6037d5ecd380fb95b7b25"
+  },
+  "djur-kloning/index.html": {
+    "file": "djur-kloning.pdf",
+    "pages": 7,
+    "pdf_sha256": "ccebcbb1d78a6baae2f19d9896f7866b0bce27fcc14c584507123f96dfb78f13",
+    "source_sha256": "16eb86c73305a7b4e1255d39111c5d88a6e1fa8e82152fe2c1ff73325bc35c89"
+  },
+  "egg-coagulation-lab/index.html": {
+    "file": "egg-coagulation-lab.pdf",
+    "pages": 6,
+    "pdf_sha256": "bbd5a67f91200df40d93715713e102fdd118e8631bbbe673cf830a978b1b0565",
+    "source_sha256": "b408701d6741cd1a3c892fd86c08cf2037f3152006f77326d7568023095ca3b5"
+  },
+  "el-och-magnetism/index.html": {
+    "file": "el-och-magnetism.pdf",
+    "pages": 3,
+    "pdf_sha256": "34a14544769ec2e7d0f3200e396c93dfb92928f6c1ebb079ed223a8990c50132",
+    "source_sha256": "0ba291d5e048b1aa7c82484dc7b5b3b6709c13be7489e56854767fb043d13239"
+  },
+  "fitness-and-possibility/index.html": {
+    "file": "fitness-and-possibility.pdf",
+    "pages": 20,
+    "pdf_sha256": "e2597a6bca9c9d5086e44781fb8607d7b31d7468b732edc5b76c4a8a56f18381",
+    "source_sha256": "3cc789d69cf17a6d70692f4ced0e6e744d3a3fbbddf10e36565f2a97a015acb3"
+  },
+  "gransessa/aldern-inuti-ett-oga.html": {
+    "file": "aldern-inuti-ett-oga.pdf",
+    "pages": 3,
+    "pdf_sha256": "c9d4e2593967a44f1717093abfa6bd77a49b774be89354e2317cc66849db624e",
+    "source_sha256": "12b0889a4e481aec54344d7029c27c1e7ad9c52760bfe09f91d0a32a08685e4c"
+  },
+  "gransessa/bollen-pa-vagen-till-maten.html": {
+    "file": "bollen-pa-vagen-till-maten.pdf",
+    "pages": 3,
+    "pdf_sha256": "677ccdb2cc35229620de325040a0f5a187f670b5b4b44602a925118322a05c9c",
+    "source_sha256": "56e705378b2c511b49f45120526d19ec942ada6565571d59c8f2cd491b1693e8"
+  },
+  "gransessa/dar-varmen-kommer-ur-berget.html": {
+    "file": "dar-varmen-kommer-ur-berget.pdf",
+    "pages": 3,
+    "pdf_sha256": "56b2472c03d35a53725e983364d36c254898dc8c6a66d13cb6ca9d66661ab83b",
+    "source_sha256": "ed718d242b78558129be66c15f84c47b96fea368154cab07d3f07ac3321a07a7"
+  },
+  "gransessa/den-punkt-som-inte-holl-sig-till-banan.html": {
+    "file": "den-punkt-som-inte-holl-sig-till-banan.pdf",
+    "pages": 3,
+    "pdf_sha256": "d230ef2e842df2d3f6371b8cc9c7fa0966dbc9ef10f19f7c68cbf4b906c0a1ac",
+    "source_sha256": "ec995f1c372d9062320ff6c43999c2b0a4291cf69a1c3f69eabe0f8cc735fcc1"
+  },
+  "gransessa/det-roda-som-snon-gommer.html": {
+    "file": "det-roda-som-snon-gommer.pdf",
+    "pages": 3,
+    "pdf_sha256": "ad442edcd9bb970b250fa4a1c62b61e35a62ac7337c2ea29f696448ae15cd2f7",
+    "source_sha256": "df5c067f9eed02daed5e6b196819b0dd11fa97a071fab7f652525effe2eb684b"
+  },
+  "gransessa/det-som-leran-mindes.html": {
+    "file": "det-som-leran-mindes.pdf",
+    "pages": 3,
+    "pdf_sha256": "61897b43dfdba907279c346b6a9f830a55251b380b9c9e9197cc5f53c0774e48",
+    "source_sha256": "934d4df2d8a22ff6716cb7d82db1d35cf1c53bfa98d211e919340f93393d79f9"
+  },
+  "gransessa/en-fagel-flyttas-utan-att-byta-plats.html": {
+    "file": "en-fagel-flyttas-utan-att-byta-plats.pdf",
+    "pages": 3,
+    "pdf_sha256": "9b70be18425745cac424b320fe9b1e069fd2a94a11eefe6f8b3c2acf7767264a",
+    "source_sha256": "7de12a7a0bf0b3700f591077c226b58e9165ba91b71220403f056e71f1b8a133"
+  },
+  "gransessa/en-flack-i-varje-ruta.html": {
+    "file": "en-flack-i-varje-ruta.pdf",
+    "pages": 3,
+    "pdf_sha256": "6cedb3e2fb0a3119541c32d0887c7fa1fda23abd0f724c526fe10ebf79961e54",
+    "source_sha256": "b3c67871003d199c1f9cc12d76b7335470735c75afc728f7e1ae1d8158047b53"
+  },
+  "gransessa/kompassen-utan-nal.html": {
+    "file": "kompassen-utan-nal.pdf",
+    "pages": 3,
+    "pdf_sha256": "8e63b55a7ce7296df1ef55abe02bfc48741c94d3dc1f13663d487366237fc281",
+    "source_sha256": "8466a25f608f89102a48c541e22bbd750dd6f83e38f6f1733e6a911010dfe319"
+  },
+  "gransessa/nar-dimman-gar-in-i-tradet.html": {
+    "file": "nar-dimman-gar-in-i-tradet.pdf",
+    "pages": 4,
+    "pdf_sha256": "430a290346792e2d240adcd0168d83008ba54cbb496467feac15c58e3bc3bc6f",
+    "source_sha256": "c3f332ab9cd5a766e5d6a7f979cb36933b28ad3429592760c04b6878930a11a7"
+  },
+  "gransessa/nar-ekot-blir-svagare.html": {
+    "file": "nar-ekot-blir-svagare.pdf",
+    "pages": 2,
+    "pdf_sha256": "4850d283aba3ba0b3c2953b61b48ce6169b1a43b61ed0514d6466bbb3dc83a6b",
+    "source_sha256": "254647f96ada68488b72d6d04fa85c6dba03d016601f4029c3e239b8ce450d64"
+  },
+  "gransessa/nar-ett-gammalt-orrspel-tystnar.html": {
+    "file": "nar-ett-gammalt-orrspel-tystnar.pdf",
+    "pages": 2,
+    "pdf_sha256": "ddf226193e13318cb115d6896d9c69776d9f8d602aee996b6aff4097fed4e578",
+    "source_sha256": "4a3915876eea6f468038b7e3b05a752d6abcf39b9ced4ee66d7a96a97fdfcd7d"
+  },
+  "gransessa/nar-isen-ligger-i-oordning.html": {
+    "file": "nar-isen-ligger-i-oordning.pdf",
+    "pages": 3,
+    "pdf_sha256": "51fcb7f1a0500e9fee82a6c5cbd3297e041a641a2b27fcd6231c4ddf54dd26ee",
+    "source_sha256": "13537e9b2b48af2b27149d818def8b96b3cd457bff9ed831f6d31c7f438e9ece"
+  },
+  "gransessa/nar-luften-lamnar-isen.html": {
+    "file": "nar-luften-lamnar-isen.pdf",
+    "pages": 3,
+    "pdf_sha256": "2da21d5193d3006954237f43406c92d95da56b032d5951ba3c5f6cb996dadbab",
+    "source_sha256": "650cb3b91ec948f69609adb79978e50f835d67f213008490e14c7067c8beb5bc"
+  },
+  "gransessa/sekunderna-som-blev-over.html": {
+    "file": "sekunderna-som-blev-over.pdf",
+    "pages": 3,
+    "pdf_sha256": "bacc8aa12f633350b13504a3324217e6f1e2a446a95df7230136bcf3e4861989",
+    "source_sha256": "39425ece219e6768f6638b23d97c247e3f045d10ae6bd16cd53b206c754c4ab0"
+  },
+  "gransessa/strimman-som-blev-kvar.html": {
+    "file": "strimman-som-blev-kvar.pdf",
+    "pages": 2,
+    "pdf_sha256": "c6e8110280b755105b80a8001db56ee6fa4c15f5f845f7016b92b2a4d215d0fe",
+    "source_sha256": "b4db968fbc8e36768fa435963a767443b388379beffa4c4d91719a287212139d"
+  },
+  "gransessa/tjalen-under-den-tunna-snon.html": {
+    "file": "tjalen-under-den-tunna-snon.pdf",
+    "pages": 3,
+    "pdf_sha256": "36e4cd8a329ab8e9804b90895a59a716e91d24c39f4dcabf3f34954c7a5152fd",
+    "source_sha256": "517343a7baefbc351c025fc5bec955700c9a23ed4f90cddeb1667d201af2dbaa"
+  },
+  "gransessa/tonen-som-forsvann-i-trafiken.html": {
+    "file": "tonen-som-forsvann-i-trafiken.pdf",
+    "pages": 2,
+    "pdf_sha256": "776ba5947dc5e2a72924a8769deeff1e3c5d6ac193f8f95e6f5600e4077c8d43",
+    "source_sha256": "410412abc0b11dfedf9653f6d6eead1e1fa1dc26be91c5db0bd5114b7c4c7753"
+  },
+  "hugging-face-incident/index.html": {
+    "file": "hugging-face-incident.pdf",
+    "pages": 15,
+    "pdf_sha256": "ca0f1a20a436bc84cb8631e184bba49f53862304ac5bde6535e19ccfca231748",
+    "source_sha256": "0838d06807b5cc5e9a30ffc3cbb180802df2a06f3de8a9285823522fa716616a"
+  },
+  "instructional-material-architecture/index.html": {
+    "file": "instructional-material-architecture.pdf",
+    "pages": 15,
+    "pdf_sha256": "9e9fd21d7f98e0eeaef540e501370fd5c23b2eb60c24694ef71057439d91fbfa",
+    "source_sha256": "f718cbafdb2173c5e02f19961452dc82d25e4c99b4efa2fd9aec649c968df388"
+  },
+  "jotunheimen/index.html": {
+    "file": "jotunheimen.pdf",
+    "pages": 11,
+    "pdf_sha256": "7471689dca535678915c65bc5bb6d65a9974f3ec3daa763ef21b2a2a095f7c0d",
+    "source_sha256": "d518959432eae0dcfbc2ec58c2d5039a12a56d762ac2e2685563a990fb372b40"
+  },
+  "krebs-cycle/index.html": {
+    "file": "krebs-cycle.pdf",
+    "pages": 8,
+    "pdf_sha256": "84a80a5538136f9a67c999e6404a06618cb3ad0213c5b0c12924e7d467532b4c",
+    "source_sha256": "5c6d87db32209f612d877022b686538b02ed4039c1e2a5d62ad0fa5d49526ec2"
+  },
+  "lacken-som-behover-fukt/index.html": {
+    "file": "lacken-som-behover-fukt.pdf",
+    "pages": 3,
+    "pdf_sha256": "09674f6c107fd9cec09e18462a079ca89004476f34a8c22d5d6f93f68c4ddd99",
+    "source_sha256": "5d4525bcf84a0d1738ab5cd225bffc4b40fb8f52059586f55ea90cf1c3d08a57"
+  },
+  "music-ai/index.html": {
+    "file": "music-ai.pdf",
+    "pages": 19,
+    "pdf_sha256": "86f5000fe8e97efa0b9fb0636a61696c3e70afcf4787c95907825d6ed6d5dfa4",
+    "source_sha256": "d8198382b6aaa41e447c222e4bb8d9c4c8d56247d8e35fb1b18c31b21f762d35"
+  },
+  "muskoxen-norway/index.html": {
+    "file": "muskoxen-norway.pdf",
+    "pages": 4,
+    "pdf_sha256": "5b2481be7fa4d4a8cdf1fea6525c58c5070c64f01c4f5f015b2b7d21d210c7b9",
+    "source_sha256": "ee6ae91e33c5adecdb86f92fb33be02b0a2664200ec5b8363210cc21ac5747c3"
+  },
+  "nazca-lines/index.html": {
+    "file": "nazca-lines.pdf",
+    "pages": 11,
+    "pdf_sha256": "8a66aa8e50247cf9380e641d615825e4fcb2af2729e48eb157b2c5aa2bb6254e",
+    "source_sha256": "d6b91fd4ee2bd496e45bc36e4ab22b31cae8582497167c692ef77f0d26cb0346"
+  },
+  "nordkalotten-flyttfaglar-radar/index.html": {
+    "file": "nordkalotten-flyttfaglar-radar.pdf",
+    "pages": 6,
+    "pdf_sha256": "69e63938a5e94ca7da2cf936860dc85ae3b8320116af1e7a602b47dc623c6c4a",
+    "source_sha256": "ad7dff281dbaf060eb559cf69d01f1f681f8acaf87ea21e941613fa844087255"
+  },
+  "octopus-intelligence/index.html": {
+    "file": "octopus-intelligence.pdf",
+    "pages": 6,
+    "pdf_sha256": "25894d687ba5b7de3c33cf665426740a68c6447dbb7883ca71dd56302f583d6b",
+    "source_sha256": "f88a5b7735506e4b14d5e36c9a32f77c5f1213c22be9224c67abb91f582b2730"
+  },
+  "origin-of-life/index.html": {
+    "file": "origin-of-life.pdf",
+    "pages": 17,
+    "pdf_sha256": "1971932bf1edc11eace8cd3e3ffaff209eba665b28a69689fdaa740e1e5dda35",
+    "source_sha256": "96ea4f85415ea6b3ee245eea193a78865abefc6f7f071abb2d0e47e5f03bc55d"
+  },
+  "photography-and-reality/index.html": {
+    "file": "photography-and-reality.pdf",
+    "pages": 16,
+    "pdf_sha256": "1fe9cc0e9f70338a07c80dc48947cf79584ea2d6af19ff2aaf4ec5242c3e2e0b",
+    "source_sha256": "e4432e0b73a6a71deefa5e025d6436d2cfb869c49c942cdf6eb534c738423ad5"
+  },
+  "school-digitalisation/index.html": {
+    "file": "school-digitalisation.pdf",
+    "pages": 18,
+    "pdf_sha256": "c8b8b20ad656af2e832a0fb4bae306a32700b6205037ad3069b6cc4cd293209d",
+    "source_sha256": "11afc0b4320cdbcc5b14fc6bd2f58e036e733582e3c5bb2fc894ed672a6cb19f"
+  },
+  "steel-cut-oat-porridge/index.html": {
+    "file": "steel-cut-oat-porridge.pdf",
+    "pages": 15,
+    "pdf_sha256": "5d2e169e47b4bb7c250f65568d5975324c202ceaff1f5d1724a040e4db1d7fd3",
+    "source_sha256": "56d508f9f1953c570c142d1fe98fa82fff6f723878fb3226b60f3a8aae1c3e99"
+  },
+  "support-without-passivity/index.html": {
+    "file": "support-without-passivity.pdf",
+    "pages": 16,
+    "pdf_sha256": "45d1bc3305302b5a1770b35b86cdcb6fa2eb48b7fe73e5723b9e756c92b3b864",
+    "source_sha256": "a9c4a7161b0ab572ea2488fc54321c4bb6ddaf0939ba54e84ac63fbc251ec1fd"
+  },
+  "the-frame-that-gives-time-back/index.html": {
+    "file": "the-frame-that-gives-time-back.pdf",
+    "pages": 14,
+    "pdf_sha256": "08a8fa8606c16d3ef0f49e54b5441afe6914bd87289fae342f29baa0b8deff38",
+    "source_sha256": "927d6c58a98b8050a0b44feaba7c0efb9c790765f43eee5ff1f39f2d02f88911"
+  },
+  "the-lesson-that-leaves-room-to-think/index.html": {
+    "file": "the-lesson-that-leaves-room-to-think.pdf",
+    "pages": 20,
+    "pdf_sha256": "ad3934a8bfcb1ee426a33b85b7e013358ce0201361f50aaa5edfb32144566e80",
+    "source_sha256": "3fdac88a3501f8c0c1d43fca38a95d4c98ba901de3450aab311ae3da86ef3a0e"
+  },
+  "the-long-life-of-the-olm/index.html": {
+    "file": "the-long-life-of-the-olm.pdf",
+    "pages": 13,
+    "pdf_sha256": "0ff4be74579dccfeb877aac31d0c55f12e1110b78c30009c6dc3823446da5771",
+    "source_sha256": "b410f88483cbffc6d8dc53db12f44d81b28ccc34130be9b5b0a634117d812113"
+  },
+  "utomjordisk-kunskap/index.html": {
+    "file": "utomjordisk-kunskap.pdf",
+    "pages": 5,
+    "pdf_sha256": "0bb8b22efaa20aa65579b883d4a353b7b2857e868439da45411c081a9e7c4961",
+    "source_sha256": "595c595ab33970fdc03fb02242bfb75569e21747ee369e731b2286700aaee4ca"
+  },
+  "what-is-sex/index.html": {
+    "file": "what-is-sex.pdf",
+    "pages": 27,
+    "pdf_sha256": "091476efe2930f9a191d853fedeb5ba63e5d1228fabfe868b3bc20b1db814f06",
+    "source_sha256": "ca7d353d8c4f2b3ca1c1a23211eb212783d7cf40563cac0ab07bb194cc61152f"
+  },
+  "what-keeps-a-student-working/index.html": {
+    "file": "what-keeps-a-student-working.pdf",
+    "pages": 12,
+    "pdf_sha256": "1b585495f0d90e4714746f273534eeab0d1152e4fa21bebe3b8cc8b5f5feb0f2",
+    "source_sha256": "37f9db26b90a78c6700fd777b3ae1f5ddc608e32342a974be5c5a0b67df34b67"
+  }
+}

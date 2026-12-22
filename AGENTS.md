@@ -62,3 +62,13 @@ Läs `nyhetsrapporter/REDAKTION.md` inför varje nyhetsutgåva. Lägg granskad t
 `nyhetsrapporter/utgavor.json`. Byggaren skapar arkiv, direktlänkar, rapporter,
 innehållsförteckning, portalindex och läsmanifest. Rör inte dessa för hand.
 Behåll föregående verifierade läsindikator tills Pages har kvitterat innehållssläppet.
+
+## Utskriftsversion för essäer
+
+Alla publicerade essäer i portalens essälista och i Gränsessäer ska ha en färdig,
+direkt nedladdningsbar A4-PDF. Det gemensamma läsarlagret placerar länken vid titeln.
+Kör den ordinarie injiceringen före `python3 scripts/build_essay_pdfs.py` när en
+essä eller dess figurer ändras. Committa den berörda PDF-filen och manifestet
+samtidigt som essän. `python3 scripts/build_essay_pdfs.py --check` stoppar en
+saknad eller inaktuell PDF i den ordinarie kontrollen. Renderingsinstruktioner
+och prov finns i [docs/reader-tools.md](docs/reader-tools.md).

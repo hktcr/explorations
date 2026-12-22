@@ -714,3 +714,24 @@ html[data-reader-focus="true"] .xr-reader-progress::-moz-range-progress { height
 @media print { .reader-settings__panel { display: none !important; } }
 
 .reader-settings__panel, .reader-settings__panel * { box-sizing: border-box; }
+
+/* Canonical direct download, available before opening the reading controls. */
+a.xr-essay-pdf {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  width: fit-content;
+  gap: .5em;
+  margin: 0 0 .65rem;
+  padding: .35em .8em;
+  border: 1px solid currentColor;
+  border-radius: .45em;
+  font: 600 .87rem/1.2 system-ui, sans-serif;
+  color: inherit;
+  text-decoration: none;
+}
+a.xr-essay-pdf::before { content: '↓'; font-size: 1.2em; }
+a.xr-essay-pdf:is(:hover, :focus-visible) { text-decoration: underline; }
+a.xr-essay-pdf:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media print { a.xr-essay-pdf { display: none !important; } }

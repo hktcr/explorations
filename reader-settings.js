@@ -643,6 +643,32 @@
     applyTheme(savedTheme);
   };
 
+  // Print editions are only offered for exact, published manifest entries.
+  const installEssayPdf = async () => {
+    if (!location.pathname.startsWith(portal.pathname)) return;
+    let articlePath = location.pathname.slice(portal.pathname.length);
+    if (articlePath.endsWith("/")) articlePath += "index.html";
+    if (!articlePath) return;
+    const heading = document.querySelector("main h1, #articleRoot h1, article h1, h1");
+    if (!heading) return;
+    try {
+      const response = await fetch(new URL("essay-pdf/manifest.json", portal), { credentials: "same-origin" });
+      if (!response.ok) return;
+      const entry = (await response.json())[articlePath];
+      if (!entry || !/^[a-z0-9-]+\.pdf$/.test(entry.file)) return;
+      if (document.querySelector(".xr-essay-pdf")) return;
+      const link = document.createElement("a");
+      link.href = new URL("essay-pdf/" + entry.file, portal).href;
+      link.download = entry.file;
+      link.className = "xr-essay-pdf";
+      link.dataset.xrReaderUi = "pdf";
+      link.textContent = document.documentElement.lang.startsWith("en") ? "Download PDF" : "Ladda ner PDF";
+      heading.insertAdjacentElement("afterend", link);
+    } catch {
+      // Do not affect reading or offer a broken button when the manifest is unavailable.
+    }
+  };
+
   const install = () => {
     if (controls || document.querySelector("[data-xr-reader-ui]")) return true;
     const content = articleRoot();
@@ -667,6 +693,7 @@
       controls.liveStatus.textContent = "Läsprogress och läsmusik kunde inte laddas. Ladda om sidan för att försöka igen.";
     });
     installAudio();
+    void installEssayPdf();
     syncToolbarOffset(toolbar);
     return true;
   };
