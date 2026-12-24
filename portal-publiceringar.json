@@ -94,9 +94,11 @@
       "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
       "vetenskaplig-briefing/tema-ai-forbud-2026-w51/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w51/index.html",
       "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-metakog-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
@@ -113,7 +115,9 @@
       "gransessa/nar-dimman-gar-in-i-tradet.html",
       "gransessa/nar-ekot-blir-svagare.html",
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
+      "gransessa/nar-ett-oga-forblir-oppet.html",
       "gransessa/nar-isen-ligger-i-oordning.html",
+      "gransessa/nar-kylan-kommer-flera-ganger.html",
       "gransessa/nar-luften-lamnar-isen.html",
       "gransessa/sekunderna-som-blev-over.html",
       "gransessa/strimman-som-blev-kvar.html",
@@ -435,6 +439,14 @@
         "kind": "published",
         "at": "2026-12-20T07:07:13+00:00",
         "commit": "e359eb5c34378ba394d68e62968296a1caeabf8f"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-metakog-2026-w52/index.html",
+        "kind": "published"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
@@ -545,6 +557,14 @@
         "kind": "published",
         "at": "2026-12-22T03:13:06+00:00",
         "commit": "b6b740a49dfa36c53e4f44a388f2da5e35ce82b9"
+      },
+      {
+        "href": "gransessa/nar-kylan-kommer-flera-ganger.html",
+        "kind": "published"
+      },
+      {
+        "href": "gransessa/nar-ett-oga-forblir-oppet.html",
+        "kind": "published"
       }
     ],
     "nyheter": [

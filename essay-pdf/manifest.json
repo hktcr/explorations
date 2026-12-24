@@ -191,11 +191,23 @@
     "pdf_sha256": "ddf226193e13318cb115d6896d9c69776d9f8d602aee996b6aff4097fed4e578",
     "source_sha256": "4a3915876eea6f468038b7e3b05a752d6abcf39b9ced4ee66d7a96a97fdfcd7d"
   },
+  "gransessa/nar-ett-oga-forblir-oppet.html": {
+    "file": "nar-ett-oga-forblir-oppet.pdf",
+    "pages": 4,
+    "pdf_sha256": "a0333bfd7ad8b215e1cf29fb32831516026d3c6662aeae1a478e35c163135b2b",
+    "source_sha256": "1dbaf970518e12be957746ccab10aa375123217877e441857b2c1afa362d733e"
+  },
   "gransessa/nar-isen-ligger-i-oordning.html": {
     "file": "nar-isen-ligger-i-oordning.pdf",
     "pages": 3,
     "pdf_sha256": "51fcb7f1a0500e9fee82a6c5cbd3297e041a641a2b27fcd6231c4ddf54dd26ee",
     "source_sha256": "13537e9b2b48af2b27149d818def8b96b3cd457bff9ed831f6d31c7f438e9ece"
+  },
+  "gransessa/nar-kylan-kommer-flera-ganger.html": {
+    "file": "nar-kylan-kommer-flera-ganger.pdf",
+    "pages": 3,
+    "pdf_sha256": "7091928ae502b139c05429d980c26f9168e73551028a93a2cd61de047e73aa74",
+    "source_sha256": "905ac656ced7df6f7ea85f6ddbff2f44d15e88323b773723e4e510f082f1136b"
   },
   "gransessa/nar-luften-lamnar-isen.html": {
     "file": "nar-luften-lamnar-isen.pdf",

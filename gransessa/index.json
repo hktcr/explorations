@@ -182,5 +182,27 @@
       "Akustik",
       "Vetenskapliga belägg"
     ]
+  },
+  {
+    "slug": "nar-kylan-kommer-flera-ganger",
+    "title": "När kylan kommer flera gånger",
+    "tags": [
+      "Frysfysiologi",
+      "Groddjur",
+      "Snö",
+      "Fältmätning",
+      "Vetenskapliga belägg"
+    ]
+  },
+  {
+    "slug": "nar-ett-oga-forblir-oppet",
+    "title": "När ett öga förblir öppet",
+    "tags": [
+      "Sömnbiologi",
+      "Fåglar",
+      "Sinnesbiologi",
+      "Djurkognition",
+      "Vetenskapliga belägg"
+    ]
   }
 ]
