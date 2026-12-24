@@ -442,11 +442,15 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-metakog-2026-w52/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-24T07:17:49+00:00",
+        "commit": "ed093032eb4680c8a5f38de027d2a7ff2034e846"
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-24T07:17:49+00:00",
+        "commit": "ed093032eb4680c8a5f38de027d2a7ff2034e846"
       }
     ],
     "gransessa": [
@@ -560,11 +564,15 @@
       },
       {
         "href": "gransessa/nar-kylan-kommer-flera-ganger.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-24T07:17:49+00:00",
+        "commit": "ed093032eb4680c8a5f38de027d2a7ff2034e846"
       },
       {
         "href": "gransessa/nar-ett-oga-forblir-oppet.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-24T07:17:49+00:00",
+        "commit": "ed093032eb4680c8a5f38de027d2a7ff2034e846"
       }
     ],
     "nyheter": [
