@@ -155,6 +155,12 @@
     "pdf_sha256": "61897b43dfdba907279c346b6a9f830a55251b380b9c9e9197cc5f53c0774e48",
     "source_sha256": "934d4df2d8a22ff6716cb7d82db1d35cf1c53bfa98d211e919340f93393d79f9"
   },
+  "gransessa/en-blomma-i-sin-egen-lilla-var.html": {
+    "file": "en-blomma-i-sin-egen-lilla-var.pdf",
+    "pages": 4,
+    "pdf_sha256": "4a6761bd1bc019e5a5d8be94aefaf87774258248a3d12342595a6a212ae7d5b9",
+    "source_sha256": "a955a4c266bf2c7a440c022adf303487e17e8a10bd220dbe826e957f5bcba8a1"
+  },
   "gransessa/en-fagel-flyttas-utan-att-byta-plats.html": {
     "file": "en-fagel-flyttas-utan-att-byta-plats.pdf",
     "pages": 3,
