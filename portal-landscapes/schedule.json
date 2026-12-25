@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-24",
-      "place": "Glendalough Upper Lake, Wicklow",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-24-glendalough-formorker.webp",
-          "x": 51
-        },
-        {
-          "from": 540,
-          "path": "portal-landscapes/2026-12-24-glendalough-gryning.webp",
-          "x": 49
-        },
-        {
-          "from": 585,
-          "path": "portal-landscapes/2026-12-24-glendalough-morgon.webp",
-          "x": 52
-        },
-        {
-          "from": 675,
-          "path": "portal-landscapes/2026-12-24-glendalough-formiddag.webp",
-          "x": 51
-        },
-        {
-          "from": 810,
-          "path": "portal-landscapes/2026-12-24-glendalough-middagsljus.webp",
-          "x": 51
-        },
-        {
-          "from": 1035,
-          "path": "portal-landscapes/2026-12-24-glendalough-skymning.webp",
-          "x": 49
-        },
-        {
-          "from": 1125,
-          "path": "portal-landscapes/2026-12-24-glendalough-kvall.webp",
-          "x": 51
-        }
-      ],
-      "night": "portal-landscapes/2026-12-24-glendalough-natt.webp",
-      "portraitNightX": 50
-    },
-    {
       "day": "2026-12-25",
       "place": "Hovs hallar, Bjärehalvön",
       "frames": [
@@ -86,6 +43,49 @@
         }
       ],
       "night": "portal-landscapes/2026-12-25-hovs-hallar-natt.webp",
+      "portraitNightX": 50
+    },
+    {
+      "day": "2026-12-26",
+      "place": "Leirungsdalen, Jotunheimen",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-formorker.webp",
+          "x": 51
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-gryning.webp",
+          "x": 50
+        },
+        {
+          "from": 585,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-morgon.webp",
+          "x": 51
+        },
+        {
+          "from": 675,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-formiddag.webp",
+          "x": 50
+        },
+        {
+          "from": 750,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-middagsljus.webp",
+          "x": 51
+        },
+        {
+          "from": 915,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-skymning.webp",
+          "x": 50
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-26-leirungsdalen-kvall.webp",
+          "x": 49
+        }
+      ],
+      "night": "portal-landscapes/2026-12-26-leirungsdalen-natt.webp",
       "portraitNightX": 50
     }
   ]
