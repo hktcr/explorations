@@ -92,6 +92,7 @@
       "vetenskaplig-briefing/orbitaler/index.html",
       "vetenskaplig-briefing/serie-och-parallell/index.html",
       "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
+      "vetenskaplig-briefing/tema-ai-energi-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-forbud-2026-w51/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
@@ -452,6 +453,10 @@
         "kind": "published",
         "at": "2026-12-24T07:17:49+00:00",
         "commit": "ed093032eb4680c8a5f38de027d2a7ff2034e846"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-energi-2026-w52/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [

@@ -775,8 +775,8 @@
     "evidence": "Originaltext. Inledningen till strategin och dess fyra mål"
   },
   "src-0ad52b9f6836402e": {
-    "summary": "Svenska kraftnät redovisar sökt effekt i anslutningskön för olika slags anläggningar fram till besked om reserverad kapacitet. Uppgifterna den 1 november 2026 är avrundade. De beskriver inkomna önskemål och deras handläggning, vilket skiljer sig från faktisk elförbrukning.",
-    "evidence": "Originaltext. Anslutningskön den 1 november 2026"
+    "summary": "Svenska kraftnät redovisar sökt effekt i anslutningskön för olika slags anläggningar fram till besked om reserverad kapacitet. I tabellerna per 1 november och 1 december 2026 var den avrundade datacentersiffran cirka 8 200 MW. Siffrorna beskriver inkomna önskemål och deras handläggning, inte faktisk elförbrukning, och samma avrundade totalsumma innebär inte oförändrad sammansättning.",
+    "evidence": "Originaltext. Anslutningskön den 1 november och 1 december 2026"
   },
   "src-7c32fd78e9354666": {
     "summary": "Livsmedelsverket förklarar att fullkorn innehåller hela spannmålskornets delar, även kli och grodd. Därför innehåller fullkornsprodukter i allmänhet mer fibrer och flera mikronäringsämnen än motsvarande siktade produkter. Sidan sätter detta i samband med svenska kostråd.",
@@ -3795,5 +3795,21 @@
   "src-1d70b17bfaad83db": {
     "summary": "I tre australiska skolor följde Selwyn, Pangrazio och Cumbo hur personalen registrerade, tolkade och använde digitala uppgifter om elevnärvaro. Studien visar vilket administrativt arbete uppgifterna förutsätter och vilka lokala avvägningar som påverkar vad statistiken till slut säger.",
     "evidence": "Originalartikelns abstract i Research in Education"
+  },
+  "src-0db89cd6769e22a7": {
+    "summary": "En forskare följde timvis användning i 76 engelska datacenter på distributionsnivå 2023–2025. Medelvärdet av högsta timvisa uttaget var omkring 41 procent av respektive anslutningskapacitet; medelutnyttjandet 23 procent. En prognosmodell förbättrade RMSE med omkring 28 procent mot föregående dags värden. Förhandsmanus; mycket stora transmissionsanslutna anläggningar ingick inte.",
+    "evidence": "Förhandsmanus, avsnitt 2, 4, 6, 7.1 och tabell 1"
+  },
+  "src-1a74ba150cba367e": {
+    "summary": "PJM redovisar sitt underlag till belastningsprognosen för 2027, med kontraktsstatus, upptrappning och genomförandesannolikhet. Bland mer än 200 projekt sedan 2021 redovisades datacenter som vid fjärde driftåret i genomsnitt låg omkring 50–70 procents utnyttjande. 70 procent valdes som konservativt planeringsantagande. Det är inte en slutlig årsprognos.",
+    "evidence": "Officiell presentation 18 december 2026, bilder 7–9 och 13"
+  },
+  "src-ac64f2c369b2362e": {
+    "summary": "Tyndalls positionspapper beskriver forskning om effektivare eldistribution, värmehantering, optiska förbindelser, minnen, energilagring, värmeåtervinning och cirkulära lösningar. Det visar möjliga tekniska förbättringsvägar för datacenter, inte uppmätta livscykelvinster i alla anläggningar.",
+    "evidence": "Positionspapper, sammanfattning och innehållsförteckning"
+  },
+  "src-aebdb5dc0107a240": {
+    "summary": "Författarna kombinerar rekonstruerad tokenaktivitet, 24 lokala GPU-prov, anläggningens energiåtgång och elrelaterade miljöfaktorer i modellberäkningar av driftens klimat-, vatten- och luftföroreningsavtryck. Träning, tillverkning, dataöverföring och slutanvändarens enhet ingår inte. Totalsiffrorna är modellerade, inte direkt uppmätta; fulltext ej verifierad.",
+    "evidence": "Förlagsabstract och avsnittssammanfattningar"
   }
 }
