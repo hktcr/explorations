@@ -456,7 +456,9 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-energi-2026-w52/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-25T07:15:17+00:00",
+        "commit": "8fe275f4003297466ef75e742ac6aab948a7d77f"
       }
     ],
     "gransessa": [
