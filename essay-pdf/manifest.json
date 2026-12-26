@@ -125,6 +125,12 @@
     "pdf_sha256": "c9d4e2593967a44f1717093abfa6bd77a49b774be89354e2317cc66849db624e",
     "source_sha256": "12b0889a4e481aec54344d7029c27c1e7ad9c52760bfe09f91d0a32a08685e4c"
   },
+  "gransessa/aret-som-gomde-sig-i-traet.html": {
+    "file": "aret-som-gomde-sig-i-traet.pdf",
+    "pages": 4,
+    "pdf_sha256": "73ed701731db758e0a4753dafbe4113b59adb78ab721c740c0ce86465735eee8",
+    "source_sha256": "0ac338a37f285ca7d50e93f5e8b4e82c1edeab50510f172de8b8f5bb54a70677"
+  },
   "gransessa/bollen-pa-vagen-till-maten.html": {
     "file": "bollen-pa-vagen-till-maten.pdf",
     "pages": 3,

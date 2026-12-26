@@ -105,6 +105,7 @@
     ],
     "gransessa": [
       "gransessa/aldern-inuti-ett-oga.html",
+      "gransessa/aret-som-gomde-sig-i-traet.html",
       "gransessa/bollen-pa-vagen-till-maten.html",
       "gransessa/dar-varmen-kommer-ur-berget.html",
       "gransessa/den-punkt-som-inte-holl-sig-till-banan.html",
@@ -587,6 +588,10 @@
         "kind": "published",
         "at": "2026-12-25T03:05:28+00:00",
         "commit": "83f1679aa447efb9eb73b43826cf51a6f5d16ea2"
+      },
+      {
+        "href": "gransessa/aret-som-gomde-sig-i-traet.html",
+        "kind": "published"
       }
     ],
     "nyheter": [
