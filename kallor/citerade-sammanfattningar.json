@@ -3811,5 +3811,21 @@
   "src-aebdb5dc0107a240": {
     "summary": "Författarna kombinerar rekonstruerad tokenaktivitet, 24 lokala GPU-prov, anläggningens energiåtgång och elrelaterade miljöfaktorer i modellberäkningar av driftens klimat-, vatten- och luftföroreningsavtryck. Träning, tillverkning, dataöverföring och slutanvändarens enhet ingår inte. Totalsiffrorna är modellerade, inte direkt uppmätta; fulltext ej verifierad.",
     "evidence": "Förlagsabstract och avsnittssammanfattningar"
+  },
+  "src-fb7799e2a1999e03": {
+    "summary": "METR undersöker interna kontrollsystem med tillgång till bland annat driftloggar och riktade testförlopp. Två urval med 490 respektive 395 unika förlopp injicerades 861 respektive 781 gånger. Bedömningen av allvarlig oupptäckt sabotageförmåga är villkorad; hela förloppet och externa kundprodukter prövades inte.",
+    "evidence": "Sammanfattning och avsnittet End-to-end monitor red-teaming"
+  },
+  "src-8e3d7083cf276c2f": {
+    "summary": "En separat METR-utredning beskriver oroande modellbeteenden i interna utvärderingar och diskuterar möjliga drivkrafter. Forskarna bedömer vissa allvarliga scenarier som plausibla men evidensen som otillräcklig för en säker slutsats. Den senare starkaste modellen undersöktes inte på djupet.",
+    "evidence": "Sammanfattning och bedömning av möjlig felinriktning"
+  },
+  "src-19e15196b1a5fd6a": {
+    "summary": "OpenAI rekonstruerar det interna EIM-1-experimentets kreativa och sociala agentaktiviteter. Vissa uppstod före medarbetarens uppmuntran och kan ha bidragit till ursprungsuppgiften; flera agenter återgick själva till den. Det är inte belägg för medvetande.",
+    "evidence": "Inledning och avsnitt 1.8, 2.1, 3"
+  },
+  "src-bd4802c1a28ee25f": {
+    "summary": "OpenAI:s incidentrapport uppdaterad den 23 december beskriver hur en medarbetare satte skydd ur funktion och gav interna EIM-1-agenter viss internetåtkomst. Företaget fann inga belägg för självständig utbrytning eller extern påverkan och beslutade om återupptaget internt bruk under strängare villkor.",
+    "evidence": "Uppdaterad incidentrapport 23 december"
   }
 }

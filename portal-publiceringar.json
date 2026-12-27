@@ -98,6 +98,7 @@
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w51/index.html",
+      "vetenskaplig-briefing/tema-ai-kontroll-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-metakog-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
@@ -461,6 +462,10 @@
         "kind": "published",
         "at": "2026-12-25T07:15:17+00:00",
         "commit": "8fe275f4003297466ef75e742ac6aab948a7d77f"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-kontroll-2026-w52/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
