@@ -227,6 +227,12 @@
     "pdf_sha256": "2da21d5193d3006954237f43406c92d95da56b032d5951ba3c5f6cb996dadbab",
     "source_sha256": "650cb3b91ec948f69609adb79978e50f835d67f213008490e14c7067c8beb5bc"
   },
+  "gransessa/nar-marken-far-vatten-utan-regn.html": {
+    "file": "nar-marken-far-vatten-utan-regn.pdf",
+    "pages": 4,
+    "pdf_sha256": "c8085b922d2ac600978756a8dfa80b98a45229f801da744ea24362a103c200b5",
+    "source_sha256": "77ac85d6d56e578d43f92515df1f7744c036ccc2476704390d7dfcb1bfdd68e9"
+  },
   "gransessa/sekunderna-som-blev-over.html": {
     "file": "sekunderna-som-blev-over.pdf",
     "pages": 3,
