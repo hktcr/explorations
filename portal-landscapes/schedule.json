@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-27",
-      "place": "Glencoe, Scottish Highlands",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-27-glencoe-formorker.webp",
-          "x": 51
-        },
-        {
-          "from": 555,
-          "path": "portal-landscapes/2026-12-27-glencoe-gryning.webp",
-          "x": 50
-        },
-        {
-          "from": 600,
-          "path": "portal-landscapes/2026-12-27-glencoe-morgon.webp",
-          "x": 51
-        },
-        {
-          "from": 675,
-          "path": "portal-landscapes/2026-12-27-glencoe-formiddag.webp",
-          "x": 50
-        },
-        {
-          "from": 795,
-          "path": "portal-landscapes/2026-12-27-glencoe-middagsljus.webp",
-          "x": 50
-        },
-        {
-          "from": 1020,
-          "path": "portal-landscapes/2026-12-27-glencoe-skymning.webp",
-          "x": 51
-        },
-        {
-          "from": 1095,
-          "path": "portal-landscapes/2026-12-27-glencoe-kvall.webp",
-          "x": 49
-        }
-      ],
-      "night": "portal-landscapes/2026-12-27-glencoe-natt.webp",
-      "portraitNightX": 50
-    },
-    {
       "day": "2026-12-28",
       "place": "Skäralidsdalen, Söderåsen",
       "frames": [
@@ -87,6 +44,49 @@
       ],
       "night": "portal-landscapes/2026-12-28-skaralidsdalen-natt.webp",
       "portraitNightX": 57
+    },
+    {
+      "day": "2026-12-29",
+      "place": "Blea Tarn, Langdales",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-formorker.webp",
+          "x": 52
+        },
+        {
+          "from": 525,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-gryning.webp",
+          "x": 52
+        },
+        {
+          "from": 585,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-morgon.webp",
+          "x": 52
+        },
+        {
+          "from": 675,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-regn.webp",
+          "x": 52
+        },
+        {
+          "from": 825,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-middagsljus.webp",
+          "x": 52
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-skymning.webp",
+          "x": 52
+        },
+        {
+          "from": 1080,
+          "path": "portal-landscapes/2026-12-29-blea-tarn-kvall.webp",
+          "x": 52
+        }
+      ],
+      "night": "portal-landscapes/2026-12-29-blea-tarn-natt.webp",
+      "portraitNightX": 52
     }
   ]
 }
