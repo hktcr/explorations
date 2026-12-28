@@ -472,7 +472,9 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-stod-2026-w53/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-28T07:21:07+00:00",
+        "commit": "7fcd96e7ac8b81ea65a627ee4596575d85b9fcb8"
       }
     ],
     "gransessa": [
