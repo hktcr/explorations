@@ -3827,5 +3827,17 @@
   "src-bd4802c1a28ee25f": {
     "summary": "OpenAI:s incidentrapport uppdaterad den 23 december beskriver hur en medarbetare satte skydd ur funktion och gav interna EIM-1-agenter viss internetåtkomst. Företaget fann inga belägg för självständig utbrytning eller extern påverkan och beslutade om återupptaget internt bruk under strängare villkor.",
     "evidence": "Uppdaterad incidentrapport 23 december"
+  },
+  "src-13991446761395f4": {
+    "summary": "Sjutton lärare i ett tillgänglighetsurval provade AI-stödd lektionsplanering. Fjorton av 17 uppgav mindre än 15 minuter för generering och revision; 13 av 17 uppgav måttliga eller stora ändringar i en separat fråga. Ingen kontrollerad tidsmätning, oberoende kvalitetsbedömning eller elevutfall.",
+    "evidence": "Metod, tabeller 4–6, diskussion och begränsningar."
+  },
+  "src-fb70ddb24ea736ca": {
+    "summary": "Tjugofem lärare tidigt i karriären arbetade i fyra grupper med två 120-minuterspass och åtta lektionsplaner sammanlagt. Gruppplanerna analyserades med kvalitativ bedömningsmatris. Studien isolerar inte AI:s bidrag och mäter inte enskilda lärares kompetens eller elevutfall.",
+    "evidence": "Avsnitt 3–4, diskussion och begränsningar."
+  },
+  "src-faaed611d0035932": {
+    "summary": "Tidigare temautgåva om när AI-stöd kan frigöra tid i lektionsplaneringen; skiljer mellan experimentella uppgifter och vidare konsekvenser för undervisningen.",
+    "evidence": "Publicerad temautgåva vecka 50."
   }
 }

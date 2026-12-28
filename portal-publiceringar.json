@@ -102,6 +102,7 @@
       "vetenskaplig-briefing/tema-ai-metakog-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-metakog-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-stod-2026-w50/index.html",
+      "vetenskaplig-briefing/tema-ai-stod-2026-w53/index.html",
       "vetenskaplig-briefing/uthallighet-i-skolan/index.html"
     ],
     "gransessa": [
@@ -468,6 +469,10 @@
         "kind": "published",
         "at": "2026-12-27T07:09:30+00:00",
         "commit": "e31201ccaeb3ab036769703cd04a6a5a6b7bff4a"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-stod-2026-w53/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
