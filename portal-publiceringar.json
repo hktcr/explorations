@@ -480,7 +480,9 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-forbud-2026-w53/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-29T07:08:40+00:00",
+        "commit": "a0e207edc7c623b61f7b599bd44d23e95b0c988f"
       }
     ],
     "gransessa": [
