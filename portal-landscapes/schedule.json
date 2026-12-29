@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-28",
-      "place": "Skäralidsdalen, Söderåsen",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-formorker.webp",
-          "x": 57
-        },
-        {
-          "from": 480,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-gryning.webp",
-          "x": 57
-        },
-        {
-          "from": 525,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-morgon.webp",
-          "x": 58
-        },
-        {
-          "from": 645,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-formiddag.webp",
-          "x": 57
-        },
-        {
-          "from": 735,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-middagsljus.webp",
-          "x": 57
-        },
-        {
-          "from": 945,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-skymning.webp",
-          "x": 56
-        },
-        {
-          "from": 1020,
-          "path": "portal-landscapes/2026-12-28-skaralidsdalen-kvall.webp",
-          "x": 57
-        }
-      ],
-      "night": "portal-landscapes/2026-12-28-skaralidsdalen-natt.webp",
-      "portraitNightX": 57
-    },
-    {
       "day": "2026-12-29",
       "place": "Blea Tarn, Langdales",
       "frames": [
@@ -86,6 +43,49 @@
         }
       ],
       "night": "portal-landscapes/2026-12-29-blea-tarn-natt.webp",
+      "portraitNightX": 52
+    },
+    {
+      "day": "2026-12-30",
+      "place": "Östra Gjende, Jotunheimen",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-formorker.webp",
+          "x": 52
+        },
+        {
+          "from": 540,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-gryning.webp",
+          "x": 52
+        },
+        {
+          "from": 600,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-morgon.webp",
+          "x": 49
+        },
+        {
+          "from": 720,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-middagsljus.webp",
+          "x": 52
+        },
+        {
+          "from": 810,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-snoskur.webp",
+          "x": 52
+        },
+        {
+          "from": 915,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-skymning.webp",
+          "x": 52
+        },
+        {
+          "from": 1080,
+          "path": "portal-landscapes/2026-12-30-ostra-gjende-kvall.webp",
+          "x": 52
+        }
+      ],
+      "night": "portal-landscapes/2026-12-30-ostra-gjende-natt.webp",
       "portraitNightX": 52
     }
   ]
