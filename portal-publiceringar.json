@@ -619,7 +619,9 @@
       },
       {
         "href": "gransessa/nar-vattnet-minns-en-fisk.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-29T03:17:16+00:00",
+        "commit": "2a86695852336a5e3aae2221e68483dd5c9ab17a"
       }
     ],
     "nyheter": [
