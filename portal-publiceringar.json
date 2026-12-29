@@ -94,6 +94,7 @@
       "vetenskaplig-briefing/tema-ai-energi-2026-w49/index.html",
       "vetenskaplig-briefing/tema-ai-energi-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-forbud-2026-w51/index.html",
+      "vetenskaplig-briefing/tema-ai-forbud-2026-w53/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w50/index.html",
       "vetenskaplig-briefing/tema-ai-kalltillit-2026-w52/index.html",
       "vetenskaplig-briefing/tema-ai-kontroll-2026-w50/index.html",
@@ -476,6 +477,10 @@
         "kind": "published",
         "at": "2026-12-28T07:21:07+00:00",
         "commit": "7fcd96e7ac8b81ea65a627ee4596575d85b9fcb8"
+      },
+      {
+        "href": "vetenskaplig-briefing/tema-ai-forbud-2026-w53/index.html",
+        "kind": "published"
       }
     ],
     "gransessa": [
