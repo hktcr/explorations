@@ -197,6 +197,12 @@
     "pdf_sha256": "4850d283aba3ba0b3c2953b61b48ce6169b1a43b61ed0514d6466bbb3dc83a6b",
     "source_sha256": "254647f96ada68488b72d6d04fa85c6dba03d016601f4029c3e239b8ce450d64"
   },
+  "gransessa/nar-en-trad-blir-en-farkost.html": {
+    "file": "nar-en-trad-blir-en-farkost.pdf",
+    "pages": 4,
+    "pdf_sha256": "39fa77a59f0a57b5872553e4056f995aea3b6190b8f12497714f3573043d33c9",
+    "source_sha256": "d237bc9862f763daf1f58e25f61a054dbf12e541a4faa400a52ab1b74f84585b"
+  },
   "gransessa/nar-ett-gammalt-orrspel-tystnar.html": {
     "file": "nar-ett-gammalt-orrspel-tystnar.pdf",
     "pages": 2,

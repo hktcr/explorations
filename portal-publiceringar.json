@@ -120,6 +120,7 @@
       "gransessa/kompassen-utan-nal.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
       "gransessa/nar-ekot-blir-svagare.html",
+      "gransessa/nar-en-trad-blir-en-farkost.html",
       "gransessa/nar-ett-gammalt-orrspel-tystnar.html",
       "gransessa/nar-ett-oga-forblir-oppet.html",
       "gransessa/nar-isen-ligger-i-oordning.html",
@@ -629,6 +630,10 @@
         "kind": "published",
         "at": "2026-12-29T03:17:16+00:00",
         "commit": "2a86695852336a5e3aae2221e68483dd5c9ab17a"
+      },
+      {
+        "href": "gransessa/nar-en-trad-blir-en-farkost.html",
+        "kind": "published"
       }
     ],
     "nyheter": [
