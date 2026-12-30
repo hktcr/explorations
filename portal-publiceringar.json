@@ -633,7 +633,9 @@
       },
       {
         "href": "gransessa/nar-en-trad-blir-en-farkost.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-30T03:21:52+00:00",
+        "commit": "9e1a3b784d10a13ad2b72aa18b9cb074f42c3f5c"
       }
     ],
     "nyheter": [
