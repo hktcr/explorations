@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-30",
-      "place": "Östra Gjende, Jotunheimen",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-formorker.webp",
-          "x": 52
-        },
-        {
-          "from": 540,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-gryning.webp",
-          "x": 52
-        },
-        {
-          "from": 600,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-morgon.webp",
-          "x": 49
-        },
-        {
-          "from": 720,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-middagsljus.webp",
-          "x": 52
-        },
-        {
-          "from": 810,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-snoskur.webp",
-          "x": 52
-        },
-        {
-          "from": 915,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-skymning.webp",
-          "x": 52
-        },
-        {
-          "from": 1080,
-          "path": "portal-landscapes/2026-12-30-ostra-gjende-kvall.webp",
-          "x": 52
-        }
-      ],
-      "night": "portal-landscapes/2026-12-30-ostra-gjende-natt.webp",
-      "portraitNightX": 52
-    },
-    {
       "day": "2026-12-31",
       "place": "Dún Chaoin, Dinglehalvön",
       "frames": [
@@ -87,6 +44,49 @@
       ],
       "night": "portal-landscapes/2026-12-31-dun-chaoin-natt.webp",
       "portraitNightX": 54
+    },
+    {
+      "day": "2027-01-01",
+      "place": "Fågeludden, Hornborgasjön",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2027-01-01-fageludden-formorker.webp",
+          "x": 52
+        },
+        {
+          "from": 495,
+          "path": "portal-landscapes/2027-01-01-fageludden-gryning.webp",
+          "x": 52
+        },
+        {
+          "from": 555,
+          "path": "portal-landscapes/2027-01-01-fageludden-morgon.webp",
+          "x": 50
+        },
+        {
+          "from": 630,
+          "path": "portal-landscapes/2027-01-01-fageludden-formiddag.webp",
+          "x": 53
+        },
+        {
+          "from": 735,
+          "path": "portal-landscapes/2027-01-01-fageludden-middagsljus.webp",
+          "x": 53
+        },
+        {
+          "from": 930,
+          "path": "portal-landscapes/2027-01-01-fageludden-skymning.webp",
+          "x": 52
+        },
+        {
+          "from": 1095,
+          "path": "portal-landscapes/2027-01-01-fageludden-kvall.webp",
+          "x": 54
+        }
+      ],
+      "night": "portal-landscapes/2027-01-01-fageludden-natt.webp",
+      "portraitNightX": 52
     }
   ]
 }
