@@ -489,7 +489,9 @@
       },
       {
         "href": "vetenskaplig-briefing/tema-ai-kalltillit-2026-w53/index.html",
-        "kind": "published"
+        "kind": "published",
+        "at": "2026-12-31T07:08:05+00:00",
+        "commit": "e3da847c3a7a66a4e6f6ab46796b6bcf1ba64c6a"
       }
     ],
     "gransessa": [
