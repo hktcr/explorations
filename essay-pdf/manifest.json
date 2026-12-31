@@ -185,6 +185,12 @@
     "pdf_sha256": "8e63b55a7ce7296df1ef55abe02bfc48741c94d3dc1f13663d487366237fc281",
     "source_sha256": "8466a25f608f89102a48c541e22bbd750dd6f83e38f6f1733e6a911010dfe319"
   },
+  "gransessa/laven-och-den-osynliga-vattenkallan.html": {
+    "file": "laven-och-den-osynliga-vattenkallan.pdf",
+    "pages": 4,
+    "pdf_sha256": "d1b3a2efa8e5f75c02de780a42479c83b6eec57dcea698578b5e09a13260e426",
+    "source_sha256": "2e5114ce2a435d1a1f1b71eaf5d97f502b538372fa52700f1396cca907290fca"
+  },
   "gransessa/nar-dimman-gar-in-i-tradet.html": {
     "file": "nar-dimman-gar-in-i-tradet.pdf",
     "pages": 4,

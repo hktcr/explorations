@@ -118,6 +118,7 @@
       "gransessa/en-fagel-flyttas-utan-att-byta-plats.html",
       "gransessa/en-flack-i-varje-ruta.html",
       "gransessa/kompassen-utan-nal.html",
+      "gransessa/laven-och-den-osynliga-vattenkallan.html",
       "gransessa/nar-dimman-gar-in-i-tradet.html",
       "gransessa/nar-ekot-blir-svagare.html",
       "gransessa/nar-en-trad-blir-en-farkost.html",
@@ -636,6 +637,10 @@
         "kind": "published",
         "at": "2026-12-30T03:21:52+00:00",
         "commit": "9e1a3b784d10a13ad2b72aa18b9cb074f42c3f5c"
+      },
+      {
+        "href": "gransessa/laven-och-den-osynliga-vattenkallan.html",
+        "kind": "published"
       }
     ],
     "nyheter": [
