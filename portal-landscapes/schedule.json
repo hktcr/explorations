@@ -3,49 +3,6 @@
   "entries": [],
   "days": [
     {
-      "day": "2026-12-31",
-      "place": "Dún Chaoin, Dinglehalvön",
-      "frames": [
-        {
-          "from": 240,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-formorker.webp",
-          "x": 54
-        },
-        {
-          "from": 555,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-gryning.webp",
-          "x": 53
-        },
-        {
-          "from": 600,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-morgon.webp",
-          "x": 40
-        },
-        {
-          "from": 720,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-regn.webp",
-          "x": 52
-        },
-        {
-          "from": 825,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-middagsljus.webp",
-          "x": 54
-        },
-        {
-          "from": 1065,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-skymning.webp",
-          "x": 53
-        },
-        {
-          "from": 1140,
-          "path": "portal-landscapes/2026-12-31-dun-chaoin-kvall.webp",
-          "x": 54
-        }
-      ],
-      "night": "portal-landscapes/2026-12-31-dun-chaoin-natt.webp",
-      "portraitNightX": 54
-    },
-    {
       "day": "2027-01-01",
       "place": "Fågeludden, Hornborgasjön",
       "frames": [
@@ -87,6 +44,49 @@
       ],
       "night": "portal-landscapes/2027-01-01-fageludden-natt.webp",
       "portraitNightX": 52
+    },
+    {
+      "day": "2027-01-02",
+      "place": "Glen Sligachan, Skye",
+      "frames": [
+        {
+          "from": 240,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-formorker.webp",
+          "x": 51
+        },
+        {
+          "from": 555,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-gryning.webp",
+          "x": 51
+        },
+        {
+          "from": 615,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-morgon.webp",
+          "x": 50
+        },
+        {
+          "from": 705,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-formiddag.webp",
+          "x": 51
+        },
+        {
+          "from": 810,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-middagsljus.webp",
+          "x": 52
+        },
+        {
+          "from": 1005,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-skymning.webp",
+          "x": 52
+        },
+        {
+          "from": 1140,
+          "path": "portal-landscapes/2027-01-02-glen-sligachan-kvall.webp",
+          "x": 46
+        }
+      ],
+      "night": "portal-landscapes/2027-01-02-glen-sligachan-natt.webp",
+      "portraitNightX": 50
     }
   ]
 }
